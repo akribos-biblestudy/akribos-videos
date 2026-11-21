@@ -1,0 +1,19 @@
+__pycache__/
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Generated locally. Never include render outputs in Git.
+*.[mM][oO][vV]
+*.[mM][pP][44]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+*.[mM][44][vV]
+*.[aA][vV][iI]
+*.[oO][gG][vV]
+*.[mM][pP][eE][gG]
+*.[mM][pP][gG]
+*.[mM][xX][fF]
+.render-*/
