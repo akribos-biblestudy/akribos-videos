@@ -14,8 +14,8 @@
         650
       ],
       "point": [
-        2608,
-        216
+        2454,
+        284
       ],
       "cue": "Mein Konto"
     },
@@ -30,8 +30,8 @@
         1130
       ],
       "point": [
-        1125,
-        1377
+        1129,
+        1376
       ],
       "cue": "Beispiel-PDF"
     },
@@ -80,7 +80,7 @@
       ],
       "point": [
         1066,
-        1489
+        1488
       ],
       "cue": "speichere"
     },
@@ -111,8 +111,8 @@
         770
       ],
       "point": [
-        2374,
-        432
+        2177,
+        431
       ],
       "cue": "PDF"
     },
@@ -121,10 +121,10 @@
       "image": "screenshots/09-exportiert.png",
       "text": "Die Datei verwendet jetzt deine Vorlage.",
       "focus": [
-        160,
-        120,
-        965,
-        430
+        110,
+        75,
+        1060,
+        490
       ]
     }
   ]

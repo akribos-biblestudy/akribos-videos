@@ -1,6 +1,8 @@
 # Folge 13 · Notizen importieren und exportieren
 
-[Film ansehen](folge-13.mp4) · [Animation in EffectCraft](folge-13.ecproj) · [Schnitt in FilmCraft](folge-13.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-13.ecproj) · [Schnitt in FilmCraft](folge-13.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 13` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-13.mp4` in diesem Folgenordner.
 
 96,8 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

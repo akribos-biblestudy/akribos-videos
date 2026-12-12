@@ -73,7 +73,7 @@ async function signIn(p) {
 async function search(p, value) {
   await field(p).fill(value)
   await field(p).press('Enter')
-  const list = p.locator('.tab-search-results')
+  const list = p.locator('.tab-search-results').filter({ hasText: '„' + value + '“ in ' })
   await list.locator('.result-card').first().waitFor()
   await settle(p)
   return list

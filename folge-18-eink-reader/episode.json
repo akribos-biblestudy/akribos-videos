@@ -11,11 +11,11 @@
         0,
         100,
         1320,
-        690
+        875
       ],
       "point": [
         660,
-        466
+        614
       ],
       "cue": "Einstellungen"
     },
@@ -31,7 +31,7 @@
       ],
       "point": [
         584,
-        1349
+        1350
       ],
       "cue": "E-Ink-Modus"
     },
@@ -68,7 +68,7 @@
         300
       ],
       "point": [
-        660,
+        712,
         1736
       ],
       "cue": "A plus"
@@ -79,9 +79,9 @@
       "text": "Unter Textdarstellung kannst du außerdem zwischen Fließtext und Versweise wählen.",
       "focus": [
         0,
-        60,
+        95,
         1320,
-        665
+        535
       ]
     }
   ]

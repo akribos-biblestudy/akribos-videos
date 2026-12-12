@@ -14,9 +14,12 @@ await captureEpisode(import.meta.url, { login:true }, async capture => {
   await snap(2,workflow,{size:[400,477],point:save});
   const collections = page.getByTestId('preparation-collections');
   const collection = collections.getByRole('link',{name:target.collection,exact:true});
+  await collection.waitFor();
+  await collections.evaluate(node => node.scrollIntoView({block: "center", behavior: "instant"}));
   await snap(3,collections,{size:[387,346],point:collection});
   const files = page.getByTestId('document-attachments');
   if (selected.has(4)) await files.getByText(target.attachment,{exact:true}).waitFor();
+  await files.evaluate(node => node.scrollIntoView({block: "center", behavior: "instant"}));
   await snap(4,files,{size:[390,335],point:files.getByRole('button',{name:'Dateien hinzufügen'})});
   const deliveries = page.getByTestId('sermon-deliveries');
   if (selected.has(5)) await deliveries.getByText(target.location,{exact:false}).waitFor();

@@ -9,13 +9,13 @@
       "text": "Dir ist ein Vers besonders wichtig geworden? Füge deine Gedanken als Notiz hinzu. Öffne die Kachelanordnung.",
       "cue": "Kachelanordnung",
       "focus": [
-        1371,
+        1368,
         0,
         1250,
         580
       ],
       "point": [
-        1996,
+        1993,
         54
       ]
     },
@@ -31,7 +31,7 @@
       ],
       "cue": "den Notizbereich",
       "point": [
-        2277,
+        2274,
         679
       ]
     },
@@ -41,14 +41,14 @@
       "image": "screenshots/02-uebersetzungsbezug.png",
       "focus": [
         1734,
-        192,
+        191,
         906,
         728
       ],
       "cue": "Kanonisch",
       "point": [
         2195,
-        683
+        682
       ]
     },
     {
@@ -57,7 +57,7 @@
       "image": "screenshots/03-beobachtung.png",
       "focus": [
         1100,
-        147,
+        145,
         1540,
         790
       ]
@@ -68,7 +68,7 @@
       "text": "Schreibst du zum Beispiel Johannes fünfzehn, Vers zwölf in die Notiz, erkennt der Editor die Stellenangabe und verknüpft sie automatisch mit dem Bibeltext.",
       "focus": [
         1710,
-        527,
+        522,
         930,
         400
       ]
@@ -79,7 +79,7 @@
       "text": "Fahre mit der Maus über die Stellenangabe. In der Vorschau siehst du den Wortlaut.",
       "focus": [
         1620,
-        606,
+        601,
         1020,
         612
       ]
@@ -91,13 +91,13 @@
       "cue": "Bibeltext einfügen",
       "focus": [
         1680,
-        702,
+        697,
         960,
         484
       ],
       "point": [
         2272,
-        993
+        988
       ]
     },
     {
@@ -106,7 +106,7 @@
       "text": "Unter dem Text stehen die Stellenangabe und die verwendete Übersetzung.",
       "focus": [
         1800,
-        794,
+        738,
         840,
         460
       ]
@@ -118,13 +118,13 @@
       "cue": "Standardübersetzung",
       "focus": [
         481,
-        625,
+        623,
         1296,
         446
       ],
       "point": [
         1129,
-        883
+        881
       ]
     },
     {
@@ -150,13 +150,13 @@
       "cue": "Nur Notizen zum aktuellen Kapitel",
       "focus": [
         1740,
-        1034,
+        1032,
         900,
         440
       ],
       "point": [
         1828,
-        1254
+        1252
       ]
     },
     {

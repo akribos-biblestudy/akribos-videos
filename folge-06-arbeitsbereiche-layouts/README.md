@@ -1,6 +1,8 @@
 # Folge 06 · Arbeitsbereiche und Layouts einrichten
 
-[Film ansehen](folge-06.mp4) · [Animation in EffectCraft](folge-06.ecproj) · [Schnitt in FilmCraft](folge-06.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-06.ecproj) · [Schnitt in FilmCraft](folge-06.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 6` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-06.mp4` in diesem Folgenordner.
 
 81,9 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

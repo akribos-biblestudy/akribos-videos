@@ -1,6 +1,8 @@
 # Folge 16 · PDF-Layouts für Notizen und Ausarbeitungen
 
-[Film ansehen](folge-16.mp4) · [Animation in EffectCraft](folge-16.ecproj) · [Schnitt in FilmCraft](folge-16.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-16.ecproj) · [Schnitt in FilmCraft](folge-16.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 16` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-16.mp4` in diesem Folgenordner.
 
 44,7 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

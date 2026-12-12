@@ -1,6 +1,8 @@
 # Folge 07 · Verse markieren und kopieren
 
-[Film ansehen](folge-07.mp4) · [Animation in EffectCraft](folge-07.ecproj) · [Schnitt in FilmCraft](folge-07.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-07.ecproj) · [Schnitt in FilmCraft](folge-07.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 7` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-07.mp4` in diesem Folgenordner.
 
 64,6 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

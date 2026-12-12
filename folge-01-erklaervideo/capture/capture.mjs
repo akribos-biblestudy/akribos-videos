@@ -186,6 +186,7 @@ async function prepare(page, shot, origin) {
       } else {
         await page.keyboard.press('Escape');
         await swatch.waitFor({ state: 'hidden' });
+        await number.blur();
       }
       break;
     }

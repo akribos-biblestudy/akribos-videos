@@ -1,35 +1,70 @@
 # Akribos-Videos
 
-Die Quelldateien der Akribos-Erklärvideos. Jede Folge hat ihren eigenen Ordner mit den bearbeitbaren EffectCraft- und FilmCraft-Projekten, Screenshots, Sprechertexten, Tonspuren und dem fertigen Video. Die gemeinsamen Schriften liegen unter [fonts/](fonts/).
+Hier liegen die Quellen aller 18 Akribos-Erklärvideos. Du kannst jede Folge aus einem normalen Git-Klon bis zum fertigen Film rendern. Die Projekte, Bildschirmaufnahmen, Schriften, Grafiken, Sprachaufnahmen, Musik, Effekte und Untertitel sind enthalten. Die 190 Schnittclips und 18 fertigen Filme entstehen lokal.
 
-[YouTube-Titel, Beschreibungen und Schlagwörter](youtube/README.md) · [Kanalbanner](youtube/akribos-kanalbanner.jpg)
+[So renderst du die Videos](#videos-lokal-rendern) · [YouTube-Titel, Beschreibungen und Schlagwörter](youtube/README.md) · [Alle Vorschaubilder](youtube/thumbnail-uebersicht.jpg) · [Kanalbanner](youtube/akribos-kanalbanner.jpg)
 
-| Folge | Thema und Projektdateien | Fertiges Video | YouTube-Thumbnail |
+| Folge | Thema und Projektdateien | Dauer | YouTube-Thumbnail |
 | --- | --- | --- | --- |
-| 01 | [Akribos kennenlernen](folge-01-erklaervideo/README.md) | [1:00](folge-01-erklaervideo/folge-01.mp4) | [Thumbnail](folge-01-erklaervideo/youtube-thumbnail.jpg) |
-| 02 | [Wo finde ich was in Akribos?](folge-02-orientierung/README.md) | [0:41](folge-02-orientierung/folge-02.mp4) | [Thumbnail](folge-02-orientierung/youtube-thumbnail.jpg) |
-| 03 | [Tabs miteinander verknüpfen](folge-03-tab-verknuepfungen/README.md) | [0:43](folge-03-tab-verknuepfungen/folge-03.mp4) | [Thumbnail](folge-03-tab-verknuepfungen/youtube-thumbnail.jpg) |
-| 04 | [Wörter und Formulierungen suchen](folge-04-suche/README.md) | [0:56](folge-04-suche/folge-04.mp4) | [Thumbnail](folge-04-suche/youtube-thumbnail.jpg) |
-| 05 | [Strong-Suche auf Griechisch und Hebräisch](folge-05-strong-suche/README.md) | [1:01](folge-05-strong-suche/folge-05.mp4) | [Thumbnail](folge-05-strong-suche/youtube-thumbnail.jpg) |
-| 06 | [Arbeitsbereiche und Layouts einrichten](folge-06-arbeitsbereiche-layouts/README.md) | [1:22](folge-06-arbeitsbereiche-layouts/folge-06.mp4) | [Thumbnail](folge-06-arbeitsbereiche-layouts/youtube-thumbnail.jpg) |
-| 07 | [Verse markieren und kopieren](folge-07-verse-markieren-und-kopieren/README.md) | [1:05](folge-07-verse-markieren-und-kopieren/folge-07.mp4) | [Thumbnail](folge-07-verse-markieren-und-kopieren/youtube-thumbnail.jpg) |
-| 08 | [Bibelstellen zu einem Thema sammeln](folge-08-stellensammlungen/README.md) | [0:55](folge-08-stellensammlungen/folge-08.mp4) | [Thumbnail](folge-08-stellensammlungen/youtube-thumbnail.jpg) |
-| 09 | [Notizen mit dem Bibeltext verknüpfen](folge-09-notizen-am-bibeltext/README.md) | [1:20](folge-09-notizen-am-bibeltext/folge-09.mp4) | [Thumbnail](folge-09-notizen-am-bibeltext/youtube-thumbnail.jpg) |
-| 10 | [Ausarbeitungen auf dem Board organisieren](folge-10-ausarbeitungen-organisieren/README.md) | [0:43](folge-10-ausarbeitungen-organisieren/folge-10.mp4) | [Thumbnail](folge-10-ausarbeitungen-organisieren/youtube-thumbnail.jpg) |
-| 11 | [Eine Ausarbeitung für den Einsatz vorbereiten](folge-11-ausarbeitungen-bearbeiten/README.md) | [0:47](folge-11-ausarbeitungen-bearbeiten/folge-11.mp4) | [Thumbnail](folge-11-ausarbeitungen-bearbeiten/youtube-thumbnail.jpg) |
-| 12 | [Notizen und Ausarbeitungen weitergeben](folge-12-dokumente-teilen/README.md) | [0:56](folge-12-dokumente-teilen/folge-12.mp4) | [Thumbnail](folge-12-dokumente-teilen/youtube-thumbnail.jpg) |
-| 13 | [Notizen importieren und exportieren](folge-13-notizen-import-export/README.md) | [1:37](folge-13-notizen-import-export/folge-13.mp4) | [Thumbnail](folge-13-notizen-import-export/youtube-thumbnail.jpg) |
-| 14 | [Die Bibelausgaben in Akribos](folge-14-bibelausgaben/README.md) | [1:24](folge-14-bibelausgaben/folge-14.mp4) | [Thumbnail](folge-14-bibelausgaben/youtube-thumbnail.jpg) |
-| 15 | [Feedback an Akribos geben](folge-15-feedback/README.md) | [0:43](folge-15-feedback/folge-15.mp4) | [Thumbnail](folge-15-feedback/youtube-thumbnail.jpg) |
-| 16 | [PDF-Layouts wählen und vergleichen](folge-16-pdf-layouts/README.md) | [0:45](folge-16-pdf-layouts/folge-16.mp4) | [Thumbnail](folge-16-pdf-layouts/youtube-thumbnail.jpg) |
-| 17 | [Die Akribos-App kennenlernen](folge-17-app-rundgang/README.md) | [0:36](folge-17-app-rundgang/folge-17.mp4) | [Thumbnail](folge-17-app-rundgang/youtube-thumbnail.jpg) |
-| 18 | [Auf einem E-Book-Reader lesen](folge-18-eink-reader/README.md) | [0:32](folge-18-eink-reader/folge-18.mp4) | [Thumbnail](folge-18-eink-reader/youtube-thumbnail.jpg) |
+| 01 | [Akribos kennenlernen](folge-01-erklaervideo/README.md) | 1:00 | [Thumbnail](folge-01-erklaervideo/youtube-thumbnail.jpg) |
+| 02 | [Wo finde ich was in Akribos?](folge-02-orientierung/README.md) | 0:41 | [Thumbnail](folge-02-orientierung/youtube-thumbnail.jpg) |
+| 03 | [Tabs miteinander verknüpfen](folge-03-tab-verknuepfungen/README.md) | 0:43 | [Thumbnail](folge-03-tab-verknuepfungen/youtube-thumbnail.jpg) |
+| 04 | [Wörter und Formulierungen suchen](folge-04-suche/README.md) | 0:56 | [Thumbnail](folge-04-suche/youtube-thumbnail.jpg) |
+| 05 | [Strong-Suche auf Griechisch und Hebräisch](folge-05-strong-suche/README.md) | 1:01 | [Thumbnail](folge-05-strong-suche/youtube-thumbnail.jpg) |
+| 06 | [Arbeitsbereiche und Layouts einrichten](folge-06-arbeitsbereiche-layouts/README.md) | 1:22 | [Thumbnail](folge-06-arbeitsbereiche-layouts/youtube-thumbnail.jpg) |
+| 07 | [Verse markieren und kopieren](folge-07-verse-markieren-und-kopieren/README.md) | 1:05 | [Thumbnail](folge-07-verse-markieren-und-kopieren/youtube-thumbnail.jpg) |
+| 08 | [Bibelstellen zu einem Thema sammeln](folge-08-stellensammlungen/README.md) | 0:55 | [Thumbnail](folge-08-stellensammlungen/youtube-thumbnail.jpg) |
+| 09 | [Notizen mit dem Bibeltext verknüpfen](folge-09-notizen-am-bibeltext/README.md) | 1:20 | [Thumbnail](folge-09-notizen-am-bibeltext/youtube-thumbnail.jpg) |
+| 10 | [Ausarbeitungen auf dem Board organisieren](folge-10-ausarbeitungen-organisieren/README.md) | 0:43 | [Thumbnail](folge-10-ausarbeitungen-organisieren/youtube-thumbnail.jpg) |
+| 11 | [Eine Ausarbeitung für den Einsatz vorbereiten](folge-11-ausarbeitungen-bearbeiten/README.md) | 0:47 | [Thumbnail](folge-11-ausarbeitungen-bearbeiten/youtube-thumbnail.jpg) |
+| 12 | [Notizen und Ausarbeitungen weitergeben](folge-12-dokumente-teilen/README.md) | 0:56 | [Thumbnail](folge-12-dokumente-teilen/youtube-thumbnail.jpg) |
+| 13 | [Notizen importieren und exportieren](folge-13-notizen-import-export/README.md) | 1:37 | [Thumbnail](folge-13-notizen-import-export/youtube-thumbnail.jpg) |
+| 14 | [Die Bibelausgaben in Akribos](folge-14-bibelausgaben/README.md) | 1:24 | [Thumbnail](folge-14-bibelausgaben/youtube-thumbnail.jpg) |
+| 15 | [Feedback an Akribos geben](folge-15-feedback/README.md) | 0:43 | [Thumbnail](folge-15-feedback/youtube-thumbnail.jpg) |
+| 16 | [PDF-Layouts wählen und vergleichen](folge-16-pdf-layouts/README.md) | 0:45 | [Thumbnail](folge-16-pdf-layouts/youtube-thumbnail.jpg) |
+| 17 | [Die Akribos-App kennenlernen](folge-17-app-rundgang/README.md) | 0:36 | [Thumbnail](folge-17-app-rundgang/youtube-thumbnail.jpg) |
+| 18 | [Auf einem E-Book-Reader lesen](folge-18-eink-reader/README.md) | 0:32 | [Thumbnail](folge-18-eink-reader/youtube-thumbnail.jpg) |
 
-## Auf einem neuen Rechner starten
+## Videos lokal rendern
 
-1. Installiere **Git LFS** und führe einmal `git lfs install` aus. Klone anschließend dieses Repository mit Git. Bei einem bereits vorhandenen Klon lädt `git lfs pull` die großen Mediendateien. Die MOVs für den Schnitt und die WAV-Spuren sind bereits versioniert. [Git LFS](https://git-lfs.com/)
-2. Installiere **Akribos Text** und **Noto Sans** wie unten beschrieben.
-3. Öffne die gewünschte Folge. In **EffectCraft** bearbeitest du Texte, Animationen und Übergänge, in **FilmCraft** den Schnitt, die Sprachspur, die Musik und die Soundeffekte. Folge 01 wurde unter Linux mit EffectCraft 0.24.1 und FilmCraft 0.20.1 geprüft.
+1. Klone das Repository mit Git. Die vollständigen WAV-Tonspuren sind als normale Dateien enthalten. Git LFS, ein Zugang zu Runway, ein Akribos-Konto und ein Webserver sind für den Videoschnitt entbehrlich.
+2. Installiere die [Schriftarten](#schriftarten-installieren) und starte die Editoren bei Bedarf neu.
+3. Verwende Python ab 3.10, FFmpeg mit `ffprobe` sowie die Kommandozeilenprogramme `effectcraft-cli` und `filmcraft-cli`. Unter Linux erkennt der [Renderer](scripts/render.py) auch die Flatpaks `ai.storyteller.effectcraft` und `ai.storyteller.filmcraft`. Getestet mit EffectCraft 0.26.0 und FilmCraft 0.21.1 unter Linux.
+
+Führe die Befehle im Hauptordner aus. Die erste Prüfung läuft auch ohne installierte Editoren.
+
+```sh
+python3 scripts/render.py --check
+python3 scripts/render.py 7
+python3 scripts/render.py --verify 7
+```
+
+Danach findest du im Ordner der Folge den Film `folge-07.mp4` sowie die von FilmCraft verwendeten ProRes-Clips unter `media/`. Jede Folge wird zunächst in einem leeren Arbeitsordner gebaut. Erst nach der Prüfung übernimmt das Skript die Ergebnisse. Für einen schon vorhandenen Export ist `--replace` nötig.
+
+| Was du erstellen möchtest | Befehl |
+| --- | --- |
+| Alle Folgen mit Schnittclips | `python3 scripts/render.py` |
+| Folgen 1 und 7 erneut exportieren | `python3 scripts/render.py --replace 1 7` |
+| Nur fertige Filme in einem eigenen Ordner | `python3 scripts/render.py --mp4-only --output ../ausgabe` |
+| Die fertigen Filme dort prüfen | `python3 scripts/render.py --verify --mp4-only --output ../ausgabe` |
+
+Für das komplette lokale Schnittmaterial sind etwa 20 GB freier Speicher sinnvoll. Bei `--mp4-only` bleiben die Zwischenclips nur während des Exports der jeweiligen Folge erhalten. Bei bereits vorhandenen Schnittclips aktualisiert dieser Modus nur den Film. Vor dem Arbeiten im FilmCraft-Projekt alle Clips im Folgenordner neu erzeugen.
+
+### Am Schnitt arbeiten
+
+EffectCraft enthält die Texte, Bewegungen, Ausschnitte und Übergänge. FilmCraft kombiniert die Bildclips mit den drei Tonspuren. Zum erneuten Rendern der vorhandenen Aufnahmen reichen die Projektdateien und ihre Quellen. Wer von Hand rendert, legt im Folgenordner zuerst den Ordner `media/` an und rendert die vollständige Warteschlange in EffectCraft. Danach das FilmCraft-Projekt öffnen. Nach dem Speichern mit `python3 scripts/project_paths.py folge-07-verse-markieren-und-kopieren` die relativen Pfade wiederherstellen und mit `python3 scripts/render.py --check` prüfen.
+
+Die Videos und temporäre Renderordner sind in `.gitignore` ausgeschlossen. Mit `python3 scripts/check-sources.py` kannst du nach `git add` prüfen, ob alle Quellen erfasst und die Videos ausgeschlossen sind. GitHub Actions prüft das bei jedem Push und Pull Request. Bitte keine Videoexporte mit `git add -f` hinzufügen. Ausgaben für die Website werden als separates Medienpaket außerhalb der Git-Historie bereitgestellt.
+
+### Neue Aufnahmen
+
+Die Anleitungen unter `capture/` beschreiben die Beispieldaten und die Bedienelemente der jeweiligen Folge. Stand der Aufnahmen vom 12. Dezember 2026 sind die Web-Vorabversion [v2.0.0-rc.1](https://github.com/akribos-biblestudy/akribos/releases/tag/v2.0.0-rc.1) mit isolierten Demokonten und die Flutter-App mit dem lokalen Stand `c39fcc3`. Für die Wortstudie von Folge 14 diente die öffentlich verfügbare Elberfelder 1932. Die [App-Aufnahmen](folge-17-app-rundgang/capture/README.md) und die [PDF-Seiten](folge-16-pdf-layouts/capture/README.md) haben jeweils ein eigenes Aufnahmeskript.
+
+Die Bildgrößen und Ausschnitte müssen zur Animation passen. Nach einer Änderung der Fokuswerte in `episode.json` die Kompositionen in EffectCraft entsprechend nachführen und den Klickring beim gesprochenen Stichwort prüfen. Die Renderwarteschlange liest die Animation aus der `.ecproj`-Datei. Die Vorschaubilder für die Folgen 16 bis 18 entstehen mit `python3 scripts/render-covers.py` aus den aktuellen Aufnahmen und den mitgelieferten Schriften. Dafür wird zusätzlich Pillow benötigt.
+
+### Nach der Bereinigung der Git-Historie
+
+Die Commit-IDs der früheren Stände haben sich geändert. Für bestehende Klone empfiehlt sich ein frischer Klon in einem neuen Ordner. Eigene unveröffentlichte Änderungen vorher sichern und gezielt als Patches übernehmen. Alte Branches nicht mit der bereinigten Historie zusammenführen, sonst kommen die früheren Videoverweise zurück.
 
 ## Schriftarten installieren
 

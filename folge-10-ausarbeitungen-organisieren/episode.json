@@ -15,7 +15,7 @@
         450
       ],
       "point": [
-        2163,
+        2162,
         54
       ]
     },
@@ -47,7 +47,7 @@
         520
       ],
       "point": [
-        626,
+        616,
         522
       ]
     },
@@ -57,7 +57,7 @@
       "image": "screenshots/01-vorbereitung.png",
       "focus": [
         0,
-        510,
+        524,
         1820,
         720
       ]
@@ -127,7 +127,7 @@
       "image": "screenshots/05-passende-ausarbeitung.png",
       "focus": [
         426,
-        589,
+        629,
         832,
         500
       ],

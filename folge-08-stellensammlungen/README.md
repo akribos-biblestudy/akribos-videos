@@ -1,6 +1,8 @@
 # Folge 08 · Bibelstellen zu einem Thema sammeln
 
-[Film ansehen](folge-08.mp4) · [Animation in EffectCraft](folge-08.ecproj) · [Schnitt in FilmCraft](folge-08.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-08.ecproj) · [Schnitt in FilmCraft](folge-08.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 8` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-08.mp4` in diesem Folgenordner.
 
 55,2 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

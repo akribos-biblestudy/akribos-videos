@@ -15,7 +15,7 @@
         450
       ],
       "point": [
-        2443,
+        2442,
         54
       ]
     },
@@ -47,7 +47,7 @@
       ],
       "cue": "Stellensammlungen",
       "point": [
-        1007,
+        991,
         522
       ]
     },
@@ -63,7 +63,7 @@
       ],
       "cue": "Neue Stellensammlung",
       "point": [
-        1857,
+        1864,
         708
       ]
     },
@@ -79,7 +79,7 @@
       ],
       "cue": "Zur Stellensammlung hinzufügen",
       "point": [
-        1313,
+        1321,
         734
       ]
     },
@@ -88,15 +88,15 @@
       "text": "Du findest beim Weiterlesen noch einen Vers? Öffne über seine Nummer das Versmenü und wähle die Sammlung „Licht und Leben“.",
       "image": "screenshots/04-sammlung-im-versmenue.png",
       "focus": [
-        851,
-        583,
+        0,
+        752,
         790,
         550
       ],
       "cue": "Licht und Leben",
       "point": [
-        1087,
-        975
+        226,
+        1143
       ]
     },
     {
@@ -105,7 +105,7 @@
       "image": "screenshots/05-kommentar-am-vers.png",
       "focus": [
         530,
-        794,
+        793,
         1550,
         700
       ]
@@ -122,8 +122,8 @@
         410
       ],
       "point": [
-        1465,
-        1445
+        1467,
+        1447
       ]
     },
     {
@@ -133,13 +133,13 @@
       "cue": "Teilen",
       "focus": [
         0,
-        953,
+        955,
         1140,
         480
       ],
       "point": [
         246,
-        1223
+        1225
       ]
     }
   ]

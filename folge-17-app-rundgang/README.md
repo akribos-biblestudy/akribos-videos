@@ -1,6 +1,8 @@
 # Folge 17 · Die Akribos-App kennenlernen
 
-[Film ansehen](folge-17.mp4) · [Animation in EffectCraft](folge-17.ecproj) · [Schnitt in FilmCraft](folge-17.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-17.ecproj) · [Schnitt in FilmCraft](folge-17.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 17` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-17.mp4` in diesem Folgenordner.
 
 35,5 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

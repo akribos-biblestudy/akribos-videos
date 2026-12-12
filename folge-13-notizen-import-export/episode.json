@@ -15,7 +15,7 @@
       ],
       "cue": "Importieren",
       "point": [
-        167,
+        162,
         498
       ]
     },
@@ -31,7 +31,7 @@
       ],
       "cue": "Importvorschau erstellen",
       "point": [
-        1318,
+        1326,
         976
       ]
     },
@@ -47,7 +47,7 @@
       ],
       "cue": "Als privates Dokument importieren",
       "point": [
-        1241,
+        1253,
         800
       ]
     },
@@ -57,7 +57,7 @@
       "image": "screenshots/04.png",
       "focus": [
         0,
-        617,
+        611,
         1280,
         470
       ]
@@ -68,7 +68,7 @@
       "image": "screenshots/05.png",
       "focus": [
         0,
-        788,
+        786,
         1280,
         580
       ]
@@ -90,7 +90,7 @@
       "image": "screenshots/07.png",
       "focus": [
         0,
-        792,
+        791,
         1280,
         360
       ]
@@ -108,7 +108,7 @@
       "cue": "Bibelstelle öffnen",
       "point": [
         705,
-        1321
+        1322
       ]
     },
     {
@@ -117,14 +117,14 @@
       "image": "screenshots/09.png",
       "focus": [
         1184,
-        103,
+        109,
         710,
         410
       ],
       "cue": "Wähle Word",
       "point": [
         1539,
-        308
+        314
       ]
     }
   ]

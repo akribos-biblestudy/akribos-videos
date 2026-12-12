@@ -1,6 +1,8 @@
 # Folge 02 · Wo finde ich was in Akribos?
 
-[Film ansehen](folge-02.mp4) · [Animation in EffectCraft](folge-02.ecproj) · [Schnitt in FilmCraft](folge-02.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-02.ecproj) · [Schnitt in FilmCraft](folge-02.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 2` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-02.mp4` in diesem Folgenordner.
 
 41,1 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

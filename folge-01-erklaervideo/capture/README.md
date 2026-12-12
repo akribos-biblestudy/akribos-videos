@@ -1,6 +1,6 @@
 # Screenshots für Folge 01 aufnehmen
 
-Die 15 Web-Screenshots liegen fertig in [../screenshots/](../screenshots/). Um einen davon zu ersetzen, öffnet Playwright Akribos in Chromium, stellt die konfigurierte Ansicht ein und speichert ein hochauflösendes PNG. Der Vollbildvers und die Abschlussgrafik sind direkt in EffectCraft gestaltet. Das Smartphone in Szene 13 zeigt das native Android-Original aus `akribos-app/store/de-DE/screenshots/originals/01-reader.png`. Zum Aktualisieren das neue Original als `../screenshots/15-android-app-lesen.png` kopieren.
+Die 15 Web-Screenshots aus dem Webstand `0d93e77` liegen in [../screenshots/](../screenshots/). Um einen davon zu ersetzen, öffnet Playwright Akribos in Chromium, stellt die konfigurierte Ansicht ein und speichert ein hochauflösendes PNG. Der Vollbildvers und die Abschlussgrafik sind direkt in EffectCraft gestaltet. Das Smartphone in Szene 13 zeigt den Reader der Flutter-App. Für eine neue Aufnahme folge der [Anleitung von Folge 17](../../folge-17-app-rundgang/capture/README.md). Das Skript [capture-mobile.py](../../scripts/capture-mobile.py) aktualisiert dabei auch `../screenshots/15-android-app-lesen.png`.
 
 ## Einrichtung
 
@@ -44,7 +44,7 @@ Die öffentlichen Aufnahmen nutzen Elberfelder 1905 (`ELB1905`), Schlachter (`SC
 
 Das Demo-Konto braucht ein Passwort, eine bereits abgeschlossene Einführungstour und folgende vorhandene Inhalte:
 
-- Johannes 15,9 ist mit der ersten, gelben Markierungsfarbe markiert. Für das Bild mit der geöffneten Farbpalette spielt der Browser das Aufheben vorübergehend lokal durch. Der Server behält die Markierung.
+- Johannes 15,9 ist mit der ersten, gelben Markierungsfarbe markiert. Für das Bild mit der geöffneten Farbpalette spielt der Browser das Aufheben vorübergehend lokal durch. Der Server behält die Markierung. Bei einer Layoutänderung in Szene 09 die Positionen von Mauszeiger und Klickring prüfen. Zum Zeitpunkt 1,35 s soll der Zeiger auf der ersten Farbe liegen.
 - Die Notiz „Gottes Liebe im Johannesevangelium“ ist mit Johannes 15,9 verbunden und enthält „Wie beschreibt Jesus hier Gottes Liebe?“.
 - Die Stellensammlung „Gottes Liebe im Johannesevangelium“ ist vom Konto aus über die Sammlungsübersicht erreichbar. Sie enthält Johannes 3,16 und Johannes 15,9.
 - Unter Johannes 15,9 müssen die vorbereitete Frage und die Antwort aus `shots.json` sichtbar sein. Das Original zeigt eine Diskussion von Anna Beispiel und Jonas Beispiel. Die Aufnahme liest den vorhandenen Thread und veröffentlicht keine Beiträge.

@@ -9,7 +9,7 @@
       "image": "screenshots/01.png",
       "focus": [
         0,
-        208,
+        206,
         1800,
         730
       ]
@@ -19,14 +19,14 @@
       "text": "Im Menü „Exportieren“ findest du mehrere Formate. Wähle PDF, wenn andere den Text lesen oder ausdrucken möchten. Eine Word-Datei können sie weiterbearbeiten.",
       "image": "screenshots/02.png",
       "focus": [
-        1770,
+        1771,
         173,
         670,
         390
       ],
       "cue": "Wähle PDF",
       "point": [
-        2105,
+        2106,
         432
       ]
     },
@@ -43,7 +43,7 @@
       "cue": "Schnappschuss freigeben",
       "point": [
         2162,
-        1535
+        1534
       ]
     },
     {
@@ -63,14 +63,14 @@
       "image": "screenshots/05.png",
       "focus": [
         1610,
-        939,
+        938,
         950,
         360
       ],
       "cue": "Freigabe aktualisieren",
       "point": [
         2162,
-        1079
+        1078
       ]
     },
     {
@@ -79,14 +79,14 @@
       "image": "screenshots/06.png",
       "focus": [
         1610,
-        939,
+        938,
         950,
         360
       ],
       "cue": "Freigabe zurückziehen",
       "point": [
         2162,
-        1159
+        1158
       ]
     }
   ]

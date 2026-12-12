@@ -24,15 +24,15 @@
       "text": "Wähle „Vers kopieren“. Jetzt liegen der Wortlaut und die Stellenangabe zusammen in deiner Zwischenablage.",
       "image": "screenshots/02-wortlaut.png",
       "focus": [
-        980,
-        412,
+        0,
+        651,
         780,
         440
       ],
       "cue": "Vers kopieren",
       "point": [
-        1220,
-        647
+        181,
+        885
       ]
     },
     {
@@ -40,15 +40,15 @@
       "text": "Möchtest du jemandem die Stelle zum Nachlesen schicken? Öffne das Versmenü erneut und wähle „Link kopieren“.",
       "image": "screenshots/03-stellenlink.png",
       "focus": [
-        960,
-        422,
+        0,
+        661,
         800,
         420
       ],
       "cue": "Link kopieren",
       "point": [
-        1219,
-        716
+        179,
+        955
       ]
     },
     {
@@ -57,14 +57,14 @@
       "text": "Wenn du angemeldet bist, kannst du im Versmenü eine Farbe wählen, zum Beispiel Gelb.",
       "cue": "Gelb",
       "focus": [
-        990,
-        427,
+        0,
+        666,
         770,
         410
       ],
       "point": [
-        1158,
-        555
+        118,
+        794
       ]
     },
     {
@@ -90,7 +90,7 @@
         450
       ],
       "point": [
-        1563,
+        1562,
         54
       ]
     },
@@ -107,7 +107,7 @@
       ],
       "point": [
         1488,
-        216
+        285
       ]
     },
     {
@@ -138,7 +138,7 @@
         420
       ],
       "point": [
-        1330,
+        1332,
         760
       ]
     },
@@ -154,7 +154,7 @@
         250
       ],
       "point": [
-        1521,
+        1524,
         1272
       ]
     },
@@ -170,7 +170,7 @@
         390
       ],
       "point": [
-        1537,
+        1538,
         382
       ]
     },
@@ -186,7 +186,7 @@
       ],
       "cue": "die Stellenangabe",
       "point": [
-        267,
+        268,
         517
       ]
     }

@@ -1,6 +1,8 @@
 # Folge 10 · Ausarbeitungen auf dem Board organisieren
 
-[Film ansehen](folge-10.mp4) · [Animation in EffectCraft](folge-10.ecproj) · [Schnitt in FilmCraft](folge-10.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-10.ecproj) · [Schnitt in FilmCraft](folge-10.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 10` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-10.mp4` in diesem Folgenordner.
 
 42,7 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

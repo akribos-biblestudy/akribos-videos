@@ -1,6 +1,8 @@
 # Folge 12 · Notizen und Ausarbeitungen weitergeben
 
-[Film ansehen](folge-12.mp4) · [Animation in EffectCraft](folge-12.ecproj) · [Schnitt in FilmCraft](folge-12.fcproj)
+[Lokal rendern](../README.md#videos-lokal-rendern) · [Animation in EffectCraft](folge-12.ecproj) · [Schnitt in FilmCraft](folge-12.fcproj)
+
+Führe im Hauptordner `python3 scripts/render.py 12` aus. Damit entstehen alle Schnittclips unter `media/` und der fertige Film `folge-12.mp4` in diesem Folgenordner.
 
 55,5 Sekunden · 1920 × 1080 · 30 Bilder pro Sekunde
 

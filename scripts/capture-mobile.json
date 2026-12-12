@@ -1,0 +1,1258 @@
+{
+  "psalm": [
+    {
+      "verse": 1,
+      "segments": [
+        "Preiset Jehova! Denn er ist gut, denn seine Güte währt ewiglich."
+      ]
+    },
+    {
+      "verse": 2,
+      "segments": [
+        "Es sage doch Israel: denn seine Güte währt ewiglich."
+      ]
+    },
+    {
+      "verse": 3,
+      "segments": [
+        "Es sage doch das Haus Aaron: denn seine Güte währt ewiglich."
+      ]
+    },
+    {
+      "verse": 4,
+      "segments": [
+        "Es sagen doch, die Jehova fürchten: denn seine Güte währt ewiglich."
+      ]
+    },
+    {
+      "verse": 5,
+      "segments": [
+        "Aus der Bedrängnis rief ich zu Jah; Jah erhörte mich und setzte mich in einen weiten Raum."
+      ]
+    },
+    {
+      "verse": 6,
+      "segments": [
+        "Jehova ist für mich, ich werde mich nicht fürchten; was sollte der Mensch mir tun?"
+      ]
+    },
+    {
+      "verse": 7,
+      "segments": [
+        "Jehova ist für mich unter meinen Helfern, und ich werde meine Lust sehen an meinen Hassern."
+      ]
+    },
+    {
+      "verse": 8,
+      "segments": [
+        "Es ist besser, auf Jehova zu trauen, als sich zu verlassen auf den Menschen."
+      ]
+    },
+    {
+      "verse": 9,
+      "segments": [
+        "Es ist besser, auf Jehova zu trauen, als sich zu verlassen auf Fürsten."
+      ]
+    },
+    {
+      "verse": 10,
+      "segments": [
+        "Alle Nationen hatten mich umringt; gewiß, im Namen Jehovas vertilgte ich sie."
+      ]
+    },
+    {
+      "verse": 11,
+      "segments": [
+        "Sie hatten mich umringt, ja, mich umringt; gewiß, im Namen Jehovas vertilgte ich sie."
+      ]
+    },
+    {
+      "verse": 12,
+      "segments": [
+        "Sie hatten mich umringt wie Bienen; sie sind erloschen wie Dornenfeuer; gewiß, im Namen Jehovas vertilgte ich sie."
+      ]
+    },
+    {
+      "verse": 13,
+      "segments": [
+        "Hart hast du mich gestoßen, um mich zu Fall zu bringen; aber Jehova hat mir geholfen."
+      ]
+    },
+    {
+      "verse": 14,
+      "segments": [
+        "Meine Stärke und mein Gesang ist Jah, und er ist mir zur Rettung geworden."
+      ]
+    },
+    {
+      "verse": 15,
+      "segments": [
+        "Die Stimme des Jubels und der Rettung ist in den Zelten der Gerechten; die Rechte Jehovas tut mächtige Taten."
+      ]
+    },
+    {
+      "verse": 16,
+      "segments": [
+        "Die Rechte Jehovas ist erhoben, die Rechte Jehovas tut mächtige Taten."
+      ]
+    },
+    {
+      "verse": 17,
+      "segments": [
+        "Ich werde nicht sterben, sondern leben und die Taten Jahs erzählen."
+      ]
+    },
+    {
+      "verse": 18,
+      "segments": [
+        "Hart hat mich Jah gezüchtigt, aber dem Tode hat er mich nicht übergeben."
+      ]
+    },
+    {
+      "verse": 19,
+      "segments": [
+        "Öffnet mir die Tore der Gerechtigkeit: ich will durch sie eingehen, Jah will ich preisen."
+      ]
+    },
+    {
+      "verse": 20,
+      "segments": [
+        "Dies ist das Tor Jehovas: Die Gerechten werden durch dasselbe eingehen."
+      ]
+    },
+    {
+      "verse": 21,
+      "segments": [
+        "Ich will dich preisen, denn du hast mich erhört und bist mir zur Rettung geworden."
+      ]
+    },
+    {
+      "verse": 22,
+      "segments": [
+        "Der Stein, den die Bauleute verworfen haben, ist zum Eckstein geworden."
+      ]
+    },
+    {
+      "verse": 23,
+      "segments": [
+        "Von Jehova ist dies geschehen; wunderbar ist es in unseren Augen."
+      ]
+    },
+    {
+      "verse": 24,
+      "segments": [
+        "Dies ist der Tag, den Jehova gemacht hat; frohlocken wir und freuen wir uns in ihm."
+      ]
+    }
+  ],
+  "psalm_luther": [
+    {
+      "verse": 1,
+      "segments": [
+        "Danket dem HERRN; denn er ist freundlich, und seine Güte währet ewiglich."
+      ]
+    },
+    {
+      "verse": 2,
+      "segments": [
+        "Es sage nun Israel: Seine Güte währet ewiglich."
+      ]
+    },
+    {
+      "verse": 3,
+      "segments": [
+        "Es sage nun das Haus Aaron: Seine Güte währet ewiglich."
+      ]
+    },
+    {
+      "verse": 4,
+      "segments": [
+        "Es sagen nun, die den HERRN fürchten: Seine Güte währet ewiglich."
+      ]
+    },
+    {
+      "verse": 5,
+      "segments": [
+        "In der Angst rief ich den HERRN an, und der HERR erhörte mich und tröstete mich."
+      ]
+    },
+    {
+      "verse": 6,
+      "segments": [
+        "Der HERR ist mit mir, darum fürchte ich mich nicht; was können mir Menschen tun?"
+      ]
+    },
+    {
+      "verse": 7,
+      "segments": [
+        "Der HERR ist mit mir, mir zu helfen; und ich will meine Lust sehen an meinen Feinden."
+      ]
+    },
+    {
+      "verse": 8,
+      "segments": [
+        "Es ist gut, auf den HERRN zu vertrauen, und nicht sich verlassen auf Menschen."
+      ]
+    }
+  ],
+  "john": [
+    {
+      "verse": 16,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Denn",
+          "strong": "G1063"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "also",
+          "strong": "G3779"
+        },
+        " hat ",
+        {
+          "kind": "w",
+          "text": "Gott",
+          "strong": "G2316"
+        },
+        " die ",
+        {
+          "kind": "w",
+          "text": "Welt",
+          "strong": "G2889"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "geliebt",
+          "strong": "G25"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "daß",
+          "strong": "G5620"
+        },
+        " er ",
+        {
+          "kind": "w",
+          "text": "seinen",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "eingeborenen",
+          "strong": "G3439"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Sohn",
+          "strong": "G5207"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gab",
+          "strong": "G1325"
+        },
+        ", auf ",
+        {
+          "kind": "w",
+          "text": "daß",
+          "strong": "G2443"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "jeder",
+          "strong": "G3956"
+        },
+        ", der ",
+        {
+          "kind": "w",
+          "text": "an",
+          "strong": "G1519"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihn",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "glaubt",
+          "strong": "G4100"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "nicht",
+          "strong": "G3361"
+        },
+        " verloren ",
+        {
+          "kind": "w",
+          "text": "gehe",
+          "strong": "G622",
+          "strongs": [
+            "G622",
+            "G622"
+          ]
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "sondern",
+          "strong": "G235"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ewiges",
+          "strong": "G166"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Leben",
+          "strong": "G2222"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "habe",
+          "strong": "G2192"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 17,
+      "segments": [
+        "Denn Gott hat seinen Sohn nicht in die Welt gesandt, auf daß er die Welt richte, sondern auf daß die Welt durch ihn errettet werde."
+      ]
+    },
+    {
+      "verse": 18,
+      "segments": [
+        "Wer an ihn glaubt, wird nicht gerichtet; wer aber nicht glaubt, ist schon gerichtet, weil er nicht geglaubt hat an den Namen des eingeborenen Sohnes Gottes."
+      ]
+    },
+    {
+      "verse": 19,
+      "segments": [
+        "Dies aber ist das Gericht, daß das Licht in die Welt gekommen ist, und die Menschen haben die Finsternis mehr geliebt als das Licht, denn ihre Werke waren böse."
+      ]
+    },
+    {
+      "verse": 20,
+      "segments": [
+        "Denn jeder, der Arges tut, haßt das Licht und kommt nicht zu dem Lichte, auf daß seine Werke nicht bloßgestellt werden;"
+      ]
+    },
+    {
+      "verse": 21,
+      "segments": [
+        "wer aber die Wahrheit tut, kommt zu dem Lichte, auf daß seine Werke offenbar werden, daß sie in Gott gewirkt sind."
+      ]
+    },
+    {
+      "verse": 22,
+      "segments": [
+        "Nach diesem kam Jesus und seine Jünger in das Land Judäa, und daselbst verweilte er mit ihnen und taufte."
+      ]
+    },
+    {
+      "verse": 23,
+      "segments": [
+        "Aber auch Johannes taufte zu Aenon, nahe bei Salim, weil viel Wasser daselbst war; und sie kamen hin und wurden getauft."
+      ]
+    },
+    {
+      "verse": 24,
+      "segments": [
+        "Denn Johannes war noch nicht ins Gefängnis geworfen."
+      ]
+    },
+    {
+      "verse": 25,
+      "segments": [
+        "Es entstand nun eine Streitfrage unter den Jüngern Johannes' mit einem Juden über die Reinigung."
+      ]
+    },
+    {
+      "verse": 26,
+      "segments": [
+        "Und sie kamen zu Johannes und sprachen zu ihm: Rabbi, der jenseit des Jordan bei dir war, dem du Zeugnis gegeben hast, siehe, der tauft, und alle kommen zu ihm."
+      ]
+    },
+    {
+      "verse": 27,
+      "segments": [
+        "Johannes antwortete und sprach: Ein Mensch kann nichts empfangen, es sei ihm denn aus dem Himmel gegeben."
+      ]
+    },
+    {
+      "verse": 28,
+      "segments": [
+        "Ihr selbst gebet mir Zeugnis, daß ich sagte: Ich bin nicht der Christus, sondern daß ich vor ihm hergesandt bin."
+      ]
+    },
+    {
+      "verse": 29,
+      "segments": [
+        "Der die Braut hat, ist der Bräutigam; der Freund des Bräutigams aber, der dasteht und ihn hört, ist hoch erfreut über die Stimme des Bräutigams; diese meine Freude nun ist erfüllt."
+      ]
+    },
+    {
+      "verse": 30,
+      "segments": [
+        "Er muß wachsen, ich aber abnehmen."
+      ]
+    },
+    {
+      "verse": 31,
+      "segments": [
+        "Der von oben kommt, ist über allen; der von der Erde ist, ist von der Erde und redet von der Erde. Der vom Himmel kommt, ist über allen,"
+      ]
+    },
+    {
+      "verse": 32,
+      "segments": [
+        "[und]was er gesehen und gehört hat, dieses bezeugt er; und sein Zeugnis nimmt niemand an."
+      ]
+    },
+    {
+      "verse": 33,
+      "segments": [
+        "Wer sein Zeugnis angenommen hat, hat besiegelt, daß Gott wahrhaftig ist."
+      ]
+    },
+    {
+      "verse": 34,
+      "segments": [
+        "Denn der, welchen Gott gesandt hat, redet die Worte Gottes; denn Gott gibt den Geist nicht nach Maß."
+      ]
+    },
+    {
+      "verse": 35,
+      "segments": [
+        "Der Vater liebt den Sohn und hat alles in seine Hand gegeben."
+      ]
+    }
+  ],
+  "kings": [
+    {
+      "verse": 57,
+      "segments": [
+        "Jehova, unser Gott, sei mit uns, so wie er mit unseren Vätern gewesen ist; er verlasse uns nicht und verstoße uns nicht:"
+      ]
+    },
+    {
+      "verse": 58,
+      "segments": [
+        "um unser Herz zu ihm zu neigen, damit wir auf allen seinen Wegen wandeln und seine Gebote und seine Satzungen und seine Rechte beobachten, die er unseren Vätern geboten hat."
+      ]
+    },
+    {
+      "verse": 59,
+      "segments": [
+        "Und diese meine Worte, die ich vor Jehova gefleht habe, mögen Jehova, unserem Gott, nahe sein Tag und Nacht, daß er das Recht seines Knechtes und das Recht seines Volkes Israel ausführe, je nachdem der Tag es erfordert;"
+      ]
+    },
+    {
+      "verse": 60,
+      "segments": [
+        "damit alle Völker der Erde erkennen, daß Jehova Gott ist, keiner mehr."
+      ]
+    },
+    {
+      "verse": 61,
+      "segments": [
+        "Und euer Herz sei ungeteilt mit Jehova, unserem Gott, um in seinen Satzungen zu wandeln und seine Gebote zu beobachten, wie es an diesem Tage ist."
+      ]
+    },
+    {
+      "verse": 62,
+      "segments": [
+        "Und der König und ganz Israel mit ihm opferten Schlachtopfer vor Jehova."
+      ]
+    },
+    {
+      "verse": 63,
+      "segments": [
+        "Und Salomo schlachtete als Friedensopfer, das er Jehova opferte, zweiundzwanzigtausend Rinder und hundertundzwanzigtausend Schafe. Und der König und alle Kinder Israel weihten das Haus Jehovas ein."
+      ]
+    },
+    {
+      "verse": 64,
+      "segments": [
+        "An selbigem Tage heiligte der König die Mitte des Hofes, die vor dem Hause Jehovas lag; denn er opferte daselbst das Brandopfer und das Speisopfer und die Fettstücke der Friedensopfer; denn der eherne Altar, der vor Jehova stand, war zu klein, um das Brandopfer und das Speisopfer und die Fettstücke der Friedensopfer zu fassen."
+      ]
+    },
+    {
+      "verse": 65,
+      "segments": [
+        "Und so feierten Salomo und ganz Israel mit ihm, eine große Versammlung, von dem Eingang Hamaths bis an den Fluß Ägyptens, zu selbiger Zeit das Fest vor Jehova, unserem Gott, sieben Tage und sieben Tage, vierzehn Tage."
+      ]
+    },
+    {
+      "verse": 66,
+      "segments": [
+        "Am achten Tage entließ er das Volk; und sie segneten den König und gingen nach ihren Zelten, fröhlich und guten Mutes wegen all des Guten, das Jehova seinem Knechte David und seinem Volke Israel erwiesen hatte."
+      ]
+    }
+  ],
+  "search": {
+    "kind": "scripture",
+    "query": "Liebe",
+    "needles": [
+      "Liebe"
+    ],
+    "total": 500,
+    "page": 1,
+    "pageCount": 20,
+    "book": null,
+    "bookCounts": [
+      {
+        "book": 1,
+        "count": 14
+      },
+      {
+        "book": 2,
+        "count": 5
+      },
+      {
+        "book": 3,
+        "count": 19
+      },
+      {
+        "book": 4,
+        "count": 18
+      },
+      {
+        "book": 5,
+        "count": 21
+      },
+      {
+        "book": 6,
+        "count": 2
+      },
+      {
+        "book": 7,
+        "count": 4
+      },
+      {
+        "book": 8,
+        "count": 1
+      },
+      {
+        "book": 9,
+        "count": 9
+      },
+      {
+        "book": 10,
+        "count": 8
+      },
+      {
+        "book": 11,
+        "count": 4
+      },
+      {
+        "book": 12,
+        "count": 0
+      },
+      {
+        "book": 13,
+        "count": 0
+      },
+      {
+        "book": 14,
+        "count": 5
+      },
+      {
+        "book": 15,
+        "count": 1
+      },
+      {
+        "book": 16,
+        "count": 1
+      },
+      {
+        "book": 17,
+        "count": 1
+      },
+      {
+        "book": 18,
+        "count": 3
+      },
+      {
+        "book": 19,
+        "count": 47
+      },
+      {
+        "book": 20,
+        "count": 37
+      },
+      {
+        "book": 21,
+        "count": 5
+      },
+      {
+        "book": 22,
+        "count": 23
+      },
+      {
+        "book": 23,
+        "count": 16
+      },
+      {
+        "book": 24,
+        "count": 6
+      },
+      {
+        "book": 25,
+        "count": 2
+      },
+      {
+        "book": 26,
+        "count": 7
+      },
+      {
+        "book": 27,
+        "count": 1
+      },
+      {
+        "book": 28,
+        "count": 9
+      },
+      {
+        "book": 29,
+        "count": 0
+      },
+      {
+        "book": 30,
+        "count": 3
+      },
+      {
+        "book": 31,
+        "count": 0
+      },
+      {
+        "book": 32,
+        "count": 0
+      },
+      {
+        "book": 33,
+        "count": 2
+      },
+      {
+        "book": 34,
+        "count": 0
+      },
+      {
+        "book": 35,
+        "count": 0
+      },
+      {
+        "book": 36,
+        "count": 1
+      },
+      {
+        "book": 37,
+        "count": 0
+      },
+      {
+        "book": 38,
+        "count": 3
+      },
+      {
+        "book": 39,
+        "count": 1
+      },
+      {
+        "book": 40,
+        "count": 12
+      },
+      {
+        "book": 41,
+        "count": 6
+      },
+      {
+        "book": 42,
+        "count": 11
+      },
+      {
+        "book": 43,
+        "count": 35
+      },
+      {
+        "book": 44,
+        "count": 0
+      },
+      {
+        "book": 45,
+        "count": 13
+      },
+      {
+        "book": 46,
+        "count": 16
+      },
+      {
+        "book": 47,
+        "count": 13
+      },
+      {
+        "book": 48,
+        "count": 4
+      },
+      {
+        "book": 49,
+        "count": 14
+      },
+      {
+        "book": 50,
+        "count": 5
+      },
+      {
+        "book": 51,
+        "count": 6
+      },
+      {
+        "book": 52,
+        "count": 7
+      },
+      {
+        "book": 53,
+        "count": 3
+      },
+      {
+        "book": 54,
+        "count": 5
+      },
+      {
+        "book": 55,
+        "count": 8
+      },
+      {
+        "book": 56,
+        "count": 4
+      },
+      {
+        "book": 57,
+        "count": 3
+      },
+      {
+        "book": 58,
+        "count": 4
+      },
+      {
+        "book": 59,
+        "count": 3
+      },
+      {
+        "book": 60,
+        "count": 7
+      },
+      {
+        "book": 61,
+        "count": 2
+      },
+      {
+        "book": 62,
+        "count": 26
+      },
+      {
+        "book": 63,
+        "count": 4
+      },
+      {
+        "book": 64,
+        "count": 2
+      },
+      {
+        "book": 65,
+        "count": 3
+      },
+      {
+        "book": 66,
+        "count": 5
+      }
+    ],
+    "suggestion": null,
+    "hits": [
+      {
+        "book": 1,
+        "chapter": 2,
+        "verse": 9,
+        "segments": [
+          "Und ",
+          {
+            "kind": "w",
+            "text": "Jehova",
+            "strong": "H3068"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "Gott",
+            "strong": "H430"
+          },
+          " ließ ",
+          {
+            "kind": "w",
+            "text": "aus",
+            "strong": "H4480"
+          },
+          " dem ",
+          {
+            "kind": "w",
+            "text": "Erdboden",
+            "strong": "H127"
+          },
+          " allerlei ",
+          {
+            "kind": "w",
+            "text": "Bäume",
+            "strong": "H6086"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "wachsen",
+            "strong": "H6779"
+          },
+          ", lieblich ",
+          {
+            "kind": "w",
+            "text": "anzusehen",
+            "strong": "H4758"
+          },
+          " und ",
+          {
+            "kind": "w",
+            "text": "gut",
+            "strong": "H2896"
+          },
+          " zur ",
+          {
+            "kind": "w",
+            "text": "Speise",
+            "strong": "H3978"
+          },
+          "; und den ",
+          {
+            "kind": "w",
+            "text": "Baum",
+            "strong": "H6086"
+          },
+          " des ",
+          {
+            "kind": "w",
+            "text": "Lebens",
+            "strong": "H2416"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "in",
+            "strong": "H8432"
+          },
+          " der Mitte des Gartens, und den ",
+          {
+            "kind": "w",
+            "text": "Baum",
+            "strong": "H6086"
+          },
+          " der ",
+          {
+            "kind": "w",
+            "text": "Erkenntnis",
+            "strong": "H1847"
+          },
+          " des ",
+          {
+            "kind": "w",
+            "text": "Guten",
+            "strong": "H2896"
+          },
+          " und ",
+          {
+            "kind": "w",
+            "text": "Bösen",
+            "strong": "H7451"
+          },
+          "."
+        ]
+      },
+      {
+        "book": 1,
+        "chapter": 8,
+        "verse": 21,
+        "segments": [
+          "Und ",
+          {
+            "kind": "w",
+            "text": "Jehova",
+            "strong": "H3068"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "roch",
+            "strong": "H7306"
+          },
+          " den ",
+          {
+            "kind": "w",
+            "text": "lieblichen",
+            "strong": "H5207"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "Geruch",
+            "strong": "H7381"
+          },
+          ", und ",
+          {
+            "kind": "w",
+            "text": "Jehova",
+            "strong": "H3068"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "sprach",
+            "strong": "H559"
+          },
+          " in seinem ",
+          {
+            "kind": "w",
+            "text": "Herzen",
+            "strong": "H3820"
+          },
+          ": ",
+          {
+            "kind": "w",
+            "text": "Nicht",
+            "strong": "H3254"
+          },
+          " mehr will ich hinfort den ",
+          {
+            "kind": "w",
+            "text": "Erdboden",
+            "strong": "H127"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "verfluchen",
+            "strong": "H7043"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "um",
+            "strong": "H5668"
+          },
+          " des ",
+          {
+            "kind": "w",
+            "text": "Menschen",
+            "strong": "H120"
+          },
+          " willen; denn das ",
+          {
+            "kind": "w",
+            "text": "Dichten",
+            "strong": "H3336"
+          },
+          " des menschlichen ",
+          {
+            "kind": "w",
+            "text": "Herzens",
+            "strong": "H3820"
+          },
+          " ist ",
+          {
+            "kind": "w",
+            "text": "böse",
+            "strong": "H7451"
+          },
+          " von seiner ",
+          {
+            "kind": "w",
+            "text": "Jugend",
+            "strong": "H5271"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "an",
+            "strong": "H413"
+          },
+          "; und ",
+          {
+            "kind": "w",
+            "text": "nicht",
+            "strong": "H3254"
+          },
+          " mehr will ich hinfort alles ",
+          {
+            "kind": "w",
+            "text": "Lebendige",
+            "strong": "H2416"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "schlagen",
+            "strong": "H5221"
+          },
+          ", wie ich ",
+          {
+            "kind": "w",
+            "text": "getan",
+            "strong": "H6213"
+          },
+          " habe."
+        ]
+      },
+      {
+        "book": 1,
+        "chapter": 22,
+        "verse": 2,
+        "segments": [
+          "Und ",
+          {
+            "kind": "w",
+            "text": "er",
+            "strong": "H559"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "sprach",
+            "strong": "H559"
+          },
+          ": ",
+          {
+            "kind": "w",
+            "text": "Nimm",
+            "strong": "H3947"
+          },
+          " deinen ",
+          {
+            "kind": "w",
+            "text": "Sohn",
+            "strong": "H1121"
+          },
+          ", deinen ",
+          {
+            "kind": "w",
+            "text": "einzigen",
+            "strong": "H3173"
+          },
+          ", den du lieb ",
+          {
+            "kind": "w",
+            "text": "hast",
+            "strong": "H157"
+          },
+          ", den ",
+          {
+            "kind": "w",
+            "text": "Isaak",
+            "strong": "H3327"
+          },
+          ", und ziehe ",
+          {
+            "kind": "w",
+            "text": "hin",
+            "strong": "H3212"
+          },
+          " in das ",
+          {
+            "kind": "w",
+            "text": "Land",
+            "strong": "H776"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "Morija",
+            "strong": "H4179"
+          },
+          ", und opfere ihn daselbst als ",
+          {
+            "kind": "w",
+            "text": "Brandopfer",
+            "strong": "H5930"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "auf",
+            "strong": "H5927"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "einem",
+            "strong": "H259"
+          },
+          " der ",
+          {
+            "kind": "w",
+            "text": "Berge",
+            "strong": "H2022"
+          },
+          ", den ich dir sagen werde."
+        ]
+      },
+      {
+        "book": 1,
+        "chapter": 24,
+        "verse": 67,
+        "segments": [
+          "Und ",
+          {
+            "kind": "w",
+            "text": "Isaak",
+            "strong": "H3327"
+          },
+          " führte sie in das ",
+          {
+            "kind": "w",
+            "text": "Zelt",
+            "strong": "H168"
+          },
+          " seiner ",
+          {
+            "kind": "w",
+            "text": "Mutter",
+            "strong": "H517"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "Sara",
+            "strong": "H8283"
+          },
+          ", und ",
+          {
+            "kind": "w",
+            "text": "er",
+            "strong": "H935"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "nahm",
+            "strong": "H3947"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "Rebekka",
+            "strong": "H7259"
+          },
+          ", und sie wurde sein ",
+          {
+            "kind": "w",
+            "text": "Weib",
+            "strong": "H802"
+          },
+          ", und er hatte sie ",
+          {
+            "kind": "w",
+            "text": "lieb",
+            "strong": "H157"
+          },
+          ". Und ",
+          {
+            "kind": "w",
+            "text": "Isaak",
+            "strong": "H3327"
+          },
+          " ",
+          {
+            "kind": "w",
+            "text": "tröstete",
+            "strong": "H5162"
+          },
+          " sich ",
+          {
+            "kind": "w",
+            "text": "nach",
+            "strong": "H310"
+          },
+          " dem Tode seiner ",
+          {
+            "kind": "w",
+            "text": "Mutter",
+            "strong": "H517"
+          },
+          "."
+        ]
+      }
+    ]
+  },
+  "strong": {
+    "strong": "G25",
+    "found": true,
+    "entry": {
+      "strong": "G25",
+      "lemma": "ἀγαπάω",
+      "transliteration": "agapáō",
+      "pronunciation": "ag-ap-ah'-o",
+      "definitionHtml": "to love; compare <a class=\"strong-link\" href=\"/G2316\">G2316</a> and <a class=\"verse-ref\" href=\"/Joh3,16\" data-book=\"43\" data-chapter=\"3\" data-verse=\"16\">Joh 3:16</a>",
+      "derivationHtml": null,
+      "kjvDefinitionHtml": "(be-)love(-ed).",
+      "germanTranslation": null,
+      "seeAlso": [],
+      "language": "grc",
+      "licenseHtml": "Seed",
+      "usageNotesHtml": null
+    },
+    "morphology": {
+      "code": "V-AAI-3S",
+      "partOfSpeech": "morph.pos.verb",
+      "features": [
+        {
+          "feature": "morph.feature.tense",
+          "value": "morph.tense.aorist"
+        },
+        {
+          "feature": "morph.feature.voice",
+          "value": "morph.voice.active"
+        },
+        {
+          "feature": "morph.feature.mood",
+          "value": "morph.mood.indicative"
+        },
+        {
+          "feature": "morph.feature.person",
+          "value": "morph.person.third"
+        },
+        {
+          "feature": "morph.feature.number",
+          "value": "morph.number.singular"
+        }
+      ],
+      "unknown": []
+    },
+    "original": {
+      "word": "ἠγάπησεν",
+      "morph": "V-AAI-3S",
+      "lemma": null,
+      "resourceId": "SEEDGRC"
+    }
+  }
+}

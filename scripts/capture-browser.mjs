@@ -30,7 +30,10 @@ export async function captureEpisode(moduleURL, options, record) {
     throw new Error('Use --update-framing with the episode screenshot directory.');
   const output = path.resolve(values.output ?? path.join(episode,'screenshots'));
   const { chromium } = require('playwright');
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({
+    args: ['--lang=de-DE'],
+    env: { ...process.env, LANG: 'de_DE.UTF-8', LANGUAGE: 'de_DE.UTF-8' }
+  });
   await mkdir(output, { recursive: true });
   const stage = await mkdtemp(path.join(output,'.capture-'));
   const frames = new Map();
