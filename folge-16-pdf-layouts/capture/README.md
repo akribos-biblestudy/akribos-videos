@@ -2,6 +2,8 @@
 
 [Aufnahmeskript](capture.mjs) und [Szenen](../episode.json) zeigen den Weg vom Kontomenü über die drei PDF-Beispiele bis zum fertigen Export.
 
+Diese Fassung wurde mit Akribos Web 2.0.4 und Typst 0.15.1 aufgenommen. Alle drei Beispielseiten stammen direkt aus den im Konto verlinkten PDFs mit der aktuellen Leseschrift „Akribos Text“. Das letzte Bild zeigt den tatsächlichen Download aus der Ausarbeitung.
+
 ## Lokale Demodaten
 
 Starte die Webanwendung lokal mit Typst und einer eigenen Testdatenbank. Verwende ein Passwortkonto mit der Endung `@demo.invalid`, einer abgeschlossenen Produkttour und einer eigenen Ausarbeitung. Die Aufnahmen zeigen „Lea Beispiel“, die Werke ELB1905 und GERKINGCOMMENTS sowie „In seiner Liebe bleiben“ zu Johannes 15,9. Für eine andere Testausarbeitung gib deren UUID in `AKRIBOS_PDF_DOCUMENT` an. Alle sichtbaren Daten müssen für die Veröffentlichung vorgesehen sein.
