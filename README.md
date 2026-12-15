@@ -2,32 +2,34 @@
 
 Hier liegen die Quellen aller 22 Akribos-Erklärvideos. Du kannst jede Folge aus einem normalen Git-Klon bis zum fertigen Film rendern. Die Projekte, Bildschirmaufnahmen, Schriften, Grafiken, Sprachaufnahmen, Musik, Effekte und Untertitel sind enthalten. Die 250 Schnittclips und 22 fertigen Filme entstehen lokal.
 
+[Alle 22 Folgen auf YouTube ansehen](https://www.youtube.com/playlist?list=PLK7YtiuUCvV8) · [Medienpaket für die Akribos-Hilfe](https://github.com/akribos-biblestudy/akribos-videos/releases/tag/web-media-2)
+
 [So renderst du die Videos](#videos-lokal-rendern) · [YouTube-Titel, Beschreibungen und Schlagwörter](youtube/README.md) · [Alle Vorschaubilder](youtube/thumbnail-uebersicht.jpg) · [Kanalbanner](youtube/akribos-kanalbanner.jpg)
 
-| Folge | Thema und Projektdateien | Dauer | YouTube-Thumbnail |
+| Auf YouTube | Thema und Projektdateien | Dauer | Vorschaubild |
 | --- | --- | --- | --- |
-| 01 | [Akribos kennenlernen](folge-01-erklaervideo/README.md) | 1:00 | [Thumbnail](folge-01-erklaervideo/youtube-thumbnail.jpg) |
-| 02 | [Wo finde ich was in Akribos?](folge-02-orientierung/README.md) | 0:41 | [Thumbnail](folge-02-orientierung/youtube-thumbnail.jpg) |
-| 03 | [Tabs miteinander verknüpfen](folge-03-tab-verknuepfungen/README.md) | 0:43 | [Thumbnail](folge-03-tab-verknuepfungen/youtube-thumbnail.jpg) |
-| 04 | [Wörter und Formulierungen suchen](folge-04-suche/README.md) | 0:56 | [Thumbnail](folge-04-suche/youtube-thumbnail.jpg) |
-| 05 | [Strong-Suche auf Griechisch und Hebräisch](folge-05-strong-suche/README.md) | 1:01 | [Thumbnail](folge-05-strong-suche/youtube-thumbnail.jpg) |
-| 06 | [Arbeitsbereiche und Layouts einrichten](folge-06-arbeitsbereiche-layouts/README.md) | 1:22 | [Thumbnail](folge-06-arbeitsbereiche-layouts/youtube-thumbnail.jpg) |
-| 07 | [Verse markieren und kopieren](folge-07-verse-markieren-und-kopieren/README.md) | 1:05 | [Thumbnail](folge-07-verse-markieren-und-kopieren/youtube-thumbnail.jpg) |
-| 08 | [Bibelstellen zu einem Thema sammeln](folge-08-stellensammlungen/README.md) | 0:55 | [Thumbnail](folge-08-stellensammlungen/youtube-thumbnail.jpg) |
-| 09 | [Notizen mit dem Bibeltext verknüpfen](folge-09-notizen-am-bibeltext/README.md) | 1:20 | [Thumbnail](folge-09-notizen-am-bibeltext/youtube-thumbnail.jpg) |
-| 10 | [Ausarbeitungen auf dem Board organisieren](folge-10-ausarbeitungen-organisieren/README.md) | 0:43 | [Thumbnail](folge-10-ausarbeitungen-organisieren/youtube-thumbnail.jpg) |
-| 11 | [Eine Ausarbeitung für den Einsatz vorbereiten](folge-11-ausarbeitungen-bearbeiten/README.md) | 0:47 | [Thumbnail](folge-11-ausarbeitungen-bearbeiten/youtube-thumbnail.jpg) |
-| 12 | [Notizen und Ausarbeitungen weitergeben](folge-12-dokumente-teilen/README.md) | 0:56 | [Thumbnail](folge-12-dokumente-teilen/youtube-thumbnail.jpg) |
-| 13 | [Notizen importieren und exportieren](folge-13-notizen-import-export/README.md) | 1:37 | [Thumbnail](folge-13-notizen-import-export/youtube-thumbnail.jpg) |
-| 14 | [Die Bibelausgaben in Akribos](folge-14-bibelausgaben/README.md) | 1:24 | [Thumbnail](folge-14-bibelausgaben/youtube-thumbnail.jpg) |
-| 15 | [Feedback an Akribos geben](folge-15-feedback/README.md) | 0:43 | [Thumbnail](folge-15-feedback/youtube-thumbnail.jpg) |
-| 16 | [PDF-Layouts wählen und vergleichen](folge-16-pdf-layouts/README.md) | 0:45 | [Thumbnail](folge-16-pdf-layouts/youtube-thumbnail.jpg) |
-| 17 | [Die Akribos-App kennenlernen](folge-17-app-rundgang/README.md) | 0:36 | [Thumbnail](folge-17-app-rundgang/youtube-thumbnail.jpg) |
-| 18 | [Auf einem E-Book-Reader lesen](folge-18-eink-reader/README.md) | 0:32 | [Thumbnail](folge-18-eink-reader/youtube-thumbnail.jpg) |
-| 19 | [Johannes in zwei Wochen](folge-19-leseplan-erstellen/README.md) | 1:04 | [Thumbnail](folge-19-leseplan-erstellen/youtube-thumbnail.jpg) |
-| 20 | [Am Rechner anfangen, am Handy weiterlesen](folge-20-leseplan-app/README.md) | 0:55 | [Thumbnail](folge-20-leseplan-app/youtube-thumbnail.jpg) |
-| 21 | [Einen Lesetag nachholen](folge-21-lesetag-nachholen/README.md) | 0:45 | [Thumbnail](folge-21-lesetag-nachholen/youtube-thumbnail.jpg) |
-| 22 | [Ein Leseplan für den Hauskreis](folge-22-leseplan-teilen/README.md) | 0:44 | [Thumbnail](folge-22-leseplan-teilen/youtube-thumbnail.jpg) |
+| [Folge 01](https://youtu.be/SMtL3a_sOTc) | [Akribos kennenlernen](folge-01-erklaervideo/README.md) | 1:00 | [Thumbnail](folge-01-erklaervideo/youtube-thumbnail.jpg) |
+| [Folge 02](https://youtu.be/ar054rTqMLc) | [Wo finde ich was in Akribos?](folge-02-orientierung/README.md) | 0:41 | [Thumbnail](folge-02-orientierung/youtube-thumbnail.jpg) |
+| [Folge 03](https://youtu.be/c5wGdQeEZj4) | [Tabs miteinander verknüpfen](folge-03-tab-verknuepfungen/README.md) | 0:43 | [Thumbnail](folge-03-tab-verknuepfungen/youtube-thumbnail.jpg) |
+| [Folge 04](https://youtu.be/Ni96nprvBIw) | [Wörter und Formulierungen suchen](folge-04-suche/README.md) | 0:56 | [Thumbnail](folge-04-suche/youtube-thumbnail.jpg) |
+| [Folge 05](https://youtu.be/qYgVE3Z3WJ8) | [Strong-Suche auf Griechisch und Hebräisch](folge-05-strong-suche/README.md) | 1:01 | [Thumbnail](folge-05-strong-suche/youtube-thumbnail.jpg) |
+| [Folge 06](https://youtu.be/nfe3IINS9pY) | [Arbeitsbereiche und Layouts einrichten](folge-06-arbeitsbereiche-layouts/README.md) | 1:22 | [Thumbnail](folge-06-arbeitsbereiche-layouts/youtube-thumbnail.jpg) |
+| [Folge 07](https://youtu.be/GH8brghdB8E) | [Verse markieren und kopieren](folge-07-verse-markieren-und-kopieren/README.md) | 1:05 | [Thumbnail](folge-07-verse-markieren-und-kopieren/youtube-thumbnail.jpg) |
+| [Folge 08](https://youtu.be/SRQzyYHg74g) | [Bibelstellen zu einem Thema sammeln](folge-08-stellensammlungen/README.md) | 0:55 | [Thumbnail](folge-08-stellensammlungen/youtube-thumbnail.jpg) |
+| [Folge 09](https://youtu.be/z_bkDD9Tvv4) | [Notizen mit dem Bibeltext verknüpfen](folge-09-notizen-am-bibeltext/README.md) | 1:20 | [Thumbnail](folge-09-notizen-am-bibeltext/youtube-thumbnail.jpg) |
+| [Folge 10](https://youtu.be/jrRoKHlTUBk) | [Ausarbeitungen auf dem Board organisieren](folge-10-ausarbeitungen-organisieren/README.md) | 0:43 | [Thumbnail](folge-10-ausarbeitungen-organisieren/youtube-thumbnail.jpg) |
+| [Folge 11](https://youtu.be/n6M85vM7Z-w) | [Eine Ausarbeitung für den Einsatz vorbereiten](folge-11-ausarbeitungen-bearbeiten/README.md) | 0:47 | [Thumbnail](folge-11-ausarbeitungen-bearbeiten/youtube-thumbnail.jpg) |
+| [Folge 12](https://youtu.be/ALmkR6TNSEM) | [Notizen und Ausarbeitungen weitergeben](folge-12-dokumente-teilen/README.md) | 0:56 | [Thumbnail](folge-12-dokumente-teilen/youtube-thumbnail.jpg) |
+| [Folge 13](https://youtu.be/HIjNsUnBhxU) | [Notizen importieren und exportieren](folge-13-notizen-import-export/README.md) | 1:37 | [Thumbnail](folge-13-notizen-import-export/youtube-thumbnail.jpg) |
+| [Folge 14](https://youtu.be/1n5i0aS2cCM) | [Die Bibelausgaben in Akribos](folge-14-bibelausgaben/README.md) | 1:24 | [Thumbnail](folge-14-bibelausgaben/youtube-thumbnail.jpg) |
+| [Folge 15](https://youtu.be/8ppO4cavcTg) | [Feedback an Akribos geben](folge-15-feedback/README.md) | 0:43 | [Thumbnail](folge-15-feedback/youtube-thumbnail.jpg) |
+| [Folge 16](https://youtu.be/xdfyIy2VXB8) | [PDF-Layouts wählen und vergleichen](folge-16-pdf-layouts/README.md) | 0:45 | [Thumbnail](folge-16-pdf-layouts/youtube-thumbnail.jpg) |
+| [Folge 17](https://youtu.be/Pi0tFlubl-A) | [Die Akribos-App kennenlernen](folge-17-app-rundgang/README.md) | 0:36 | [Thumbnail](folge-17-app-rundgang/youtube-thumbnail.jpg) |
+| [Folge 18](https://youtu.be/78CPESxR6k4) | [Auf einem E-Book-Reader lesen](folge-18-eink-reader/README.md) | 0:32 | [Thumbnail](folge-18-eink-reader/youtube-thumbnail.jpg) |
+| [Folge 19](https://youtu.be/81ufsGPQ83E) | [Johannes in zwei Wochen](folge-19-leseplan-erstellen/README.md) | 1:04 | [Thumbnail](folge-19-leseplan-erstellen/youtube-thumbnail.jpg) |
+| [Folge 20](https://youtu.be/PrfhotFSkMw) | [Am Rechner anfangen, am Handy weiterlesen](folge-20-leseplan-app/README.md) | 0:55 | [Thumbnail](folge-20-leseplan-app/youtube-thumbnail.jpg) |
+| [Folge 21](https://youtu.be/O9S56h7f-lI) | [Einen Lesetag nachholen](folge-21-lesetag-nachholen/README.md) | 0:45 | [Thumbnail](folge-21-lesetag-nachholen/youtube-thumbnail.jpg) |
+| [Folge 22](https://youtu.be/Qv3_rZzv8G8) | [Ein Leseplan für den Hauskreis](folge-22-leseplan-teilen/README.md) | 0:44 | [Thumbnail](folge-22-leseplan-teilen/youtube-thumbnail.jpg) |
 
 Die Folgen 19 bis 22 begleiten den Leseplan **Johannes in zwei Wochen**. Du kannst im [Browser einen Plan erstellen](folge-19-leseplan-erstellen/README.md), [am Handy weiterlesen](folge-20-leseplan-app/README.md), [einen verpassten Lesetag nachholen](folge-21-lesetag-nachholen/README.md) oder [eine Vorlage für den Hauskreis teilen](folge-22-leseplan-teilen/README.md).
 
