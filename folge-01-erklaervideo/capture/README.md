@@ -1,6 +1,6 @@
 # Screenshots für Folge 01 aufnehmen
 
-Die 15 Web-Screenshots aus dem Webstand `0d93e77` liegen in [../screenshots/](../screenshots/). Um einen davon zu ersetzen, öffnet Playwright Akribos in Chromium, stellt die konfigurierte Ansicht ein und speichert ein hochauflösendes PNG. Der Vollbildvers und die Abschlussgrafik sind direkt in EffectCraft gestaltet. Das Smartphone in Szene 13 zeigt den Reader der Flutter-App. Für eine neue Aufnahme folge der [Anleitung von Folge 17](../../folge-17-app-rundgang/capture/README.md). Das Skript [capture-mobile.py](../../scripts/capture-mobile.py) aktualisiert dabei auch `../screenshots/15-android-app-lesen.png`.
+Die 15 Web-Screenshots aus dem Webstand `0d93e77` liegen in [../screenshots/](../screenshots/). Um einen davon zu ersetzen, öffnet Playwright Akribos in Chromium, stellt die konfigurierte Ansicht ein und speichert ein hochauflösendes PNG. Der Vollbildvers und die Abschlussgrafik sind direkt in EffectCraft gestaltet. Die Aufnahme für das Smartphone in Szene 13 stammt aus der Flutter-App 1.0.1 und hat 1280 × 2856 Pixel. Für eine neue Aufnahme folge der [Anleitung von Folge 17](../../folge-17-app-rundgang/capture/README.md). Das Skript [capture-mobile.py](../../scripts/capture-mobile.py) aktualisiert dabei auch `../screenshots/15-android-app-lesen.png`.
 
 ## Einrichtung
 

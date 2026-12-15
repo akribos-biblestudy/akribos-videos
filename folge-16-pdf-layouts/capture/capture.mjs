@@ -26,7 +26,7 @@ const context = await browser.newContext({
   colorScheme: 'light', locale: 'de-DE', timezoneId: 'Europe/Berlin'
 });
 const page = await context.newPage();
-page.setDefaultTimeout(15000);
+page.setDefaultTimeout(60000);
 const frame = n => join(stage, basename(spec.scenes[n-1].image));
 const button = name => page.getByRole('button', {name, exact: true});
 const pdfForm = page.locator('form:has(input[name=pdfTemplate])');

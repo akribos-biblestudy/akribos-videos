@@ -1254,5 +1254,3426 @@
       "lemma": null,
       "resourceId": "SEEDGRC"
     }
-  }
+  },
+  "john5": [
+    {
+      "verse": 1,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Nach",
+          "strong": "G3326"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "diesem",
+          "strong": "G5023"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2258"
+        },
+        " ein ",
+        {
+          "kind": "w",
+          "text": "Fest",
+          "strong": "G1859"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Juden",
+          "strong": "G2453"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ging ",
+        {
+          "kind": "w",
+          "text": "hinauf",
+          "strong": "G305"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nach",
+          "strong": "G1519"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jerusalem",
+          "strong": "G2414"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 2,
+      "segments": [
+        "Es ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G2076"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "in",
+          "strong": "G1722"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jerusalem",
+          "strong": "G2414"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "bei",
+          "strong": "G1909"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dem",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Schaftor",
+          "strong": "G4262"
+        },
+        " ein ",
+        {
+          "kind": "w",
+          "text": "Teich",
+          "strong": "G2861"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G1909"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hebräisch",
+          "strong": "G1447"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bethesda",
+          "strong": "G964"
+        },
+        " zubenamt ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G1951"
+        },
+        ", welcher ",
+        {
+          "kind": "w",
+          "text": "fünf",
+          "strong": "G4002"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Säulenhallen",
+          "strong": "G4745"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hat",
+          "strong": "G2192"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 3,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "In",
+          "strong": "G1722"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "diesen",
+          "strong": "G5025"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "lag",
+          "strong": "G2621"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "eine",
+          "strong": "G4183"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Menge",
+          "strong": "G4128"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Kranker",
+          "strong": "G770"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "Blinder",
+          "strong": "G5185"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "Lahmer",
+          "strong": "G5560"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "Dürrer",
+          "strong": "G3584"
+        },
+        ", [die auf die ",
+        {
+          "kind": "w",
+          "text": "Bewegung",
+          "strong": "G2796"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "des",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Wassers",
+          "strong": "G5204"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "warteten",
+          "strong": "G1551"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 4,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Denn",
+          "strong": "G1063"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zu",
+          "strong": "G2596"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gewissen",
+          "strong": "G2596"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Zeiten",
+          "strong": "G2540"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "stieg",
+          "strong": "G2597"
+        },
+        " ein ",
+        {
+          "kind": "w",
+          "text": "Engel",
+          "strong": "G32"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "in",
+          "strong": "G1722"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "den",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Teich",
+          "strong": "G2861"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "herab",
+          "strong": "G2597"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "bewegte",
+          "strong": "G5015"
+        },
+        " das ",
+        {
+          "kind": "w",
+          "text": "Wasser",
+          "strong": "G5204"
+        },
+        ". Wer ",
+        {
+          "kind": "w",
+          "text": "nun",
+          "strong": "G3767"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nach",
+          "strong": "G3326"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bewegung",
+          "strong": "G5016"
+        },
+        " des ",
+        {
+          "kind": "w",
+          "text": "Wassers",
+          "strong": "G5204"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zuerst",
+          "strong": "G4413"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hineinstieg",
+          "strong": "G1684"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "ward",
+          "strong": "G1096"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gesund",
+          "strong": "G5199"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "mit",
+          "strong": "G3739"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "welcher",
+          "strong": "G1221"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Krankheit",
+          "strong": "G3553"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "irgend",
+          "strong": "G2722"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " er behaftet ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2722"
+        },
+        ".]"
+      ]
+    },
+    {
+      "verse": 5,
+      "segments": [
+        "Es ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2258"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ein",
+          "strong": "G5100"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gewisser",
+          "strong": "G5100"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Mensch",
+          "strong": "G444"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "daselbst",
+          "strong": "G1563"
+        },
+        ", der ",
+        {
+          "kind": "w",
+          "text": "achtunddreißig",
+          "strong": "G3638",
+          "strongs": [
+            "G3638",
+            "G5144"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jahre",
+          "strong": "G2094"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "mit",
+          "strong": "G1722"
+        },
+        " seiner ",
+        {
+          "kind": "w",
+          "text": "Krankheit",
+          "strong": "G769"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "behaftet",
+          "strong": "G846"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2192"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 6,
+      "segments": [
+        "Als ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "diesen",
+          "strong": "G5126"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "daliegen",
+          "strong": "G2621"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sah",
+          "strong": "G1492"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wusste",
+          "strong": "G1097"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G3754"
+        },
+        " es ",
+        {
+          "kind": "w",
+          "text": "schon",
+          "strong": "G2235"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "lange",
+          "strong": "G4183"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Zeit",
+          "strong": "G5550"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "also",
+          "strong": "G2192"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " mit ihm ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2192"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "spricht",
+          "strong": "G3004"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G3004"
+        },
+        " zu ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Willst",
+          "strong": "G2309"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "du",
+          "strong": "G2309"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gesund",
+          "strong": "G5199"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "werden",
+          "strong": "G1096"
+        },
+        "?"
+      ]
+    },
+    {
+      "verse": 7,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Der",
+          "strong": "G3739"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Kranke",
+          "strong": "G770"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "antwortete",
+          "strong": "G611"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Herr",
+          "strong": "G2962"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "ich",
+          "strong": "G1473"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "habe",
+          "strong": "G2192"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "keinen",
+          "strong": "G3756"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Menschen",
+          "strong": "G444"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G2443"
+        },
+        " er ",
+        {
+          "kind": "w",
+          "text": "mich",
+          "strong": "G3165"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "wenn",
+          "strong": "G3752"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "das",
+          "strong": "G2443"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Wasser",
+          "strong": "G5204"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "bewegt",
+          "strong": "G5015"
+        },
+        " worden ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G5015"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "in",
+          "strong": "G1519"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "den",
+          "strong": "G444"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Teich",
+          "strong": "G2861"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "werfe",
+          "strong": "G906"
+        },
+        "; ",
+        {
+          "kind": "w",
+          "text": "indem",
+          "strong": "G1722",
+          "strongs": [
+            "G1722",
+            "G3739"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ich",
+          "strong": "G1473"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "komme",
+          "strong": "G2064"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "steigt",
+          "strong": "G2597"
+        },
+        " ein ",
+        {
+          "kind": "w",
+          "text": "anderer",
+          "strong": "G243"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "vor",
+          "strong": "G4253"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "mir",
+          "strong": "G1700"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hinab",
+          "strong": "G2597"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 8,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "spricht",
+          "strong": "G3004"
+        },
+        " zu ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Stehe",
+          "strong": "G1453"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G1453"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "nimm",
+          "strong": "G142"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dein",
+          "strong": "G4675"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bett",
+          "strong": "G2895"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G142"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wandle",
+          "strong": "G4043"
+        },
+        "!"
+      ]
+    },
+    {
+      "verse": 9,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "alsbald",
+          "strong": "G2112"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ward",
+          "strong": "G1096"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G1565"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Mensch",
+          "strong": "G444"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gesund",
+          "strong": "G5199"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nahm",
+          "strong": "G142"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sein",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bett",
+          "strong": "G2895"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G142"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wandelte",
+          "strong": "G4043"
+        },
+        ". Es ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2258"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "an",
+          "strong": "G1722"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "jenem",
+          "strong": "G1565"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Tage",
+          "strong": "G2250"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Sabbat",
+          "strong": "G4521"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 10,
+      "segments": [
+        "Es ",
+        {
+          "kind": "w",
+          "text": "sagten",
+          "strong": "G3004"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nun",
+          "strong": "G3767"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Juden",
+          "strong": "G2453"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zu",
+          "strong": "G2323"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " dem ",
+        {
+          "kind": "w",
+          "text": "Geheilten",
+          "strong": "G2323"
+        },
+        ": Es ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G2076"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Sabbat",
+          "strong": "G4521"
+        },
+        ", es ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G1832"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dir",
+          "strong": "G4671"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nicht",
+          "strong": "G3756"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "erlaubt",
+          "strong": "G1832"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "das",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bett",
+          "strong": "G2895"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zu",
+          "strong": "G2323"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "tragen",
+          "strong": "G142"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 11,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Er",
+          "strong": "G846"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "antwortete",
+          "strong": "G611"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihnen",
+          "strong": "G846"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Der",
+          "strong": "G1565",
+          "strongs": [
+            "G1565",
+            "G4160"
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "mich",
+          "strong": "G3165"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gesund",
+          "strong": "G5199"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "machte",
+          "strong": "G4160"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G1565"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sagte",
+          "strong": "G2036"
+        },
+        " zu ",
+        {
+          "kind": "w",
+          "text": "mir",
+          "strong": "G3427"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Nimm",
+          "strong": "G142"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dein",
+          "strong": "G4675"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bett",
+          "strong": "G2895"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G142"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wandle",
+          "strong": "G4043"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 12,
+      "segments": [
+        "[",
+        {
+          "kind": "w",
+          "text": "Da",
+          "strong": "G3767"
+        },
+        "] ",
+        {
+          "kind": "w",
+          "text": "fragten",
+          "strong": "G2065"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sie",
+          "strong": "G2065"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihn",
+          "strong": "G846"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Wer",
+          "strong": "G3739",
+          "strongs": [
+            "G3739",
+            "G5101"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G2076"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Mensch",
+          "strong": "G444"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        " zu ",
+        {
+          "kind": "w",
+          "text": "dir",
+          "strong": "G4671"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sagte",
+          "strong": "G2036"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Nimm",
+          "strong": "G142"
+        },
+        " [",
+        {
+          "kind": "w",
+          "text": "dein",
+          "strong": "G4675"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bett",
+          "strong": "G2895"
+        },
+        "] ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G142"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wandle",
+          "strong": "G4043"
+        },
+        "?"
+      ]
+    },
+    {
+      "verse": 13,
+      "segments": [
+        "Der ",
+        {
+          "kind": "w",
+          "text": "Geheilte",
+          "strong": "G2390"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wusste",
+          "strong": "G1492"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nicht",
+          "strong": "G3756"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "wer",
+          "strong": "G5101"
+        },
+        " es ",
+        {
+          "kind": "w",
+          "text": "sei",
+          "strong": "G2076"
+        },
+        "; ",
+        {
+          "kind": "w",
+          "text": "denn",
+          "strong": "G1063"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " war ",
+        {
+          "kind": "w",
+          "text": "entwichen",
+          "strong": "G1593"
+        },
+        ", weil eine ",
+        {
+          "kind": "w",
+          "text": "Volksmenge",
+          "strong": "G3793"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "an",
+          "strong": "G1722"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dem",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Orte",
+          "strong": "G5117"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G5607"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 14,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Danach",
+          "strong": "G3326",
+          "strongs": [
+            "G3326",
+            "G5023"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "findet",
+          "strong": "G2147"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihn",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "im",
+          "strong": "G1722"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Tempel",
+          "strong": "G2411"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " er ",
+        {
+          "kind": "w",
+          "text": "sprach",
+          "strong": "G2036"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zu",
+          "strong": "G1722"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Siehe",
+          "strong": "G2396"
+        },
+        ", du ",
+        {
+          "kind": "w",
+          "text": "bist",
+          "strong": "G1096"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gesund",
+          "strong": "G5199"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "geworden",
+          "strong": "G1096"
+        },
+        "; ",
+        {
+          "kind": "w",
+          "text": "sündige",
+          "strong": "G264"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nicht",
+          "strong": "G3361"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "mehr",
+          "strong": "G3371"
+        },
+        ", auf ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G3363"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dir",
+          "strong": "G4671"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nichts",
+          "strong": "G3363"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Ärgeres",
+          "strong": "G5100",
+          "strongs": [
+            "G5100",
+            "G5501"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "widerfahre",
+          "strong": "G1096"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 15,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Der",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Mensch",
+          "strong": "G444"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ging",
+          "strong": "G565"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hin",
+          "strong": "G565"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "verkündete",
+          "strong": "G312"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "den",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Juden",
+          "strong": "G2453"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G3754"
+        },
+        " es ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sei",
+          "strong": "G2076"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihn",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gesund",
+          "strong": "G5199"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gemacht",
+          "strong": "G4160"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "habe",
+          "strong": "G4160"
+        },
+        "."
+      ]
+    }
+  ],
+  "john6": [
+    {
+      "verse": 1,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Nach",
+          "strong": "G3326"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "diesem",
+          "strong": "G5023"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ging",
+          "strong": "G565"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "weg",
+          "strong": "G565"
+        },
+        " auf die andere ",
+        {
+          "kind": "w",
+          "text": "Seite",
+          "strong": "G4008"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "des",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Sees",
+          "strong": "G2281"
+        },
+        " von ",
+        {
+          "kind": "w",
+          "text": "Galiläa",
+          "strong": "G1056"
+        },
+        " oder von ",
+        {
+          "kind": "w",
+          "text": "Tiberias",
+          "strong": "G5085"
+        },
+        ";"
+      ]
+    },
+    {
+      "verse": 2,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " es ",
+        {
+          "kind": "w",
+          "text": "folgte",
+          "strong": "G190"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        " eine ",
+        {
+          "kind": "w",
+          "text": "große",
+          "strong": "G4183"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Volksmenge",
+          "strong": "G3793"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "weil",
+          "strong": "G3754"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sie",
+          "strong": "G846"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Zeichen",
+          "strong": "G4592"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sahen",
+          "strong": "G3708"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3739"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G4160"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "an",
+          "strong": "G1909"
+        },
+        " den ",
+        {
+          "kind": "w",
+          "text": "Kranken",
+          "strong": "G770"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "tat",
+          "strong": "G4160"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 3,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ging ",
+        {
+          "kind": "w",
+          "text": "hinauf",
+          "strong": "G424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G1519"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "den",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Berg",
+          "strong": "G3735"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "setzte",
+          "strong": "G2521"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sich",
+          "strong": "G2521"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "daselbst",
+          "strong": "G1563"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "mit",
+          "strong": "G3326"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "seinen",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jüngern",
+          "strong": "G3101"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 4,
+      "segments": [
+        "Es ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2258"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "das",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Passah",
+          "strong": "G3957"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nahe",
+          "strong": "G1451"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "das",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Fest",
+          "strong": "G1859"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Juden",
+          "strong": "G2453"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 5,
+      "segments": [
+        "Als ",
+        {
+          "kind": "w",
+          "text": "nun",
+          "strong": "G3767"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Augen",
+          "strong": "G3788"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aufhob",
+          "strong": "G1869"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sah",
+          "strong": "G2300"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G3754"
+        },
+        " eine ",
+        {
+          "kind": "w",
+          "text": "große",
+          "strong": "G4183"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Volksmenge",
+          "strong": "G3793"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zu",
+          "strong": "G4314"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "kommt",
+          "strong": "G2064"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "spricht",
+          "strong": "G3004"
+        },
+        " er ",
+        {
+          "kind": "w",
+          "text": "zu",
+          "strong": "G4314"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Philippus",
+          "strong": "G5376"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Woher",
+          "strong": "G4159"
+        },
+        " sollen wir ",
+        {
+          "kind": "w",
+          "text": "Brote",
+          "strong": "G740"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "kaufen",
+          "strong": "G59"
+        },
+        ", auf ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G2443"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "diese",
+          "strong": "G3778"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "essen",
+          "strong": "G5315"
+        },
+        "?"
+      ]
+    },
+    {
+      "verse": 6,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Dies",
+          "strong": "G5124"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sagte",
+          "strong": "G3004"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G846"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "ihn",
+          "strong": "G846"
+        },
+        " zu ",
+        {
+          "kind": "w",
+          "text": "versuchen",
+          "strong": "G3985"
+        },
+        {
+          "kind": "note",
+          "text": "W. ihn versuchend",
+          "marker": ""
+        },
+        "; ",
+        {
+          "kind": "w",
+          "text": "denn",
+          "strong": "G1063"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G846"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "selbst",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wusste",
+          "strong": "G1492"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "was",
+          "strong": "G5101"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G846"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "tun",
+          "strong": "G4160"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wollte",
+          "strong": "G3195"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 7,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Philippus",
+          "strong": "G5376"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "antwortete",
+          "strong": "G611"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        ": Für ",
+        {
+          "kind": "w",
+          "text": "zweihundert",
+          "strong": "G1250"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Denare",
+          "strong": "G1220"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Brote",
+          "strong": "G740"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "reichen",
+          "strong": "G714"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nicht",
+          "strong": "G3756"
+        },
+        " für ",
+        {
+          "kind": "w",
+          "text": "sie",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hin",
+          "strong": "G714"
+        },
+        ", auf ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G2443"
+        },
+        " ein ",
+        {
+          "kind": "w",
+          "text": "jeder",
+          "strong": "G1538",
+          "strongs": [
+            "G1538",
+            "G846"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "etwas",
+          "strong": "G5100"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "weniges",
+          "strong": "G1024"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "bekomme",
+          "strong": "G2983"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 8,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Einer",
+          "strong": "G1520"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "von",
+          "strong": "G1537"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "seinen",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jüngern",
+          "strong": "G3101"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "Andreas",
+          "strong": "G406"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Bruder",
+          "strong": "G80"
+        },
+        " des ",
+        {
+          "kind": "w",
+          "text": "Simon",
+          "strong": "G4613"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Petrus",
+          "strong": "G4074"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "spricht",
+          "strong": "G3004"
+        },
+        " zu ",
+        {
+          "kind": "w",
+          "text": "ihm",
+          "strong": "G846"
+        },
+        ":"
+      ]
+    },
+    {
+      "verse": 9,
+      "segments": [
+        "Es ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G2076"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ein",
+          "strong": "G1520"
+        },
+        " kleiner ",
+        {
+          "kind": "w",
+          "text": "Knabe",
+          "strong": "G3808"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hier",
+          "strong": "G5602"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3739"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "fünf",
+          "strong": "G4002"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Gerstenbrote",
+          "strong": "G2916",
+          "strongs": [
+            "G2916",
+            "G740"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zwei",
+          "strong": "G1417"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Fische",
+          "strong": "G3795"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hat",
+          "strong": "G2192"
+        },
+        "; ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G235"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "was",
+          "strong": "G5101"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G2076"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dies",
+          "strong": "G5023"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "unter",
+          "strong": "G1519"
+        },
+        " so ",
+        {
+          "kind": "w",
+          "text": "viele",
+          "strong": "G5118"
+        },
+        "?"
+      ]
+    },
+    {
+      "verse": 10,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " [",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        "] ",
+        {
+          "kind": "w",
+          "text": "sprach",
+          "strong": "G2036"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Machet",
+          "strong": "G4160"
+        },
+        ", dass ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Leute",
+          "strong": "G444"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sich",
+          "strong": "G377"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "lagern",
+          "strong": "G377"
+        },
+        ". Es ",
+        {
+          "kind": "w",
+          "text": "war",
+          "strong": "G2258"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "viel",
+          "strong": "G4183"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Gras",
+          "strong": "G5528"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "an",
+          "strong": "G1722"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "dem",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Orte",
+          "strong": "G5117"
+        },
+        ". Es ",
+        {
+          "kind": "w",
+          "text": "lagerten",
+          "strong": "G377"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sich",
+          "strong": "G377"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nun",
+          "strong": "G3767"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Männer",
+          "strong": "G435"
+        },
+        ", an ",
+        {
+          "kind": "w",
+          "text": "Zahl",
+          "strong": "G706"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "bei",
+          "strong": "G5616"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "fünftausend",
+          "strong": "G4000"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 11,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nahm",
+          "strong": "G2983"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Brote",
+          "strong": "G740"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " als er ",
+        {
+          "kind": "w",
+          "text": "gedankt",
+          "strong": "G2168"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "hatte",
+          "strong": "G2168"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "teilte",
+          "strong": "G1239"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G1239"
+        },
+        " sie ",
+        {
+          "kind": "w",
+          "text": "denen",
+          "strong": "G3588"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "aus",
+          "strong": "G1239"
+        },
+        ", die da ",
+        {
+          "kind": "w",
+          "text": "lagerten",
+          "strong": "G1161",
+          "strongs": [
+            "G1161",
+            "G3101",
+            "G345"
+          ]
+        },
+        "; ",
+        {
+          "kind": "w",
+          "text": "gleicherweise",
+          "strong": "G3668"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auch",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "von",
+          "strong": "G1537"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "den",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Fischen",
+          "strong": "G3795"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "soviel",
+          "strong": "G3745"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " sie ",
+        {
+          "kind": "w",
+          "text": "wollten",
+          "strong": "G2309"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 12,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Als",
+          "strong": "G5613"
+        },
+        " sie ",
+        {
+          "kind": "w",
+          "text": "aber",
+          "strong": "G1161"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "gesättigt",
+          "strong": "G1705"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "waren",
+          "strong": "G1705"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "spricht",
+          "strong": "G3004"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G5100"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zu",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "seinen",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jüngern",
+          "strong": "G3101"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Sammelt",
+          "strong": "G4863"
+        },
+        " die ",
+        {
+          "kind": "w",
+          "text": "übriggebliebenen",
+          "strong": "G4052"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Brocken",
+          "strong": "G2801"
+        },
+        ", auf dass ",
+        {
+          "kind": "w",
+          "text": "nichts",
+          "strong": "G3363",
+          "strongs": [
+            "G3363",
+            "G5100"
+          ]
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "umkomme",
+          "strong": "G622"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 13,
+      "segments": [
+        "Sie ",
+        {
+          "kind": "w",
+          "text": "sammelten",
+          "strong": "G4863"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nun",
+          "strong": "G3767"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "füllten",
+          "strong": "G1072"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zwölf",
+          "strong": "G1427"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Handkörbe",
+          "strong": "G2894"
+        },
+        " mit ",
+        {
+          "kind": "w",
+          "text": "Brocken",
+          "strong": "G2801"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "von",
+          "strong": "G1537"
+        },
+        " den ",
+        {
+          "kind": "w",
+          "text": "fünf",
+          "strong": "G4002"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Gerstenbroten",
+          "strong": "G2916",
+          "strongs": [
+            "G2916",
+            "G740"
+          ]
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "welche",
+          "strong": "G3739"
+        },
+        " denen, ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3739"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " gegessen ",
+        {
+          "kind": "w",
+          "text": "hatten",
+          "strong": "G977"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "übrigblieben",
+          "strong": "G4052"
+        },
+        "."
+      ]
+    },
+    {
+      "verse": 14,
+      "segments": [
+        "Als ",
+        {
+          "kind": "w",
+          "text": "nun",
+          "strong": "G3767"
+        },
+        " die ",
+        {
+          "kind": "w",
+          "text": "Leute",
+          "strong": "G444"
+        },
+        " das ",
+        {
+          "kind": "w",
+          "text": "Zeichen",
+          "strong": "G4592"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sahen",
+          "strong": "G1492"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "das",
+          "strong": "G3739"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "tat",
+          "strong": "G4160"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "sprachen",
+          "strong": "G3004"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sie",
+          "strong": "G3754"
+        },
+        ": ",
+        {
+          "kind": "w",
+          "text": "Dieser",
+          "strong": "G3778"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ist",
+          "strong": "G2076"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wahrhaftig",
+          "strong": "G230"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "der",
+          "strong": "G3778"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Prophet",
+          "strong": "G4396"
+        },
+        ", der ",
+        {
+          "kind": "w",
+          "text": "in",
+          "strong": "G1519"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "die",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Welt",
+          "strong": "G2889"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "kommen",
+          "strong": "G2064"
+        },
+        " soll."
+      ]
+    },
+    {
+      "verse": 15,
+      "segments": [
+        {
+          "kind": "w",
+          "text": "Da",
+          "strong": "G2532"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "nun",
+          "strong": "G3767"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Jesus",
+          "strong": "G2424"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "erkannte",
+          "strong": "G1097"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G3754"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "sie",
+          "strong": "G1097"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "kommen",
+          "strong": "G2064"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "und",
+          "strong": "G2532"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ihn",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "ergreifen",
+          "strong": "G726"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wollten",
+          "strong": "G3195"
+        },
+        ", auf ",
+        {
+          "kind": "w",
+          "text": "dass",
+          "strong": "G2443"
+        },
+        " sie ",
+        {
+          "kind": "w",
+          "text": "ihn",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "zum",
+          "strong": "G2443"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "König",
+          "strong": "G935"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "machten",
+          "strong": "G4160"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "entwich",
+          "strong": "G402"
+        },
+        {
+          "kind": "note",
+          "text": "Automatische Wortzuordnung; fachlich noch nicht bestätigt.",
+          "marker": ""
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G402"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "wieder",
+          "strong": "G3825"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "auf",
+          "strong": "G1519"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "den",
+          "strong": "G3588"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "Berg",
+          "strong": "G3735"
+        },
+        ", ",
+        {
+          "kind": "w",
+          "text": "er",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "selbst",
+          "strong": "G846"
+        },
+        " ",
+        {
+          "kind": "w",
+          "text": "allein",
+          "strong": "G3441"
+        },
+        ".",
+        {
+          "kind": "br"
+        }
+      ]
+    }
+  ]
 }

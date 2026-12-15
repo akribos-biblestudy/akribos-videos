@@ -1,0 +1,61 @@
+1
+00:00:01,470 --> 00:00:06,517
+Mit dem Hauskreis gemeinsam Johannes lesen
+und trotzdem im eigenen Tempo bleiben?
+
+2
+00:00:06,557 --> 00:00:09,878
+Dafür teilst du im Browser
+die Vorlage deines Leseplans.
+
+3
+00:00:09,918 --> 00:00:13,619
+Öffne „Plan verwalten“
+und wähle „Plan teilen“.
+
+4
+00:00:13,659 --> 00:00:17,419
+Klick auf „Link kopieren“
+und schick den Link an deine Gruppe.
+
+5
+00:00:17,459 --> 00:00:20,046
+Schauen wir uns an,
+was bei den anderen ankommt.
+
+6
+00:00:20,086 --> 00:00:22,230
+Unter „Geteilte Vorlage übernehmen“
+
+7
+00:00:22,270 --> 00:00:26,151
+findest du den Lesebereich,
+die Dauer und die Wochentage.
+
+8
+00:00:26,191 --> 00:00:29,702
+Wer erst nächste Woche anfangen möchte,
+ändert einfach den Beginn.
+
+9
+00:00:29,742 --> 00:00:32,421
+Die Vorschau zeigt sofort
+die neuen Termine.
+
+10
+00:00:32,461 --> 00:00:35,528
+Mit „Plan starten“ entsteht
+ein eigener Plan.
+
+11
+00:00:35,568 --> 00:00:37,874
+Hier sind noch alle sechs
+Abschnitte offen.
+
+12
+00:00:37,914 --> 00:00:39,838
+Bei dir sind schon drei gelesen.
+
+13
+00:00:39,878 --> 00:00:41,830
+Eure Fortschritte bleiben getrennt.

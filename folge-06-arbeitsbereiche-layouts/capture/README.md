@@ -1,10 +1,12 @@
 # Bildschirmaufnahmen · Arbeitsbereiche und Layouts einrichten
 
-Die zehn PNG-Dateien dieser Folge stammen aus einer lokal betriebenen Akribos-Webanwendung mit vorbereiteten Beispieldaten. Grundlage ist der Webstand `0d93e77`. Die Browseransichten wurden mit Chromium und Playwright bei zweifacher Pixeldichte aufgenommen.
+Die zehn PNG-Dateien dieser Folge stammen aus einer lokal betriebenen Akribos-Webanwendung mit vorbereiteten Beispieldaten. Grundlage ist Akribos Web 2.0.4. Die Browseransichten wurden mit Chromium und Playwright bei zweifacher Pixeldichte aufgenommen.
 
 ## Aufnahme wiederholen
 
-Verwende ein eigenes Demo-Konto mit einer abgeschlossenen Produkt-Tour und einem vorhandenen Arbeitsbereich „Johannes studieren“. Akribos speichert Änderungen an der gerade aktiven Ansicht automatisch. Das Skript zeigt das Namensfeld im Dialog, schließt es und öffnet anschließend das Menü mit dem vorbereiteten Eintrag.
+Verwende für jeden Durchlauf ein frisches Passwortkonto in einer isolierten lokalen Testinstallation mit abgeschlossener Produkttour. Im Beispiel heißt die angemeldete Person **Anna Beispiel**. Der automatisch erzeugte Arbeitsbereich „Standard“ genügt. Die Aufnahme setzt voraus, dass der Name „Johannes studieren“ noch frei ist.
+
+Das Skript speichert die zusammengestellte Ansicht tatsächlich als „Johannes studieren“ und überprüft die Auswahl. Es wechselt zurück zu „Standard“ und nimmt dort das Menü mit dem neuen Eintrag auf. Abschließend öffnet es „Johannes studieren“ erneut und prüft die Position des Schlachter-Tabs sowie die gespeicherte Spaltenbreite.
 
 Benötigte Werke sind ELB1905, SCH1951 und GERKINGCOMMENTS. Der Schlachter-Tab muss im Desktop-Reader verschiebbar sein.
 

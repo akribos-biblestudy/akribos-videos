@@ -1,0 +1,161 @@
+{
+  "number": 19,
+  "title": "Johannes in zwei Wochen",
+  "slug": "leseplan-erstellen",
+  "scenes": [
+    {
+      "title": "Sechs Lesetage für das Johannesevangelium",
+      "image": "screenshots/06-gewichtet.png",
+      "focus": [
+        1175,
+        85,
+        565,
+        650
+      ]
+    },
+    {
+      "title": "Lesepläne im Kontomenü öffnen",
+      "image": "screenshots/01-kontomenue.png",
+      "focus": [
+        1280,
+        0,
+        640,
+        585
+      ],
+      "point": [
+        1716,
+        319
+      ]
+    },
+    {
+      "title": "Eine Vorlage oder einen eigenen Bereich wählen",
+      "image": "screenshots/02-vorlagen.png",
+      "focus": [
+        152,
+        330,
+        1614,
+        395
+      ]
+    },
+    {
+      "title": "Schon ein Plan vorhanden?",
+      "image": "screenshots/07-abschnitt.png",
+      "focus": [
+        1210,
+        106,
+        586,
+        323
+      ],
+      "point": [
+        1602,
+        232
+      ]
+    },
+    {
+      "title": "Für Johannes „Eigene Auswahl“ anklicken",
+      "image": "screenshots/02-vorlagen.png",
+      "focus": [
+        151,
+        326,
+        1614,
+        344
+      ],
+      "point": [
+        1523,
+        535
+      ]
+    },
+    {
+      "title": "Johannes 1 bis 21 auswählen",
+      "image": "screenshots/03-umfang.png",
+      "focus": [
+        154,
+        85,
+        992,
+        431
+      ]
+    },
+    {
+      "title": "Montag, Mittwoch und Freitag lesen",
+      "image": "screenshots/04-lesetage.png",
+      "focus": [
+        195,
+        385,
+        937,
+        560
+      ]
+    },
+    {
+      "title": "Ohne Gewichtung bis Johannes 7 lesen",
+      "image": "screenshots/05-ungewichtet.png",
+      "focus": [
+        1183,
+        68,
+        580,
+        687
+      ]
+    },
+    {
+      "title": "Die Kapitellänge berücksichtigen",
+      "image": "screenshots/06-gewichtet.png",
+      "focus": [
+        170,
+        102,
+        1570,
+        825
+      ],
+      "point": [
+        250,
+        858
+      ]
+    },
+    {
+      "title": "Den Leseplan starten",
+      "image": "screenshots/06-gewichtet.png",
+      "focus": [
+        1158,
+        175,
+        596,
+        595
+      ],
+      "point": [
+        1441,
+        643
+      ]
+    },
+    {
+      "title": "Den ersten Abschnitt öffnen",
+      "image": "screenshots/07-abschnitt.png",
+      "focus": [
+        150,
+        327,
+        1040,
+        465
+      ],
+      "point": [
+        989,
+        667
+      ]
+    },
+    {
+      "title": "Mit Johannes 1 anfangen",
+      "image": "screenshots/08-johannes.png",
+      "focus": [
+        0,
+        90,
+        1660,
+        810
+      ]
+    },
+    {
+      "title": "Als Gast lokal lesen, mit Konto Geräte wechseln",
+      "image": "screenshots/07-abschnitt.png",
+      "focus": [
+        144,
+        318,
+        1054,
+        632
+      ]
+    }
+  ]
+}

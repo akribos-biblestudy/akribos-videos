@@ -4,41 +4,56 @@
   "slug": "app-rundgang",
   "scenes": [
     {
-      "title": "Zur Bibelstelle",
+      "title": "Auf der Leiste den Bereich wechseln",
       "image": "screenshots/01-lesen.png",
-      "text": "So findest du dich in der App von Akribos zurecht. Tippe beim Lesen auf die Stellenangabe.",
       "focus": [
         0,
         0,
         828,
-        900
+        1700
+      ]
+    },
+    {
+      "title": "Zur Bibelstelle",
+      "image": "screenshots/01-lesen.png",
+      "focus": [
+        0,
+        0,
+        828,
+        870
       ],
       "point": [
         366,
         152
-      ],
-      "cue": "Stellenangabe"
+      ]
     },
     {
       "title": "Buch und Kapitel wählen",
       "image": "screenshots/02-buch-und-kapitel.png",
-      "text": "In der neuen Auswahl stehen Bücher und Kapitel nebeneinander. Wähle links die Psalmen und rechts Kapitel hundertachtzehn.",
       "focus": [
         0,
-        220,
+        210,
         828,
-        1370
+        1290
       ],
       "point": [
         663,
         1273
-      ],
-      "cue": "rechts Kapitel"
+      ]
     },
     {
-      "title": "Zwischen Werken wechseln",
+      "title": "Im Text wischen und Werk wechseln",
+      "image": "screenshots/01-lesen.png",
+      "focus": [
+        0,
+        0,
+        828,
+        1700
+      ]
+    },
+    {
+      "title": "Alle Werke unter Tabs",
       "image": "screenshots/03-tabs.png",
-      "text": "Wische seitlich zwischen deinen offenen Werken. Unter Tabs siehst du alle auf einen Blick.",
       "focus": [
         0,
         130,
@@ -47,9 +62,8 @@
       ]
     },
     {
-      "title": "Im geöffneten Werk suchen",
+      "title": "Im Werk suchen",
       "image": "screenshots/04-suchen.png",
-      "text": "Über Suchen findest du Wörter im geöffneten Werk.",
       "focus": [
         0,
         0,
@@ -58,9 +72,8 @@
       ]
     },
     {
-      "title": "Die Wortstudie öffnen",
+      "title": "Wörter mit Strong-Nummer antippen",
       "image": "screenshots/05-wortstudie.png",
-      "text": "Tippst du auf ein Wort im Bibeltext, öffnet sich die Wortstudie.",
       "focus": [
         0,
         170,
@@ -69,9 +82,36 @@
       ]
     },
     {
-      "title": "Notizen zum Kapitel finden",
+      "title": "Notizen filtern",
       "image": "screenshots/06-notizen.png",
-      "text": "Unter Notizen findest du deine Texte. Aktuelles Kapitel zeigt die Notizen zu der Stelle, die du gerade liest.",
+      "focus": [
+        0,
+        0,
+        828,
+        688
+      ],
+      "point": [
+        630,
+        165
+      ]
+    },
+    {
+      "title": "Aktuelles Kapitel wählen",
+      "image": "screenshots/07-filter.png",
+      "focus": [
+        46,
+        327,
+        736,
+        1070
+      ],
+      "point": [
+        653,
+        594
+      ]
+    },
+    {
+      "title": "Notizen zu Psalm 118",
+      "image": "screenshots/06-notizen.png",
       "focus": [
         0,
         95,
@@ -81,8 +121,7 @@
       "point": [
         139,
         250
-      ],
-      "cue": "Aktuelles Kapitel"
+      ]
     }
   ]
 }

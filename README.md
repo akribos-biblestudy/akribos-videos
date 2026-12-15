@@ -1,29 +1,37 @@
 # Akribos-Videos
 
-Hier liegen die Quellen aller 18 Akribos-Erklärvideos. Du kannst jede Folge aus einem normalen Git-Klon bis zum fertigen Film rendern. Die Projekte, Bildschirmaufnahmen, Schriften, Grafiken, Sprachaufnahmen, Musik, Effekte und Untertitel sind enthalten. Die 190 Schnittclips und 18 fertigen Filme entstehen lokal.
+Hier liegen die Quellen aller 22 Akribos-Erklärvideos. Du kannst jede Folge aus einem normalen Git-Klon bis zum fertigen Film rendern. Die Projekte, Bildschirmaufnahmen, Schriften, Grafiken, Sprachaufnahmen, Musik, Effekte und Untertitel sind enthalten. Die 250 Schnittclips und 22 fertigen Filme entstehen lokal.
+
+[Alle 22 Folgen auf YouTube ansehen](https://www.youtube.com/playlist?list=PLK7YtiuUCvV8) · [Medienpaket für die Akribos-Hilfe](https://github.com/akribos-biblestudy/akribos-videos/releases/tag/web-media-2)
 
 [So renderst du die Videos](#videos-lokal-rendern) · [YouTube-Titel, Beschreibungen und Schlagwörter](youtube/README.md) · [Alle Vorschaubilder](youtube/thumbnail-uebersicht.jpg) · [Kanalbanner](youtube/akribos-kanalbanner.jpg)
 
-| Folge | Thema und Projektdateien | Dauer | YouTube-Thumbnail |
+| Auf YouTube | Thema und Projektdateien | Dauer | Vorschaubild |
 | --- | --- | --- | --- |
-| 01 | [Akribos kennenlernen](folge-01-erklaervideo/README.md) | 1:00 | [Thumbnail](folge-01-erklaervideo/youtube-thumbnail.jpg) |
-| 02 | [Wo finde ich was in Akribos?](folge-02-orientierung/README.md) | 0:41 | [Thumbnail](folge-02-orientierung/youtube-thumbnail.jpg) |
-| 03 | [Tabs miteinander verknüpfen](folge-03-tab-verknuepfungen/README.md) | 0:43 | [Thumbnail](folge-03-tab-verknuepfungen/youtube-thumbnail.jpg) |
-| 04 | [Wörter und Formulierungen suchen](folge-04-suche/README.md) | 0:56 | [Thumbnail](folge-04-suche/youtube-thumbnail.jpg) |
-| 05 | [Strong-Suche auf Griechisch und Hebräisch](folge-05-strong-suche/README.md) | 1:01 | [Thumbnail](folge-05-strong-suche/youtube-thumbnail.jpg) |
-| 06 | [Arbeitsbereiche und Layouts einrichten](folge-06-arbeitsbereiche-layouts/README.md) | 1:22 | [Thumbnail](folge-06-arbeitsbereiche-layouts/youtube-thumbnail.jpg) |
-| 07 | [Verse markieren und kopieren](folge-07-verse-markieren-und-kopieren/README.md) | 1:05 | [Thumbnail](folge-07-verse-markieren-und-kopieren/youtube-thumbnail.jpg) |
-| 08 | [Bibelstellen zu einem Thema sammeln](folge-08-stellensammlungen/README.md) | 0:55 | [Thumbnail](folge-08-stellensammlungen/youtube-thumbnail.jpg) |
-| 09 | [Notizen mit dem Bibeltext verknüpfen](folge-09-notizen-am-bibeltext/README.md) | 1:20 | [Thumbnail](folge-09-notizen-am-bibeltext/youtube-thumbnail.jpg) |
-| 10 | [Ausarbeitungen auf dem Board organisieren](folge-10-ausarbeitungen-organisieren/README.md) | 0:43 | [Thumbnail](folge-10-ausarbeitungen-organisieren/youtube-thumbnail.jpg) |
-| 11 | [Eine Ausarbeitung für den Einsatz vorbereiten](folge-11-ausarbeitungen-bearbeiten/README.md) | 0:47 | [Thumbnail](folge-11-ausarbeitungen-bearbeiten/youtube-thumbnail.jpg) |
-| 12 | [Notizen und Ausarbeitungen weitergeben](folge-12-dokumente-teilen/README.md) | 0:56 | [Thumbnail](folge-12-dokumente-teilen/youtube-thumbnail.jpg) |
-| 13 | [Notizen importieren und exportieren](folge-13-notizen-import-export/README.md) | 1:37 | [Thumbnail](folge-13-notizen-import-export/youtube-thumbnail.jpg) |
-| 14 | [Die Bibelausgaben in Akribos](folge-14-bibelausgaben/README.md) | 1:24 | [Thumbnail](folge-14-bibelausgaben/youtube-thumbnail.jpg) |
-| 15 | [Feedback an Akribos geben](folge-15-feedback/README.md) | 0:43 | [Thumbnail](folge-15-feedback/youtube-thumbnail.jpg) |
-| 16 | [PDF-Layouts wählen und vergleichen](folge-16-pdf-layouts/README.md) | 0:45 | [Thumbnail](folge-16-pdf-layouts/youtube-thumbnail.jpg) |
-| 17 | [Die Akribos-App kennenlernen](folge-17-app-rundgang/README.md) | 0:36 | [Thumbnail](folge-17-app-rundgang/youtube-thumbnail.jpg) |
-| 18 | [Auf einem E-Book-Reader lesen](folge-18-eink-reader/README.md) | 0:32 | [Thumbnail](folge-18-eink-reader/youtube-thumbnail.jpg) |
+| [Folge 01](https://youtu.be/SMtL3a_sOTc) | [Akribos kennenlernen](folge-01-erklaervideo/README.md) | 1:00 | [Thumbnail](folge-01-erklaervideo/youtube-thumbnail.jpg) |
+| [Folge 02](https://youtu.be/ar054rTqMLc) | [Wo finde ich was in Akribos?](folge-02-orientierung/README.md) | 0:41 | [Thumbnail](folge-02-orientierung/youtube-thumbnail.jpg) |
+| [Folge 03](https://youtu.be/c5wGdQeEZj4) | [Tabs miteinander verknüpfen](folge-03-tab-verknuepfungen/README.md) | 0:43 | [Thumbnail](folge-03-tab-verknuepfungen/youtube-thumbnail.jpg) |
+| [Folge 04](https://youtu.be/Ni96nprvBIw) | [Wörter und Formulierungen suchen](folge-04-suche/README.md) | 0:56 | [Thumbnail](folge-04-suche/youtube-thumbnail.jpg) |
+| [Folge 05](https://youtu.be/qYgVE3Z3WJ8) | [Strong-Suche auf Griechisch und Hebräisch](folge-05-strong-suche/README.md) | 1:01 | [Thumbnail](folge-05-strong-suche/youtube-thumbnail.jpg) |
+| [Folge 06](https://youtu.be/nfe3IINS9pY) | [Arbeitsbereiche und Layouts einrichten](folge-06-arbeitsbereiche-layouts/README.md) | 1:22 | [Thumbnail](folge-06-arbeitsbereiche-layouts/youtube-thumbnail.jpg) |
+| [Folge 07](https://youtu.be/GH8brghdB8E) | [Verse markieren und kopieren](folge-07-verse-markieren-und-kopieren/README.md) | 1:05 | [Thumbnail](folge-07-verse-markieren-und-kopieren/youtube-thumbnail.jpg) |
+| [Folge 08](https://youtu.be/SRQzyYHg74g) | [Bibelstellen zu einem Thema sammeln](folge-08-stellensammlungen/README.md) | 0:55 | [Thumbnail](folge-08-stellensammlungen/youtube-thumbnail.jpg) |
+| [Folge 09](https://youtu.be/z_bkDD9Tvv4) | [Notizen mit dem Bibeltext verknüpfen](folge-09-notizen-am-bibeltext/README.md) | 1:20 | [Thumbnail](folge-09-notizen-am-bibeltext/youtube-thumbnail.jpg) |
+| [Folge 10](https://youtu.be/jrRoKHlTUBk) | [Ausarbeitungen auf dem Board organisieren](folge-10-ausarbeitungen-organisieren/README.md) | 0:43 | [Thumbnail](folge-10-ausarbeitungen-organisieren/youtube-thumbnail.jpg) |
+| [Folge 11](https://youtu.be/n6M85vM7Z-w) | [Eine Ausarbeitung für den Einsatz vorbereiten](folge-11-ausarbeitungen-bearbeiten/README.md) | 0:47 | [Thumbnail](folge-11-ausarbeitungen-bearbeiten/youtube-thumbnail.jpg) |
+| [Folge 12](https://youtu.be/ALmkR6TNSEM) | [Notizen und Ausarbeitungen weitergeben](folge-12-dokumente-teilen/README.md) | 0:56 | [Thumbnail](folge-12-dokumente-teilen/youtube-thumbnail.jpg) |
+| [Folge 13](https://youtu.be/HIjNsUnBhxU) | [Notizen importieren und exportieren](folge-13-notizen-import-export/README.md) | 1:37 | [Thumbnail](folge-13-notizen-import-export/youtube-thumbnail.jpg) |
+| [Folge 14](https://youtu.be/1n5i0aS2cCM) | [Die Bibelausgaben in Akribos](folge-14-bibelausgaben/README.md) | 1:24 | [Thumbnail](folge-14-bibelausgaben/youtube-thumbnail.jpg) |
+| [Folge 15](https://youtu.be/8ppO4cavcTg) | [Feedback an Akribos geben](folge-15-feedback/README.md) | 0:43 | [Thumbnail](folge-15-feedback/youtube-thumbnail.jpg) |
+| [Folge 16](https://youtu.be/xdfyIy2VXB8) | [PDF-Layouts wählen und vergleichen](folge-16-pdf-layouts/README.md) | 0:45 | [Thumbnail](folge-16-pdf-layouts/youtube-thumbnail.jpg) |
+| [Folge 17](https://youtu.be/Pi0tFlubl-A) | [Die Akribos-App kennenlernen](folge-17-app-rundgang/README.md) | 0:36 | [Thumbnail](folge-17-app-rundgang/youtube-thumbnail.jpg) |
+| [Folge 18](https://youtu.be/78CPESxR6k4) | [Auf einem E-Book-Reader lesen](folge-18-eink-reader/README.md) | 0:32 | [Thumbnail](folge-18-eink-reader/youtube-thumbnail.jpg) |
+| [Folge 19](https://youtu.be/81ufsGPQ83E) | [Johannes in zwei Wochen](folge-19-leseplan-erstellen/README.md) | 1:04 | [Thumbnail](folge-19-leseplan-erstellen/youtube-thumbnail.jpg) |
+| [Folge 20](https://youtu.be/PrfhotFSkMw) | [Am Rechner anfangen, am Handy weiterlesen](folge-20-leseplan-app/README.md) | 0:55 | [Thumbnail](folge-20-leseplan-app/youtube-thumbnail.jpg) |
+| [Folge 21](https://youtu.be/O9S56h7f-lI) | [Einen Lesetag nachholen](folge-21-lesetag-nachholen/README.md) | 0:45 | [Thumbnail](folge-21-lesetag-nachholen/youtube-thumbnail.jpg) |
+| [Folge 22](https://youtu.be/Qv3_rZzv8G8) | [Ein Leseplan für den Hauskreis](folge-22-leseplan-teilen/README.md) | 0:44 | [Thumbnail](folge-22-leseplan-teilen/youtube-thumbnail.jpg) |
+
+Die Folgen 19 bis 22 begleiten den Leseplan **Johannes in zwei Wochen**. Du kannst im [Browser einen Plan erstellen](folge-19-leseplan-erstellen/README.md), [am Handy weiterlesen](folge-20-leseplan-app/README.md), [einen verpassten Lesetag nachholen](folge-21-lesetag-nachholen/README.md) oder [eine Vorlage für den Hauskreis teilen](folge-22-leseplan-teilen/README.md).
 
 ## Videos lokal rendern
 
@@ -43,12 +51,13 @@ Danach findest du im Ordner der Folge den Film `folge-07.mp4` sowie die von Film
 
 | Was du erstellen möchtest | Befehl |
 | --- | --- |
+| Die vier Leseplanfolgen als MP4 | `python3 scripts/render.py --mp4-only --output ../ausgabe 19 20 21 22` |
 | Alle Folgen mit Schnittclips | `python3 scripts/render.py` |
 | Folgen 1 und 7 erneut exportieren | `python3 scripts/render.py --replace 1 7` |
 | Nur fertige Filme in einem eigenen Ordner | `python3 scripts/render.py --mp4-only --output ../ausgabe` |
 | Die fertigen Filme dort prüfen | `python3 scripts/render.py --verify --mp4-only --output ../ausgabe` |
 
-Für das komplette lokale Schnittmaterial sind etwa 20 GB freier Speicher sinnvoll. Bei `--mp4-only` bleiben die Zwischenclips nur während des Exports der jeweiligen Folge erhalten. Bei bereits vorhandenen Schnittclips aktualisiert dieser Modus nur den Film. Vor dem Arbeiten im FilmCraft-Projekt alle Clips im Folgenordner neu erzeugen.
+Plane für einen vollständigen Export zusätzlich zu den Quellen Platz für 250 ProRes-Clips und 22 Filme ein. Bei `--mp4-only` bleiben die Zwischenclips nur während des Exports der jeweiligen Folge erhalten. Bei bereits vorhandenen Schnittclips aktualisiert dieser Modus nur den Film. Vor dem Arbeiten im FilmCraft-Projekt alle Clips im Folgenordner neu erzeugen.
 
 ### Am Schnitt arbeiten
 
@@ -58,9 +67,16 @@ Die Videos und temporäre Renderordner sind in `.gitignore` ausgeschlossen. Mit 
 
 ### Neue Aufnahmen
 
-Die Anleitungen unter `capture/` beschreiben die Beispieldaten und die Bedienelemente der jeweiligen Folge. Stand der Aufnahmen vom 12. Dezember 2026 sind die Web-Vorabversion [v2.0.0-rc.1](https://github.com/akribos-biblestudy/akribos/releases/tag/v2.0.0-rc.1) mit isolierten Demokonten und die Flutter-App mit dem lokalen Stand `c39fcc3`. Für die Wortstudie von Folge 14 diente die öffentlich verfügbare Elberfelder 1932. Die [App-Aufnahmen](folge-17-app-rundgang/capture/README.md) und die [PDF-Seiten](folge-16-pdf-layouts/capture/README.md) haben jeweils ein eigenes Aufnahmeskript.
+Für die Aktualisierung vom 15. Dezember 2026 verwenden wir [Akribos Web 2.0.4](https://github.com/akribos-biblestudy/akribos/tree/v2.0.4) und [Akribos App 1.0.1](https://github.com/akribos-biblestudy/akribos-app/tree/v1.0.1). Unveränderte Browserbilder aus der früheren Produktion bleiben erhalten. Die Anleitung im jeweiligen Ordner `capture/` nennt die benötigten Werke und Beispieldaten.
 
-Die Bildgrößen und Ausschnitte müssen zur Animation passen. Nach einer Änderung der Fokuswerte in `episode.json` die Kompositionen in EffectCraft entsprechend nachführen und den Klickring beim gesprochenen Stichwort prüfen. Die Renderwarteschlange liest die Animation aus der `.ecproj`-Datei. Die Vorschaubilder für die Folgen 16 bis 18 entstehen mit `python3 scripts/render-covers.py` aus den aktuellen Aufnahmen und den mitgelieferten Schriften. Dafür wird zusätzlich Pillow benötigt.
+| Aufnahme | Anleitung |
+| --- | --- |
+| Browserbilder der Folgen 19, 21 und 22 | [Zwei Gastprofile mit festem Beispielkalender](folge-19-leseplan-erstellen/capture/README.md) |
+| Gerätewechsel in Folge 20 | [Lokales Demokonto und Abgleich mit der App-Schnittstelle](folge-20-leseplan-app/capture/README.md) |
+| App-Bilder der Folgen 01, 17, 18, 20 und 21 | [Flutter-Aufnahmen mit lokalen Beispieldaten](folge-17-app-rundgang/capture/README.md) |
+| G25 in Folge 05 und PDF-Seiten in Folge 16 | [Suche in der aktuellen Elberfelder](folge-05-strong-suche/capture/README.md) · [PDF-Aufnahmen](folge-16-pdf-layouts/capture/README.md) |
+
+Die Bildgrößen und Ausschnitte müssen zur Animation passen. Nach einer Änderung der Fokuswerte in `episode.json` die Kompositionen in EffectCraft entsprechend nachführen und den Klickring beim gesprochenen Stichwort prüfen. Die Renderwarteschlange liest die Animation aus der `.ecproj`-Datei. Die Vorschaubilder für die Folgen 16 bis 22 entstehen mit `python3 scripts/render-covers.py` aus den aktuellen Aufnahmen und den mitgelieferten Schriften. Dafür wird zusätzlich Pillow benötigt.
 
 ### Nach der Bereinigung der Git-Historie
 
@@ -104,6 +120,6 @@ Unter **Windows** öffnest du im Explorer `fonts/liberation-serif`, klickst mit 
 
 ## Weitere Folgen
 
-Die gemeinsamen Hintergründe und das Logo liegen unter [seriengrafik/](seriengrafik/). Als Vorlage für einen neuen Schritt eignet sich die [Orientierungsfolge](folge-02-orientierung/README.md). In ihrer Szenendatei ordnest du jeder Einstellung den Sprechertext, einen Screenshot und den Bildausschnitt zu. Die Capture-Anleitung jeder Folge beschreibt die benötigten Beispieldaten, die Zugangsdaten als Umgebungsvariablen und den Aufruf des Aufnahme-Skripts.
+Die gemeinsamen Hintergründe und das Logo liegen unter [seriengrafik/](seriengrafik/). Als Vorlage für einen neuen Schritt eignet sich die [Orientierungsfolge](folge-02-orientierung/README.md). Die Szenendatei `episode.json` ordnet jeder Einstellung einen Titel, eine Aufnahme und einen Bildausschnitt zu. In `voiceover/szenenzeiten.json` stehen die jeweiligen Startbilder und die Zeitpunkte für die Klickmarkierungen. Die Capture-Anleitung jeder Folge beschreibt die benötigten Beispieldaten, die Zugangsdaten als Umgebungsvariablen und den Aufruf des Aufnahme-Skripts.
 
 Für die Sprecherstimme verwende in Runway **Eleven v4** und **Charlie Chatlin – Real & Casual**. Über **Reuse settings** kannst du die Einstellungen einer vorhandenen Aufnahme übernehmen. Für die Betonung auf dem **i** gib den Namen im gesprochenen Satz als `/aˈkʁiːbɔs/` ein. Als Hörvergleich dient [Variante 3 der Ausspracheprobe](sprecher/README.md). Prüfe die Aufnahme im vollständigen Satz. Im Bild, im lesbaren Sprechertext und in den Untertiteln steht **Akribos**. Die Untertitel jeder Anleitung liegen als deutsche SRT-Datei im Ordner `voiceover/`.

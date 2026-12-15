@@ -13,13 +13,19 @@ titles = {
     16: ('PDF-Layouts', 'wählen'),
     17: ('Die App', 'kennenlernen'),
     18: ('Auf E-Ink', 'Bibel lesen'),
+    19: ('Johannes', 'in 2 Wochen'),
+    20: ('Wo war', 'ich?'),
+    21: ('Einen Tag', 'verpasst?'),
+    22: ('Ein Plan', 'für alle'),
 }
 
 def font(filename, size):
     return ImageFont.truetype(str(fonts / filename), size)
 
-def framed(source, width, height, radius, kind, rotation=0):
+def framed(source, width, height, radius, kind, rotation=0, region=None):
     shot = Image.open(source).convert('RGB')
+    if region:
+        shot = shot.crop(region)
     shot = ImageOps.fit(shot, (width, height), method=resampling, centering=(0.5, 0.27))
     padding = 10 if kind == 'device' else 3
     result = Image.new('RGBA', (width + 2*padding, height + 2*padding))
@@ -55,8 +61,30 @@ def render(number):
     elif number == 17:
         add_card(base,framed(screenshot/'01-lesen.png',215,430,32,'device',11),(715,222))
         add_card(base,framed(screenshot/'02-buch-und-kapitel.png',234,460,34,'device',-7),(940,188))
-    else:
-        add_card(base,framed(screenshot/'05-lesen-eink.png',330,435,24,'device',-7),(853,212))
+    elif number == 18:
+        add_card(base,framed(screenshot/'05-lesen-eink.png',330,450,24,'device',-7),(822,186))
+    elif number == 19:
+        editor = screenshot / '06-gewichtet.png'
+        add_card(base,framed(editor,250,295,15,'paper',-9,(1178,100,1703,712)),(810,174))
+        add_card(base,framed(editor,501,244,20,'paper',5,(198,462,1138,916)),(689,363))
+    elif number == 20:
+        monitor = framed(screenshot/'02-eins-von-sechs.png',455,285,22,'device',
+                         region=(171,365,1165,988))
+        stand = ImageDraw.Draw(base)
+        stand.rounded_rectangle((837,490,923,590),radius=10,fill=forest)
+        stand.rounded_rectangle((761,578,999,595),radius=8,fill=forest)
+        add_card(base,monitor,(628,232))
+        add_card(base,framed(screenshot/'05-abschnitte.png',207,425,32,'device',-6),(961,184))
+    elif number == 21:
+        history = screenshot / '04-samstag.png'
+        add_card(base,framed(history,340,316,22,'paper',-8,(1182,393,1701,873)),(862,165))
+        add_card(base,framed(screenshot/'01-freitag.png',368,52,14,'paper',5,
+                             (205,604,735,679)),(610,422))
+        add_card(base,framed(history,417,125,17,'paper',5,(180,500,755,675)),(660,500))
+    elif number == 22:
+        summary = (196,392,1138,741)
+        add_card(base,framed(screenshot/'01-plan-teilen.png',459,170,18,'paper',7,summary),(666,184))
+        add_card(base,framed(screenshot/'06-neuer-plan.png',459,170,18,'paper',-5,summary),(738,414))
     draw = ImageDraw.Draw(base)
     logo = Image.open(series/'seriengrafik/akribos.png').convert('RGBA')
     logo = logo.crop(logo.getbbox())

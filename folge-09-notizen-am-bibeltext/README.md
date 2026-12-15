@@ -21,6 +21,8 @@ Führe im Hauptordner `python3 scripts/render.py 9` aus. Damit entstehen alle Sc
 | 1:05,6 | Die Notizspalte synchronisieren |
 | 1:14,1 | Die Notizen zum Kapitel sehen |
 
+Der Einstieg führt über die Kachelanordnung zum Notizbereich. In Szene 03 markiert der erste Ring den Übersetzungsbezug. Bei etwa 0:23 zeigt der zusätzliche Ring die Schaltfläche für eine neue Notiz zu Johannes 15,9. Prüfe in der EffectCraft-Komposition **03 · Bildausschnitt** die Ebene **Fokus · Notiz anlegen**, bevor du die Szene exportierst.
+
 ## Bearbeiten und exportieren
 
 Öffne in EffectCraft die Komposition mit dem Namen des Schritts. Der Titel, die Aufnahme, die Vergrößerung und ein gegebenenfalls eingeblendeter Klickring sind einzeln bearbeitbar. Die Zeitmarken in der Hauptkomposition zeigen die Szenenfolge. In der **Render Queue** trägt jede Ausgabe den Namen ihrer Szene. Rendere geänderte Szenen wieder auf das eingestellte Ziel unter `media/`.

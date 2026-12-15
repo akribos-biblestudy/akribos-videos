@@ -4,7 +4,7 @@ Die sechs Szenen zeigen eine Ausarbeitung im Editor, den Dateiexport, die Linkfr
 
 ## Demo vorbereiten
 
-Verwende ein eigenes Demo-Konto mit freigeschaltetem Linkformular. Das Konto benötigt eine ausgefüllte Ausarbeitung und zwei eigene Notizen mit gleichem Beispielinhalt. Eine Notiz steht vor ihrer ersten Freigabe, von der anderen ist ein Schnappschuss unter einem Leselink verfügbar. Ändere die freigegebene Notiz nach der Freigabe, damit die Funktion zum Aktualisieren erkennbar wird. Passe Dokumentpfade und Titel in [targets.json](targets.json) an. Das Skript liest diese vorbereiteten Zustände.
+Verwende ein eigenes Demo-Konto mit einem fiktiven Anzeigenamen im Profil und freigeschaltetem Linkformular. Lass beim Aktualisieren des Schnappschusses die bisherige Webadresse bestehen. Das Konto benötigt eine ausgefüllte Ausarbeitung und zwei eigene Notizen mit gleichem Beispielinhalt. Eine Notiz steht vor ihrer ersten Freigabe, von der anderen ist ein Schnappschuss unter einem Leselink verfügbar. Ändere die freigegebene Notiz nach der Freigabe, damit die Funktion zum Aktualisieren erkennbar wird. Passe Dokumentpfade und Titel in [targets.json](targets.json) an. Das Skript liest diese vorbereiteten Zustände.
 
 ## Bilder aufnehmen
 

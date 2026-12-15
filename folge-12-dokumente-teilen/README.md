@@ -10,10 +10,12 @@ Führe im Hauptordner `python3 scripts/render.py 12` aus. Damit entstehen alle S
 | --- | --- |
 | 0:01,4 | Eine Ausarbeitung weitergeben |
 | 0:10,3 | Das Dateiformat wählen |
-| 0:20,9 | Die Notiz freigeben |
+| 0:20,9 | Anzeigenamen im Profil setzen |
 | 0:28,8 | Den Leselink öffnen |
-| 0:36,5 | Änderungen weitergeben |
+| 0:36,5 | Webadresse unverändert lassen |
 | 0:46,3 | Die Freigabe beenden |
+
+Für die Freigabe per Link braucht das Konto einen Anzeigenamen im Profil. In Szene 03 erinnert die Einblendung daran. Szene 05 zeigt, wie die neue Fassung unter derselben Webadresse sichtbar wird.
 
 ## Bearbeiten und exportieren
 

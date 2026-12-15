@@ -1,0 +1,137 @@
+{
+  "number": 21,
+  "title": "Einen Lesetag nachholen",
+  "slug": "lesetag-nachholen",
+  "scenes": [
+    {
+      "title": "Freitag verpasst? Am Samstag weiterlesen",
+      "image": "screenshots/01-freitag.png",
+      "focus": [
+        145,
+        327,
+        1050,
+        636
+      ]
+    },
+    {
+      "title": "Den offenen Abschnitt aufrufen",
+      "image": "screenshots/01-freitag.png",
+      "focus": [
+        142,
+        327,
+        1052,
+        636
+      ],
+      "point": [
+        705,
+        641
+      ]
+    },
+    {
+      "title": "Erst nach Johannes 9 abhaken",
+      "image": "screenshots/02-gelesen.png",
+      "focus": [
+        1100,
+        50,
+        820,
+        433
+      ],
+      "point": [
+        1808,
+        256
+      ]
+    },
+    {
+      "title": "Der Termin im Plan bleibt Freitag",
+      "image": "screenshots/07-pausieren.png",
+      "focus": [
+        170,
+        735,
+        1000,
+        345
+      ]
+    },
+    {
+      "title": "Den Lesetag im Verlauf nachsehen",
+      "image": "screenshots/03-verlauf.png",
+      "focus": [
+        188,
+        218,
+        1560,
+        833
+      ],
+      "point": [
+        1572,
+        696
+      ]
+    },
+    {
+      "title": "In der App die letzten sieben Tage",
+      "image": "screenshots/09-verlauf.png",
+      "focus": [
+        0,
+        300,
+        828,
+        858
+      ]
+    },
+    {
+      "title": "Am Samstag nachgeholt",
+      "image": "screenshots/04-samstag.png",
+      "focus": [
+        168,
+        344,
+        1598,
+        704
+      ]
+    },
+    {
+      "title": "Einen falschen Haken zurücknehmen",
+      "image": "screenshots/05-rueckgaengig.png",
+      "focus": [
+        165,
+        338,
+        1004,
+        664
+      ],
+      "point": [
+        1082,
+        621
+      ]
+    },
+    {
+      "title": "Johannes 7–9 bleibt gelesen",
+      "image": "screenshots/06-korrigiert.png",
+      "focus": [
+        165,
+        338,
+        1004,
+        664
+      ]
+    },
+    {
+      "title": "Den Plan pausieren",
+      "image": "screenshots/07-pausieren.png",
+      "focus": [
+        1150,
+        296,
+        654,
+        488
+      ],
+      "point": [
+        1441,
+        511
+      ]
+    },
+    {
+      "title": "Mit den ursprünglichen Terminen fortsetzen",
+      "image": "screenshots/08-fortsetzen.png",
+      "focus": [
+        1148,
+        285,
+        636,
+        495
+      ]
+    }
+  ]
+}

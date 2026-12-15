@@ -8,12 +8,18 @@ Führe im Hauptordner `python3 scripts/render.py 17` aus. Damit entstehen alle S
 
 | Bildzeit | Gezeigter Schritt |
 | --- | --- |
-| 0:01,4 | Zur Bibelstelle |
-| 0:06,9 | Buch und Kapitel wählen |
-| 0:14,4 | Zwischen Werken wechseln |
-| 0:19,9 | Im geöffneten Werk suchen |
-| 0:23,2 | Die Wortstudie öffnen |
-| 0:26,9 | Notizen zum Kapitel finden |
+| 0:01,4 | [Auf der Leiste den Bereich wechseln](screenshots/01-lesen.png) |
+| 0:04,3 | [Zur Bibelstelle](screenshots/01-lesen.png) |
+| 0:07,0 | [Buch und Kapitel wählen](screenshots/02-buch-und-kapitel.png) |
+| 0:14,5 | [Im Text wischen und Werk wechseln](screenshots/01-lesen.png) |
+| 0:17,3 | [Alle Werke unter Tabs](screenshots/03-tabs.png) |
+| 0:20,1 | [Im Werk suchen](screenshots/04-suchen.png) |
+| 0:23,4 | [Wörter mit Strong-Nummer antippen](screenshots/05-wortstudie.png) |
+| 0:27,0 | [Notizen filtern](screenshots/06-notizen.png) |
+| 0:29,0 | [Aktuelles Kapitel wählen](screenshots/07-filter.png) |
+| 0:31,6 | [Notizen zu Psalm 118](screenshots/06-notizen.png) |
+
+Akribos App 1.0.1 unterscheidet zwei Wischgesten. Auf der unteren Leiste wechselst du den Bereich, im Bibeltext das geöffnete Werk. Für die Wortstudie tippe ohne aktive Textauswahl auf ein Wort mit Strong-Nummer. Unter „Notizen“ öffnest du den Filter, wählst „Aktuelles Kapitel“ und bestätigst mit „Anwenden“. Der Eintrag „Psalm 118“ zeigt den aktiven Filter.
 
 ## Bearbeiten und exportieren
 

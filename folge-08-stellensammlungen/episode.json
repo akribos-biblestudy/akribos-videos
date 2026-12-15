@@ -73,7 +73,7 @@
       "image": "screenshots/03-versbereich.png",
       "focus": [
         125,
-        520,
+        145,
         1520,
         1000
       ],
@@ -81,6 +81,14 @@
       "point": [
         1321,
         734
+      ],
+      "afterImage": "screenshots/03-verse-hinzugefuegt.png",
+      "afterFrame": 147,
+      "afterFocus": [
+        125,
+        520,
+        1520,
+        1000
       ]
     },
     {
@@ -89,14 +97,26 @@
       "image": "screenshots/04-sammlung-im-versmenue.png",
       "focus": [
         0,
-        752,
+        754,
         790,
         550
       ],
       "cue": "Licht und Leben",
       "point": [
         226,
-        1143
+        1145
+      ],
+      "beforeImage": "screenshots/konto-oeffnen.png",
+      "beforeFrame": 110,
+      "beforePoint": [
+        578,
+        373
+      ],
+      "beforeFocus": [
+        10,
+        100,
+        1243,
+        866
       ]
     },
     {
@@ -117,13 +137,13 @@
       "cue": "Einladen",
       "focus": [
         80,
-        1070,
+        577,
         1570,
         410
       ],
       "point": [
         1467,
-        1447
+        858
       ]
     },
     {
@@ -133,13 +153,13 @@
       "cue": "Teilen",
       "focus": [
         0,
-        955,
+        954,
         1140,
         480
       ],
       "point": [
         246,
-        1225
+        1224
       ]
     }
   ]

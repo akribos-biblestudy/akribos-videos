@@ -28,6 +28,10 @@ EffectCraft 0.24.1 kann beim Speichern absolute Medienpfade eintragen. Damit die
 
 Bei einer Linux-Flatpak-Installation braucht EffectCraft Lese- und Schreibzugriff auf den Checkout. Liegt er außerhalb der freigegebenen Ordner, führe im **Repo-Hauptordner** einmal `flatpak override --user --filesystem="$PWD" ai.storyteller.effectcraft` aus und starte EffectCraft neu.
 
+## App-Bild im Schlussabschnitt
+
+In Szene 13 erscheint im Smartphone die dunkle Leseansicht aus Akribos App 1.0.1. Prüfe zwischen 0:51 und 0:56, ob der Text aus 1. Könige 8 und die untere Navigationsleiste innerhalb des Geräts liegen. Das [Flutter-Skript](../scripts/capture-mobile.py) liefert dieses Bild zusammen mit dem App-Rundgang.
+
 ## Material aktualisieren
 
 - [Screenshots aufnehmen](capture/README.md) – Namen, Bibelstellen, Fenstergrößen und Ausschnitte stehen in [shots.json](capture/shots.json).

@@ -6,6 +6,8 @@ Die Bilder stammen aus echten Ansichten der deutschen Akribos-Web-App. Für dies
 
 Erstelle die kanonische Notiz **In seiner Liebe bleiben** zu Johannes 15,9. Schreibe im visuellen Editor „Jesus lädt seine Jünger ein, in seiner Liebe zu bleiben. In Joh 15,12 zeigt er, was das im Alltag bedeutet.“ hinzu. Dafür erkennt der Editor **Joh 15,12** als zusätzliche Bibelstelle. Lege zwei weitere Notizen im gleichen Kapitel an, darunter **Einander lieben** zu Johannes 15,12. Verwende Elberfelder 1905 für das Beispielzitat. Die Aufnahme nutzt die Vorschau über der erkannten Referenz, fügt das Zitat ein und macht diesen letzten Schritt anschließend im Demoeditor rückgängig.
 
+In Bild 03 müssen der Übersetzungsbezug und die Schaltfläche zum Anlegen einer Notiz für Johannes 15,9 gleichzeitig sichtbar sein. Die Aufnahmeroutine öffnet danach die vorbereitete Notiz „In seiner Liebe bleiben“. Der zweite Klickring bei etwa 0:23 liegt in EffectCraft auf der eigenen Ebene **Fokus · Notiz anlegen**. Prüfe seine Position auch nach `--update-framing` von Hand.
+
 ## Erneut aufnehmen
 
 Im Hauptordner des Video-Repos installierst du einmal die gemeinsame Browser-Abhängigkeit:

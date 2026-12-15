@@ -1,0 +1,143 @@
+{
+  "number": 22,
+  "title": "Ein Leseplan für den Hauskreis",
+  "slug": "leseplan-teilen",
+  "scenes": [
+    {
+      "title": "Gemeinsam lesen, den eigenen Stand behalten",
+      "image": "screenshots/01-plan-teilen.png",
+      "focus": [
+        143,
+        356,
+        1040,
+        559
+      ]
+    },
+    {
+      "title": "Eine Vorlage für die Gruppe",
+      "image": "screenshots/01-plan-teilen.png",
+      "focus": [
+        154,
+        330,
+        1584,
+        588
+      ]
+    },
+    {
+      "title": "Unter „Plan verwalten“ den Plan teilen",
+      "image": "screenshots/01-plan-teilen.png",
+      "focus": [
+        1160,
+        275,
+        592,
+        508
+      ],
+      "point": [
+        1441,
+        574
+      ]
+    },
+    {
+      "title": "Den Link kopieren",
+      "image": "screenshots/02-link-kopieren.png",
+      "focus": [
+        1136,
+        330,
+        658,
+        603
+      ],
+      "point": [
+        1290,
+        830
+      ]
+    },
+    {
+      "title": "Den kopierten Link an die Gruppe schicken",
+      "image": "screenshots/03-kopiert.png",
+      "focus": [
+        1136,
+        330,
+        658,
+        603
+      ]
+    },
+    {
+      "title": "Die Vorlage in einem zweiten Profil öffnen",
+      "image": "screenshots/04-vorlage.png",
+      "focus": [
+        162,
+        292,
+        1591,
+        430
+      ]
+    },
+    {
+      "title": "Auswahl und Lesebereich prüfen",
+      "image": "screenshots/04-vorlage.png",
+      "focus": [
+        178,
+        631,
+        1558,
+        441
+      ]
+    },
+    {
+      "title": "Den eigenen Starttermin wählen",
+      "image": "screenshots/05-beginn.png",
+      "focus": [
+        168,
+        403,
+        966,
+        539
+      ],
+      "point": [
+        337,
+        800
+      ]
+    },
+    {
+      "title": "Die neuen Termine prüfen",
+      "image": "screenshots/05-beginn.png",
+      "focus": [
+        1153,
+        78,
+        594,
+        686
+      ]
+    },
+    {
+      "title": "Einen eigenen Plan starten",
+      "image": "screenshots/05-beginn.png",
+      "focus": [
+        1165,
+        206,
+        580,
+        536
+      ],
+      "point": [
+        1441,
+        643
+      ]
+    },
+    {
+      "title": "Neuer Plan ohne gelesene Abschnitte",
+      "image": "screenshots/06-neuer-plan.png",
+      "focus": [
+        153,
+        350,
+        1030,
+        458
+      ]
+    },
+    {
+      "title": "Der eigene Fortschritt bleibt privat",
+      "image": "screenshots/01-plan-teilen.png",
+      "focus": [
+        154,
+        356,
+        1017,
+        416
+      ]
+    }
+  ]
+}

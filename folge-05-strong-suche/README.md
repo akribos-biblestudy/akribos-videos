@@ -15,6 +15,8 @@ Führe im Hauptordner `python3 scripts/render.py 5` aus. Damit entstehen alle Sc
 | 0:39,6 | Hebräisch mit H suchen |
 | 0:49,5 | Das Grundwort nachschlagen |
 
+Die beiden G25-Suchbilder zeigen die Akribos-Elberfelder 1932. Prüfe in der Statistik, dass die Zahl der Wortvorkommen und die Zahl der Verse unterscheidbar bleiben. Die [Aufnahmeanleitung](capture/README.md) beschreibt den Wechsel der Textgrundlage.
+
 ## Bearbeiten und exportieren
 
 Öffne in EffectCraft die Komposition mit dem Namen des Schritts. Der Titel, die Aufnahme, die Vergrößerung und ein gegebenenfalls eingeblendeter Klickring sind einzeln bearbeitbar. Die Bildnummer für jede Markierung steht zusammen mit dem gesprochenen Stichwort unter `visualCues` in den Szenenzeiten. Die Zeitmarken in der Hauptkomposition zeigen die Szenenfolge. In der **Render Queue** trägt jede Ausgabe den Namen ihrer Szene. Rendere geänderte Szenen wieder auf das eingestellte Ziel unter `media/`.

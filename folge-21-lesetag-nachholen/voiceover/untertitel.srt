@@ -1,0 +1,67 @@
+1
+00:00:01,470 --> 00:00:03,577
+Freitag war keine Zeit zum Lesen?
+
+2
+00:00:03,617 --> 00:00:06,198
+Dann hol den Abschnitt einfach
+am Samstag nach.
+
+3
+00:00:06,238 --> 00:00:09,839
+Im Plan steht für Freitag noch
+Johannes sieben bis neun offen.
+
+4
+00:00:09,879 --> 00:00:12,662
+Öffne diesen Abschnitt
+und lies die drei Kapitel.
+
+5
+00:00:12,702 --> 00:00:15,373
+Wenn du fertig bist, klick auf „Gelesen“.
+
+6
+00:00:15,413 --> 00:00:18,001
+Der Eintrag bleibt dem Freitag zugeordnet.
+
+7
+00:00:18,041 --> 00:00:19,684
+Öffne jetzt den „Verlauf“.
+
+8
+00:00:19,724 --> 00:00:23,621
+Im Kalender siehst du, an welchem Tag
+du den Abschnitt abgehakt hast.
+
+9
+00:00:23,661 --> 00:00:26,145
+In unserem Beispiel ist das der Samstag.
+
+10
+00:00:26,185 --> 00:00:29,636
+Und wenn du versehentlich
+den falschen Abschnitt abgehakt hast?
+
+11
+00:00:29,676 --> 00:00:33,006
+Wähle bei diesem Eintrag
+„Wieder als offen markieren“.
+
+12
+00:00:33,046 --> 00:00:35,190
+Jetzt kannst du ihn noch einmal aufrufen.
+
+13
+00:00:35,230 --> 00:00:36,870
+Brauchst du eine längere Pause,
+
+14
+00:00:36,910 --> 00:00:39,956
+kannst du den Plan pausieren
+und später fortsetzen.
+
+15
+00:00:39,996 --> 00:00:42,710
+Die ursprünglichen Termine
+bleiben dabei erhalten.

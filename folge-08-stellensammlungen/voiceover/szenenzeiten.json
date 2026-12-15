@@ -75,6 +75,13 @@
     },
     {
       "scene": 6,
+      "cue": "seine Nummer",
+      "anchor": "Nummer",
+      "audioSeconds": 29.93,
+      "frame": 942
+    },
+    {
+      "scene": 6,
       "cue": "Licht und Leben",
       "anchor": "licht",
       "audioSeconds": 33.0,

@@ -1,0 +1,159 @@
+{
+  "number": 20,
+  "title": "Am Rechner anfangen, am Handy weiterlesen",
+  "slug": "leseplan-app",
+  "scenes": [
+    {
+      "title": "Wo geht es heute weiter?",
+      "image": "screenshots/02-eins-von-sechs.png",
+      "focus": [
+        145,
+        340,
+        1045,
+        527
+      ]
+    },
+    {
+      "title": "Nach dem Lesen „Gelesen“ wählen",
+      "image": "screenshots/01-gelesen.png",
+      "focus": [
+        1100,
+        50,
+        820,
+        433
+      ],
+      "point": [
+        1808,
+        256
+      ]
+    },
+    {
+      "title": "Der erste Abschnitt ist geschafft",
+      "image": "screenshots/02-eins-von-sechs.png",
+      "focus": [
+        150,
+        339,
+        1050,
+        545
+      ]
+    },
+    {
+      "title": "Dasselbe Konto verwenden",
+      "image": "screenshots/03-mehr.png",
+      "focus": [
+        0,
+        0,
+        828,
+        1700
+      ]
+    },
+    {
+      "title": "Mehr und Lesepläne",
+      "image": "screenshots/03-mehr.png",
+      "focus": [
+        0,
+        0,
+        828,
+        707
+      ],
+      "point": [
+        414,
+        466
+      ]
+    },
+    {
+      "title": "Bei Bedarf abgleichen",
+      "image": "screenshots/04-plaene.png",
+      "focus": [
+        0,
+        0,
+        828,
+        752
+      ],
+      "point": [
+        688,
+        335
+      ]
+    },
+    {
+      "title": "Den Plan öffnen",
+      "image": "screenshots/04-plaene.png",
+      "focus": [
+        0,
+        95,
+        828,
+        690
+      ],
+      "point": [
+        390,
+        510
+      ]
+    },
+    {
+      "title": "Mittwoch Johannes 5–6",
+      "image": "screenshots/05-abschnitte.png",
+      "focus": [
+        0,
+        240,
+        828,
+        875
+      ],
+      "point": [
+        440,
+        806
+      ]
+    },
+    {
+      "title": "Mit Kapitel 5 beginnen",
+      "image": "screenshots/06-johannes.png",
+      "focus": [
+        0,
+        0,
+        828,
+        715
+      ],
+      "point": [
+        692,
+        152
+      ]
+    },
+    {
+      "title": "Johannes 6 lesen",
+      "image": "screenshots/07-details.png",
+      "focus": [
+        0,
+        1015,
+        828,
+        685
+      ],
+      "point": [
+        440,
+        1420
+      ]
+    },
+    {
+      "title": "Den Abschnitt abhaken",
+      "image": "screenshots/08-gelesen.png",
+      "focus": [
+        0,
+        1030,
+        828,
+        670
+      ],
+      "point": [
+        440,
+        1516
+      ]
+    },
+    {
+      "title": "Am Rechner sind zwei Abschnitte erledigt",
+      "image": "screenshots/09-zwei-von-sechs.png",
+      "focus": [
+        150,
+        338,
+        1044,
+        666
+      ]
+    }
+  ]
+}

@@ -24628,7 +24628,7 @@
     },
     "1030": {
       "id": 1030,
-      "name": "03 · Die Notiz freigeben",
+      "name": "03 · Anzeigenamen im Profil setzen",
       "label": "Sandstone",
       "comment": "",
       "parent": null,
@@ -29672,10 +29672,10 @@
                       "value": {
                         "t": "Text",
                         "v": {
-                          "text": "freigeben",
+                          "text": "im Profil setzen",
                           "font": "Noto Sans",
                           "style": "Bold",
-                          "size": 80.0,
+                          "size": 65.0,
                           "fill": [
                             0.98039216,
                             0.972549,
@@ -30643,10 +30643,10 @@
                       "value": {
                         "t": "Text",
                         "v": {
-                          "text": "Die Notiz",
+                          "text": "Anzeigenamen",
                           "font": "Noto Sans",
                           "style": "Bold",
-                          "size": 80.0,
+                          "size": 65.0,
                           "fill": [
                             0.98039216,
                             0.972549,
@@ -43604,7 +43604,7 @@
     },
     "1803": {
       "id": 1803,
-      "name": "05 · Änderungen weitergeben",
+      "name": "05 · Webadresse unverändert lassen",
       "label": "Sandstone",
       "comment": "",
       "parent": null,
@@ -49467,10 +49467,10 @@
                       "value": {
                         "t": "Text",
                         "v": {
-                          "text": "Änderungen weitergeben",
+                          "text": "Webadresse unverändert lassen",
                           "font": "Noto Sans",
                           "style": "Bold",
-                          "size": 66.0,
+                          "size": 62.0,
                           "fill": [
                             0.07058824,
                             0.20784314,
@@ -67775,7 +67775,7 @@
           },
           {
             "id": 2891,
-            "name": "05 · Änderungen weitergeben",
+            "name": "05 · Webadresse unverändert lassen",
             "source": {
               "type": "Comp",
               "item": 1803
@@ -67811,7 +67811,7 @@
             "props": {
               "uid": 2892,
               "match": "layer",
-              "name": "05 · Änderungen weitergeben",
+              "name": "05 · Webadresse unverändert lassen",
               "kind": {
                 "kind": "Plain"
               },
@@ -68737,7 +68737,7 @@
           },
           {
             "id": 2841,
-            "name": "03 · Die Notiz freigeben",
+            "name": "03 · Anzeigenamen im Profil setzen",
             "source": {
               "type": "Comp",
               "item": 1030
@@ -68773,7 +68773,7 @@
             "props": {
               "uid": 2842,
               "match": "layer",
-              "name": "03 · Die Notiz freigeben",
+              "name": "03 · Anzeigenamen im Profil setzen",
               "kind": {
                 "kind": "Plain"
               },
@@ -70691,7 +70691,7 @@
           {
             "time": 5300467200000,
             "duration": 0,
-            "comment": "03 · Die Notiz freigeben",
+            "comment": "03 · Anzeigenamen im Profil setzen",
             "label": "Red",
             "chapter": "",
             "url": "",
@@ -70709,7 +70709,7 @@
           {
             "time": 9280051200000,
             "duration": 0,
-            "comment": "05 · Änderungen weitergeben",
+            "comment": "05 · Webadresse unverändert lassen",
             "label": "Red",
             "chapter": "",
             "url": "",

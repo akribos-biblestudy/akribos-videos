@@ -3,6 +3,9 @@ const {
 } = require('../../folge-02-orientierung/capture/session.cjs')
 
 async function workspaces(p, take, config) {
+  if (!['localhost', '127.0.0.1', '[::1]'].includes(new URL(process.env.AKRIBOS_URL).hostname))
+    throw Error('Use an isolated local Akribos demo. This episode saves a workspace.')
+  p.setDefaultTimeout(60000)
   await signIn(p)
   const url = new URL(reader(config.reference, ['ELB1905', 'GERKINGCOMMENTS']))
   url.searchParams.set('layout', 'columns-3')
@@ -58,9 +61,13 @@ async function workspaces(p, take, config) {
     { oldX: box.x, delta: config.dividerDragCssPx },
   )
   await take()
+  const saved = p.getByRole('menuitem', { name: config.workspaceName, exact: true })
+  const standard = p.getByRole('menuitem', { name: 'Standard', exact: true })
   await workspaces.click()
   const add = p.getByRole('menuitem', { name: /Neuer Arbeitsbereich/ })
   await add.waitFor()
+  await standard.waitFor()
+  if (await saved.count()) throw Error('Use a fresh demo account without ' + config.workspaceName)
   await take()
   await add.click()
   const dialog = p.getByRole('dialog')
@@ -70,12 +77,29 @@ async function workspaces(p, take, config) {
   await create.waitFor()
   await take()
 
-  // The named workspace is part of this episode's prepared demo data.
-  await dialog.getByRole('button', { name: 'Abbrechen' }).click()
-  await workspaces.click()
-  const saved = p.getByRole('menuitem', { name: config.workspaceName, exact: true })
+  // Wait for the activation POST. The reader URL may stay the same between workspaces.
+  async function activate(button) {
+    const activated = p.waitForResponse(response =>
+      response.request().method() === 'POST' && new URL(response.url()).pathname.startsWith('/workspaces/')
+    )
+    await button.click()
+    await activated
+    await layout.waitFor()
+    await settle(p)
+    await workspaces.click()
+  }
+
+  await activate(create)
   await saved.waitFor()
+  if (await saved.getAttribute('aria-current') !== 'true') throw Error('New workspace not active')
+  await activate(standard)
+  await saved.waitFor()
+  if (await saved.getAttribute('aria-current')) throw Error('Expected to return to Standard')
   await take()
+  await activate(saved)
+  await right.locator('[draggable=true][aria-label="SCH"]').waitFor()
+  if (Math.abs((await divider.boundingBox()).x - box.x - config.dividerDragCssPx) > 2)
+    throw Error('The saved column widths were not restored')
 }
 
 // Keep the browser image at its captured size and reserve space above its toolbar for the camera move.
