@@ -15,6 +15,8 @@ Führe im Hauptordner `python3 scripts/render.py 18` aus. Damit entstehen alle S
 | 0:21,1 | Die Leseschrift vergrößern |
 | 0:25,2 | Zwischen Fließtext und Versen wählen |
 
+Die Aufnahmen zeigen Akribos App 1.0.1 im Format eines Android-Lesegeräts. Öffne unter „Mehr“ die Einstellungen und wähle unter „Darstellung“ den E-Ink-Modus. Die Leseschrift änderst du unter „Tabs“. In den Einstellungen kannst du außerdem „Versweise“ wählen.
+
 ## Bearbeiten und exportieren
 
 Öffne in EffectCraft die Komposition mit dem Namen des Schritts. Der Titel, die Aufnahme, die Vergrößerung und ein gegebenenfalls eingeblendeter Klickring sind einzeln bearbeitbar. Die Zeitmarken in der Hauptkomposition zeigen die Szenenfolge. In der **Render Queue** trägt jede Ausgabe den Namen ihrer Szene. Rendere geänderte Szenen wieder auf das eingestellte Ziel unter `media/`.

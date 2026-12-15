@@ -1,6 +1,6 @@
 # Akribos-Videos
 
-Hier liegen die Quellen aller 18 Akribos-Erklärvideos. Du kannst jede Folge aus einem normalen Git-Klon bis zum fertigen Film rendern. Die Projekte, Bildschirmaufnahmen, Schriften, Grafiken, Sprachaufnahmen, Musik, Effekte und Untertitel sind enthalten. Die 190 Schnittclips und 18 fertigen Filme entstehen lokal.
+Hier liegen die Quellen aller 22 Akribos-Erklärvideos. Du kannst jede Folge aus einem normalen Git-Klon bis zum fertigen Film rendern. Die Projekte, Bildschirmaufnahmen, Schriften, Grafiken, Sprachaufnahmen, Musik, Effekte und Untertitel sind enthalten. Die 250 Schnittclips und 22 fertigen Filme entstehen lokal.
 
 [So renderst du die Videos](#videos-lokal-rendern) · [YouTube-Titel, Beschreibungen und Schlagwörter](youtube/README.md) · [Alle Vorschaubilder](youtube/thumbnail-uebersicht.jpg) · [Kanalbanner](youtube/akribos-kanalbanner.jpg)
 
@@ -24,6 +24,12 @@ Hier liegen die Quellen aller 18 Akribos-Erklärvideos. Du kannst jede Folge aus
 | 16 | [PDF-Layouts wählen und vergleichen](folge-16-pdf-layouts/README.md) | 0:45 | [Thumbnail](folge-16-pdf-layouts/youtube-thumbnail.jpg) |
 | 17 | [Die Akribos-App kennenlernen](folge-17-app-rundgang/README.md) | 0:36 | [Thumbnail](folge-17-app-rundgang/youtube-thumbnail.jpg) |
 | 18 | [Auf einem E-Book-Reader lesen](folge-18-eink-reader/README.md) | 0:32 | [Thumbnail](folge-18-eink-reader/youtube-thumbnail.jpg) |
+| 19 | [Johannes in zwei Wochen](folge-19-leseplan-erstellen/README.md) | 1:04 | [Thumbnail](folge-19-leseplan-erstellen/youtube-thumbnail.jpg) |
+| 20 | [Am Rechner anfangen, am Handy weiterlesen](folge-20-leseplan-app/README.md) | 0:55 | [Thumbnail](folge-20-leseplan-app/youtube-thumbnail.jpg) |
+| 21 | [Einen Lesetag nachholen](folge-21-lesetag-nachholen/README.md) | 0:45 | [Thumbnail](folge-21-lesetag-nachholen/youtube-thumbnail.jpg) |
+| 22 | [Ein Leseplan für den Hauskreis](folge-22-leseplan-teilen/README.md) | 0:44 | [Thumbnail](folge-22-leseplan-teilen/youtube-thumbnail.jpg) |
+
+Die Folgen 19 bis 22 begleiten den Leseplan **Johannes in zwei Wochen**. Du kannst im [Browser einen Plan erstellen](folge-19-leseplan-erstellen/README.md), [am Handy weiterlesen](folge-20-leseplan-app/README.md), [einen verpassten Lesetag nachholen](folge-21-lesetag-nachholen/README.md) oder [eine Vorlage für den Hauskreis teilen](folge-22-leseplan-teilen/README.md).
 
 ## Videos lokal rendern
 
@@ -43,12 +49,13 @@ Danach findest du im Ordner der Folge den Film `folge-07.mp4` sowie die von Film
 
 | Was du erstellen möchtest | Befehl |
 | --- | --- |
+| Die vier Leseplanfolgen als MP4 | `python3 scripts/render.py --mp4-only --output ../ausgabe 19 20 21 22` |
 | Alle Folgen mit Schnittclips | `python3 scripts/render.py` |
 | Folgen 1 und 7 erneut exportieren | `python3 scripts/render.py --replace 1 7` |
 | Nur fertige Filme in einem eigenen Ordner | `python3 scripts/render.py --mp4-only --output ../ausgabe` |
 | Die fertigen Filme dort prüfen | `python3 scripts/render.py --verify --mp4-only --output ../ausgabe` |
 
-Für das komplette lokale Schnittmaterial sind etwa 20 GB freier Speicher sinnvoll. Bei `--mp4-only` bleiben die Zwischenclips nur während des Exports der jeweiligen Folge erhalten. Bei bereits vorhandenen Schnittclips aktualisiert dieser Modus nur den Film. Vor dem Arbeiten im FilmCraft-Projekt alle Clips im Folgenordner neu erzeugen.
+Plane für einen vollständigen Export zusätzlich zu den Quellen Platz für 250 ProRes-Clips und 22 Filme ein. Bei `--mp4-only` bleiben die Zwischenclips nur während des Exports der jeweiligen Folge erhalten. Bei bereits vorhandenen Schnittclips aktualisiert dieser Modus nur den Film. Vor dem Arbeiten im FilmCraft-Projekt alle Clips im Folgenordner neu erzeugen.
 
 ### Am Schnitt arbeiten
 
@@ -58,9 +65,16 @@ Die Videos und temporäre Renderordner sind in `.gitignore` ausgeschlossen. Mit 
 
 ### Neue Aufnahmen
 
-Die Anleitungen unter `capture/` beschreiben die Beispieldaten und die Bedienelemente der jeweiligen Folge. Stand der Aufnahmen vom 12. Dezember 2026 sind die Web-Vorabversion [v2.0.0-rc.1](https://github.com/akribos-biblestudy/akribos/releases/tag/v2.0.0-rc.1) mit isolierten Demokonten und die Flutter-App mit dem lokalen Stand `c39fcc3`. Für die Wortstudie von Folge 14 diente die öffentlich verfügbare Elberfelder 1932. Die [App-Aufnahmen](folge-17-app-rundgang/capture/README.md) und die [PDF-Seiten](folge-16-pdf-layouts/capture/README.md) haben jeweils ein eigenes Aufnahmeskript.
+Für die Aktualisierung vom 15. Dezember 2026 verwenden wir [Akribos Web 2.0.4](https://github.com/akribos-biblestudy/akribos/tree/v2.0.4) und [Akribos App 1.0.1](https://github.com/akribos-biblestudy/akribos-app/tree/v1.0.1). Unveränderte Browserbilder aus der früheren Produktion bleiben erhalten. Die Anleitung im jeweiligen Ordner `capture/` nennt die benötigten Werke und Beispieldaten.
 
-Die Bildgrößen und Ausschnitte müssen zur Animation passen. Nach einer Änderung der Fokuswerte in `episode.json` die Kompositionen in EffectCraft entsprechend nachführen und den Klickring beim gesprochenen Stichwort prüfen. Die Renderwarteschlange liest die Animation aus der `.ecproj`-Datei. Die Vorschaubilder für die Folgen 16 bis 18 entstehen mit `python3 scripts/render-covers.py` aus den aktuellen Aufnahmen und den mitgelieferten Schriften. Dafür wird zusätzlich Pillow benötigt.
+| Aufnahme | Anleitung |
+| --- | --- |
+| Browserbilder der Folgen 19, 21 und 22 | [Zwei Gastprofile mit festem Beispielkalender](folge-19-leseplan-erstellen/capture/README.md) |
+| Gerätewechsel in Folge 20 | [Lokales Demokonto und Abgleich mit der App-Schnittstelle](folge-20-leseplan-app/capture/README.md) |
+| App-Bilder der Folgen 01, 17, 18, 20 und 21 | [Flutter-Aufnahmen mit lokalen Beispieldaten](folge-17-app-rundgang/capture/README.md) |
+| G25 in Folge 05 und PDF-Seiten in Folge 16 | [Suche in der aktuellen Elberfelder](folge-05-strong-suche/capture/README.md) · [PDF-Aufnahmen](folge-16-pdf-layouts/capture/README.md) |
+
+Die Bildgrößen und Ausschnitte müssen zur Animation passen. Nach einer Änderung der Fokuswerte in `episode.json` die Kompositionen in EffectCraft entsprechend nachführen und den Klickring beim gesprochenen Stichwort prüfen. Die Renderwarteschlange liest die Animation aus der `.ecproj`-Datei. Die Vorschaubilder für die Folgen 16 bis 22 entstehen mit `python3 scripts/render-covers.py` aus den aktuellen Aufnahmen und den mitgelieferten Schriften. Dafür wird zusätzlich Pillow benötigt.
 
 ### Nach der Bereinigung der Git-Historie
 
@@ -104,6 +118,6 @@ Unter **Windows** öffnest du im Explorer `fonts/liberation-serif`, klickst mit 
 
 ## Weitere Folgen
 
-Die gemeinsamen Hintergründe und das Logo liegen unter [seriengrafik/](seriengrafik/). Als Vorlage für einen neuen Schritt eignet sich die [Orientierungsfolge](folge-02-orientierung/README.md). In ihrer Szenendatei ordnest du jeder Einstellung den Sprechertext, einen Screenshot und den Bildausschnitt zu. Die Capture-Anleitung jeder Folge beschreibt die benötigten Beispieldaten, die Zugangsdaten als Umgebungsvariablen und den Aufruf des Aufnahme-Skripts.
+Die gemeinsamen Hintergründe und das Logo liegen unter [seriengrafik/](seriengrafik/). Als Vorlage für einen neuen Schritt eignet sich die [Orientierungsfolge](folge-02-orientierung/README.md). Die Szenendatei `episode.json` ordnet jeder Einstellung einen Titel, eine Aufnahme und einen Bildausschnitt zu. In `voiceover/szenenzeiten.json` stehen die jeweiligen Startbilder und die Zeitpunkte für die Klickmarkierungen. Die Capture-Anleitung jeder Folge beschreibt die benötigten Beispieldaten, die Zugangsdaten als Umgebungsvariablen und den Aufruf des Aufnahme-Skripts.
 
 Für die Sprecherstimme verwende in Runway **Eleven v4** und **Charlie Chatlin – Real & Casual**. Über **Reuse settings** kannst du die Einstellungen einer vorhandenen Aufnahme übernehmen. Für die Betonung auf dem **i** gib den Namen im gesprochenen Satz als `/aˈkʁiːbɔs/` ein. Als Hörvergleich dient [Variante 3 der Ausspracheprobe](sprecher/README.md). Prüfe die Aufnahme im vollständigen Satz. Im Bild, im lesbaren Sprechertext und in den Untertiteln steht **Akribos**. Die Untertitel jeder Anleitung liegen als deutsche SRT-Datei im Ordner `voiceover/`.
