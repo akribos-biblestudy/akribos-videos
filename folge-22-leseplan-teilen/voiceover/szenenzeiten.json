@@ -1,0 +1,54 @@
+{
+  "fps": 30,
+  "voiceOffset": 1.47,
+  "sceneStartFrames": [
+    41,
+    193,
+    293,
+    406,
+    470,
+    523,
+    636,
+    777,
+    875,
+    969,
+    1060,
+    1132
+  ],
+  "closingFrame": 1271,
+  "totalFrames": 1320,
+  "visualCues": [
+    {
+      "scene": 3,
+      "frame": 378,
+      "point": [
+        1441,
+        574
+      ]
+    },
+    {
+      "scene": 4,
+      "frame": 447,
+      "point": [
+        1290,
+        830
+      ]
+    },
+    {
+      "scene": 8,
+      "frame": 847,
+      "point": [
+        337,
+        800
+      ]
+    },
+    {
+      "scene": 10,
+      "frame": 1032,
+      "point": [
+        1441,
+        643
+      ]
+    }
+  ]
+}

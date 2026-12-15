@@ -1,6 +1,7 @@
 """Reproduce the mobile frames with Flutter's widget test renderer."""
 
 import argparse
+import os
 import pathlib
 import shutil
 import struct
@@ -12,12 +13,16 @@ SCENES = {
     'folge-01-erklaervideo': ((1280, 2856), ['15-android-app-lesen']),
     'folge-17-app-rundgang': ((828, 1700), [
         '01-lesen', '02-buch-und-kapitel', '03-tabs', '04-suchen',
-        '05-wortstudie', '06-notizen',
+        '05-wortstudie', '06-notizen', '07-filter',
     ]),
     'folge-18-eink-reader': ((1320, 1800), [
         '01-lesen-hell', '02-mehr', '03-darstellung', '04-eink-aktiv',
         '05-lesen-eink', '06-leseschrift', '07-textdarstellung',
     ]),
+    'folge-20-leseplan-app': ((828, 1700), [
+        '03-mehr', '04-plaene', '05-abschnitte', '06-johannes', '07-details', '08-gelesen',
+    ]),
+    'folge-21-lesetag-nachholen': ((828, 1700), ['09-verlauf']),
 }
 
 
@@ -44,6 +49,15 @@ def main():
         start = text.index('labelStyle: TextStyle(', text.index(marker)) + len('labelStyle: TextStyle(')
         if 'fontFamily:' not in text[start:text.index(')', start)]:
             theme.write_text(text[:start] + "fontFamily: 'Roboto'," + text[start:], encoding='utf-8')
+        # Keep the seven-day history on the same Saturday as the browser demo.
+        # Only the disposable test application receives the fixed clock.
+        history = project / 'lib/features/reading_plan_preview/reading_history.dart'
+        text = history.read_text(encoding='utf-8')
+        current_time = 'final now = DateTime.now();'
+        if text.count(current_time) != 1:
+            raise RuntimeError('Die Uhr für den Leseverlauf muss neu geprüft werden.')
+        history.write_text(text.replace(current_time, 'final now = DateTime(2026, 12, 19, 10, 12);'),
+                           encoding='utf-8')
         flutter = pathlib.Path(shutil.which('flutter')).resolve().parent.parent
         for weight in ('Regular', 'Medium'):
             shutil.copy2(flutter / f'engine/src/flutter/txt/third_party/fonts/Roboto-{weight}.ttf', project)
@@ -52,7 +66,8 @@ def main():
         subprocess.run(['flutter', '--suppress-analytics', 'pub', 'get', '--enforce-lockfile',
                         *(['--offline'] if args.offline else [])], cwd=project, check=True)
         subprocess.run(['flutter', '--suppress-analytics', 'test', '--no-pub',
-                        'test/capture_test.dart', '--reporter', 'expanded'], cwd=project, check=True)
+                        'test/capture_test.dart', '--reporter', 'expanded'], cwd=project, check=True,
+                       env={**os.environ, 'TZ': 'Europe/Berlin'})
         outputs = []
         for episode, (size, scenes) in SCENES.items():
             for scene in scenes:

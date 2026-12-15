@@ -23,6 +23,8 @@ Json _read(String path) => asMap(jsonDecode(File(path).readAsStringSync()));
 const _user = {'id': 'tutorial'};
 const _yellow = {'id': 'yellow', 'name': 'Verheißung', 'color': '#facc15'};
 
+int completed = 0;
+
 /// Finite public chapters, no network, accounts or real credentials.
 class _DemoApi extends AppApi {
   _DemoApi(String topic, {bool highlight = false})
@@ -30,6 +32,8 @@ class _DemoApi extends AppApi {
     final (book, chapter, verse, title) = switch (topic) {
       'psalm' => (19, 118, null, 'Psalmen 118'),
       'kings' => (11, 8, 62, '1. Könige 8'),
+      'john5' => (43, 5, null, 'Johannes 5'),
+      'john6' => (43, 6, null, 'Johannes 6'),
       'john' => (43, 3, 16, 'Johannes 3'),
       _ => throw ArgumentError(topic),
     };
@@ -41,7 +45,9 @@ class _DemoApi extends AppApi {
       ])
         {
           'id': id,
-          'name': name,
+          'name': topic == 'john5' || topic == 'john6'
+              ? 'Elberfelder 1932'
+              : name,
           'kind': 'bible',
           'tabTitle': abbreviation,
           'abbrev': abbreviation,
@@ -198,9 +204,41 @@ class _DemoApi extends AppApi {
   }
 
   @override
-  Future<dynamic> send(String method, String path, {dynamic data}) async => {
-    'saved': true,
-  };
+  Future<dynamic> send(String method, String path, {dynamic data}) async {
+    if (path == '/api/reading-plans') {
+      return {
+        'owner': data['owner'],
+        'through': data['after'],
+        'revision': 1,
+        'library': {
+          'active': completed > 0 ? 'demo123' : null,
+          'plans': [
+            if (completed > 0)
+              {
+                'id': 'demo123',
+                'name': 'Johannes in zwei Wochen',
+                'from': 997,
+                'to': 1017,
+                'amount': 2,
+                'unit': 'Wochen',
+                'weighted': true,
+                'start': '2026-12-14',
+                'weekdays': [1, 3, 5],
+                'done': [for (int i = 0; i < completed; i++) i],
+                'completedAt': {
+                  '0': '2026-12-14T07:12:00Z',
+                  if (completed == 3) '1': '2026-12-16T07:48:00Z',
+                  if (completed == 3) '2': '2026-12-19T09:12:00Z',
+                },
+                'selected': completed,
+              },
+          ],
+        },
+      };
+    }
+    return {'saved': true};
+  }
+
   @override
   Future<ApiResult> action(String path, String action, Json fields) async =>
       ApiResult(type: 'success', status: 200, data: reader);
@@ -230,7 +268,7 @@ Future<void> _fonts() async {
 }
 
 void main() {
-  testWidgets('Akribos app shots, episodes 01, 17 and 18', (tester) async {
+  testWidgets('Akribos app shots, episodes 01, 17, 18, 20 and 21', (tester) async {
     await tester.runAsync(_fonts);
     late GlobalKey boundary;
     late double pixelRatio;
@@ -354,6 +392,10 @@ void main() {
       find.byKey(const ValueKey('notes-current-chapter')),
     );
 
+    await tap(find.byTooltip('Filtern'));
+    await capture('17-07-filter', find.text('Aktuelles Kapitel').last);
+    await closeSheet();
+
     await start('john', const Size(660, 900), highlight: true);
     await capture('18-01-lesen-hell');
     await nav('Mehr');
@@ -375,6 +417,30 @@ void main() {
     await tester.dragFrom(const Offset(275, 555), const Offset(0, -72));
     await tester.pumpAndSettle();
     await capture('18-07-textdarstellung');
+
+    completed = 1;
+    await start('psalm', phone);
+    await nav('Mehr');
+    await capture('20-03-mehr', find.text('Lesepläne'));
+    await tap(find.text('Lesepläne'));
+    await capture('20-04-plaene', find.text('Johannes in zwei Wochen'));
+    await tap(find.text('Johannes in zwei Wochen'));
+    expect(find.text('Joh 5–6'), findsWidgets);
+    await capture('20-05-abschnitte', find.text('Im Reader lesen'));
+    await start('john5', phone);
+    await capture('20-06-johannes', find.text('Details'));
+    await tap(find.text('Details'));
+    await capture('20-07-details', find.text('Joh 6 lesen'));
+    await start('john6', phone);
+    await tap(find.text('Details'));
+    await capture('20-08-gelesen', find.text('Als gelesen markieren'));
+    completed = 3;
+    await start('psalm', phone);
+    await nav('Mehr');
+    await tap(find.text('Lesepläne'));
+    await tap(find.text('Johannes in zwei Wochen'));
+    await tap(find.text('Verlauf'));
+    await capture('21-09-verlauf');
     await tester.pumpWidget(const SizedBox.shrink());
   });
 }
