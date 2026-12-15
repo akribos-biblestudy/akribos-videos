@@ -31,7 +31,7 @@
       ]
     },
     {
-      "title": "Die Notiz freigeben",
+      "title": "Anzeigenamen im Profil setzen",
       "text": "Eine Notiz kannst du auch per Link teilen. Öffne in deiner Notiz die „Freigabe per Link“ und wähle „Schnappschuss freigeben“.",
       "image": "screenshots/03.png",
       "focus": [
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "title": "Änderungen weitergeben",
+      "title": "Webadresse unverändert lassen",
       "text": "Wenn du deine Notiz bearbeitest, sehen andere zunächst die bisherige Fassung. Mit „Freigabe aktualisieren“ machst du die Änderungen unter derselben Adresse sichtbar.",
       "image": "screenshots/05.png",
       "focus": [

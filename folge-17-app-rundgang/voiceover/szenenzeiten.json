@@ -1,50 +1,59 @@
 {
   "fps": 30,
   "voiceOffset": 1.47,
-  "recordingDuration": 32.24,
   "sceneStartFrames": [
     41,
-    206,
-    432,
-    598,
-    696,
-    806
+    129,
+    209,
+    436,
+    518,
+    602,
+    701,
+    811,
+    871,
+    949
   ],
   "closingFrame": 1017,
   "totalFrames": 1066,
-  "alignment": 0.973,
   "visualCues": [
     {
-      "scene": 1,
-      "cue": "Stellenangabe",
-      "anchor": "stellenangabe",
-      "audioSeconds": 4.17,
-      "frame": 169,
-      "nearestRecognized": [
-        "auf",
-        "die",
-        "stelle"
-      ]
-    },
-    {
       "scene": 2,
-      "cue": "rechts Kapitel",
-      "anchor": "rechts",
-      "audioSeconds": 10.89,
-      "frame": 371,
-      "nearestRecognized": [
-        "und",
-        "rechts"
+      "frame": 182,
+      "point": [
+        366,
+        152
       ]
     },
     {
-      "scene": 6,
-      "cue": "Aktuelles Kapitel",
-      "anchor": "aktuelles",
-      "audioSeconds": 28.14,
-      "frame": 888,
-      "nearestRecognized": [
-        "aktuelles"
+      "scene": 3,
+      "frame": 371,
+      "point": [
+        663,
+        1273
+      ]
+    },
+    {
+      "scene": 8,
+      "frame": 845,
+      "point": [
+        630,
+        165
+      ]
+    },
+    {
+      "scene": 9,
+      "frame": 893,
+      "point": [
+        653,
+        594
+      ]
+    },
+    {
+      "scene": 10,
+      "frame": 970,
+      "point": [
+        139,
+        250
       ]
     }
   ]
