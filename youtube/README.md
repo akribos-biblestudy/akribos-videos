@@ -1,34 +1,26 @@
 # Akribos auf YouTube
 
-## Titel für die Reihe
-
-**Empfehlung für die Playlist: „Bibelstudium mit Akribos – Schritt für Schritt“.** Der Name nennt das Thema und die Anwendung. Die Formulierung passt zur Zeile auf dem [Kanalbanner](akribos-kanalbanner.jpg) und funktioniert auch für künftige Folgen.
-
-| Weitere Vorschläge | Schwerpunkt |
-| --- | --- |
-| Akribos erklärt | Kurz und gut als wiederkehrender Reihenname einsetzbar |
-| Die Bibel entdecken mit Akribos | Für Menschen, die zuerst das Bibelstudium interessiert |
-| Vom Bibeltext zur Ausarbeitung | Für eine Reihe mit Schwerpunkt auf der Vorbereitung von Hauskreisen und Predigten |
+## [Bibelstudium mit Akribos – Schritt für Schritt](https://www.youtube.com/playlist?list=PLK7YtiuUCvV8)
 
 **Playlist-Beschreibung**
 
-Lies eine Bibelstelle in mehreren Übersetzungen, schlage ein Wort auf Griechisch oder Hebräisch nach und halte deine Beobachtungen direkt am Vers fest. Diese deutschsprachigen Anleitungen zeigen dir Akribos an konkreten Beispielen. Steig mit der Einführung ein oder wähle genau die Funktion, die du gerade brauchst.
+Wie legst du einen Leseplan an? Wie findest du am Handy die nächste Stelle? Diese kurzen Anleitungen zeigen dir, wie du das Johannesevangelium auf sechs Lesetage verteilst. Du kannst auch direkt in die Wortstudie einsteigen, Übersetzungen vergleichen, Notizen zum Vers schreiben und Bibelstellen mit deinem Hauskreis teilen.
 
 **Kanalbeschreibung**
 
-Wie hängen die Wörter eines Verses zusammen? Welche anderen Stellen gehören zu meinem Thema? Hier siehst du, wie du mit Akribos die Bibel liest, Beobachtungen sammelst und einen Hauskreis oder eine Predigt vorbereitest. Probiere die gezeigten Schritte auf [akribos.de](https://akribos.de) selbst aus.
+Wie hängen die Wörter eines Verses zusammen? Welche anderen Stellen gehören zu meinem Thema? Hier siehst du, wie du mit Akribos einen Bibelleseplan zusammenstellst, deine Beobachtungen festhältst und einen Hauskreis oder eine Predigt vorbereitest. Probiere die gezeigten Schritte auf [akribos.de](https://akribos.de) selbst aus.
 
-**Schlagwörter für den Kanal** · Akribos, Bibelstudium, Bibelsoftware Deutsch, Bibelübersetzungen, Wortstudie, Strong-Nummern, Bibelnotizen, Hauskreis, Predigtvorbereitung
+**Schlagwörter für den Kanal** · Akribos, Bibelstudium, Bibelleseplan, Bibelsoftware Deutsch, Bibelübersetzungen, Wortstudie, Strong-Nummern, Bibelnotizen, Hauskreis, Predigtvorbereitung
 
 Das [Kanalbanner](akribos-kanalbanner.jpg) ist eine JPEG-Datei mit 2560 × 1440 Pixeln. Logo und Schrift liegen im mittleren, auch auf schmalen Geräten sichtbaren Bereich. [YouTube-Hilfe zum Kanalbranding](https://support.google.com/youtube/answer/10456525?hl=de)
 
 ## Titel, Beschreibungen und Schlagwörter
 
-Die Überschrift jeder Folge ist der vorgeschlagene **Videotitel**. Darunter stehen die kopierfertige Beschreibung, die Hashtags für deren Ende und die durch Kommas getrennten Tags für YouTube Studio. Die Folgennummer muss nicht Teil des veröffentlichten Titels sein. Laut YouTube haben Titel, Vorschaubild und Beschreibung für die Auffindbarkeit mehr Gewicht als Tags. [YouTube-Hilfe zu Tags](https://support.google.com/youtube/answer/146402?hl=de)
+Die Überschrift jeder Folge ist der **Videotitel**. Kopiere den Text darunter bis einschließlich der Hashtags in die Beschreibung. Die durch Kommas getrennten Tags gehören in das eigene Feld in YouTube Studio.
 
 ### Was ist Akribos? Bibelstudium am Beispiel von Johannes 3,16
 
-Was bedeutet „geliebt“ in Johannes 3,16? Geh vom deutschen Bibeltext zur griechischen Worterklärung, vergleiche Übersetzungen und sieh, wie aus einem Vers eine Notiz und eine gemeinsame Stellensammlung werden.
+Was bedeutet „geliebt“ in Johannes 3,16? Vergleiche zwei Übersetzungen und schlage das griechische Verb nach. Du siehst, wie du eine Frage am Vers festhältst, sie in einer Stellensammlung mit deinem Hauskreis besprichst und unterwegs mit der App weiterliest.
 
 #Akribos #Bibelstudium #Johannes316
 
@@ -68,7 +60,7 @@ Finde „am Anfang“ als feste Wortfolge, kombiniere Suchbegriffe oder schließ
 
 ### Strong-Nummern verstehen – griechische und hebräische Wörter in Akribos
 
-Was steckt hinter „Frieden“ in Johannes 14,27? Öffne den griechischen Lexikoneintrag, suche anschließend direkt nach G25 und vergleiche Vorkommen und Übersetzungen. Mit H430 lernst du auch ein hebräisches Beispiel kennen.
+Was bedeutet „Frieden“ in Johannes 14,27? Schau im griechischen Lexikon nach und suche anschließend nach G25, der Strong-Nummer für das Verb „lieben“. Du siehst, warum ein Vers mehrere Treffer enthalten kann und wie du die deutschen Übersetzungen vergleichst. Mit H430 findest du in 1. Mose 1,1 das hebräische Wort für „Gott“.
 
 #Akribos #StrongNummern #Wortstudie
 
@@ -78,7 +70,7 @@ Was steckt hinter „Frieden“ in Johannes 14,27? Öffne den griechischen Lexik
 
 ### Akribos einrichten – Kacheln anordnen und Arbeitsbereiche speichern
 
-Richte deine Leseansicht passend zum Bildschirm ein. Blende den Notizbereich ein, ziehe einen Tab in die andere Spalte und passe die Breite am Trenner an. Zum Schluss speicherst du die Anordnung als eigenen Arbeitsbereich.
+Lies Bibel und Kommentar nebeneinander, blende den Notizbereich ein und verschiebe einen Tab in die andere Spalte. Wenn du angemeldet bist, wählst du unter „Arbeitsbereiche“ den Eintrag „Neuer Arbeitsbereich“. Gib deiner Ansicht einen noch freien Namen, um sie später wieder zu öffnen.
 
 #Akribos #Arbeitsbereiche #Bibelstudium
 
@@ -88,7 +80,7 @@ Richte deine Leseansicht passend zum Bildschirm ein. Blende den Notizbereich ein
 
 ### Bibelverse markieren und kopieren – eigene Farben in Akribos
 
-Über die Versnummer kopierst du den Wortlaut oder einen Link zur Stelle. Du siehst auch, wie du Verse markierst, deinen Farben unter „Darstellung“ eine Bedeutung gibst und weitere Farben ergänzt.
+Klicke auf die Versnummer, um den Wortlaut mit Stellenangabe oder einen Link zu kopieren. Angemeldet kannst du Verse farbig markieren. Unter „Mein Konto“ und „Darstellung“ gibst du den Farben Namen und findest alle Stellen zu einer Farbe wieder.
 
 #Akribos #Bibelverse #Markierungen
 
@@ -98,7 +90,7 @@ Richte deine Leseansicht passend zum Bildschirm ein. Blende den Notizbereich ein
 
 ### Bibelstellen sammeln und mit dem Hauskreis teilen – so geht’s in Akribos
 
-Lege eine Stellensammlung zu Licht und Leben an und ergänze sie beim Lesen. Lade andere zur Mitarbeit ein, besprecht eine Frage am Vers oder gib die Sammlung über einen Leselink weiter.
+Lege für deinen Hauskreis die Stellensammlung „Licht und Leben“ an. Trage Johannes 1,4–5 ein und ergänze Johannes 8,12 über die Versnummer. Ein Haken zeigt dir, welche Sammlung den Vers schon enthält. Lade andere zum Sammeln und Kommentieren ein oder gib ihnen einen Link zum Mitlesen.
 
 #Akribos #Stellensammlung #Hauskreis
 
@@ -106,13 +98,13 @@ Lege eine Stellensammlung zu Licht und Leben an und ergänze sie beim Lesen. Lad
 
 [Folge 08 und Projektdateien](../folge-08-stellensammlungen/README.md)
 
-### Notizen direkt am Bibelvers – Stellen verknüpfen und Bibeltext einfügen
+### Notizen am Bibelvers in Akribos – Notizbereich öffnen und Bibeltext einfügen
 
-Schreibe deinen Gedanken zum Vers auf. Akribos erkennt weitere Bibelstellen in der Notiz. Über die Vorschau fügst du ihren Wortlaut ein. Der Kapitelfilter zeigt dir beim Weiterlesen die passenden Notizen.
+Öffne die Kachelanordnung und schalte den Notizbereich ein. An Johannes 15,9 siehst du, wie du eine Notiz für alle Übersetzungen oder für einen bestimmten Wortlaut anlegst. Füge Johannes 15,12 über die Vorschau als Zitat ein und finde beim Weiterlesen deine Notizen zum aktuellen Kapitel wieder.
 
 #Akribos #Bibelnotizen #Bibelstudium
 
-**Tags** · Akribos, Bibelnotizen, Bibelstelle verknüpfen, Bibeltext einfügen, Versnotiz, Standardübersetzung, Kapitelfilter
+**Tags** · Akribos, Bibelnotizen, Notizbereich, Kachelanordnung, Versnotiz, Bibeltext einfügen, Übersetzungsbezug, Kapitelfilter
 
 [Folge 09 und Projektdateien](../folge-09-notizen-am-bibeltext/README.md)
 
@@ -138,7 +130,7 @@ Verknüpfe eine Stellensammlung mit deiner Ausarbeitung und lege das Arbeitsblat
 
 ### Notizen und Ausarbeitungen teilen – Leselink, PDF und Word in Akribos
 
-Gib eine Ausarbeitung als PDF zum Lesen oder als Word-Datei zum Weiterbearbeiten weiter. An einer Notiz siehst du, wie ein Leselink funktioniert, wann eine neue Fassung sichtbar wird und wie du die Freigabe zurückziehst.
+Gib eine Ausarbeitung als PDF zum Lesen oder als Word-Datei zum Weiterbearbeiten weiter. Möchtest du eine Notiz per Link teilen, hinterlege zuerst deinen Anzeigenamen im Profil. Du siehst, wie du die geteilte Fassung unter derselben Adresse aktualisierst und die Freigabe zurückziehst.
 
 #Akribos #NotizenTeilen #Hauskreis
 
@@ -168,7 +160,7 @@ Welche historische Ausgabe liest du? Vergleiche Elberfelder 1932, Luther 1912, S
 
 ### Einen Fehler in Akribos melden – Feedback direkt an der Bibelstelle
 
-Dir fällt beim Lesen ein Fehler auf? Öffne das Feedback an der betreffenden Stelle, wähle die passende Art und beschreibe deine Beobachtung. Du siehst auch, wie du ein Bild anhängst und die Sendebestätigung erkennst.
+Dir fällt beim Lesen ein Fehler auf? Öffne im Kontomenü „Feedback geben“. Bei einem Textfehler nennst du die Ausgabe, die Bibelstelle und das betroffene Wort. Du siehst, wie du ein Bild anhängst und woran du erkennst, dass deine Meldung angekommen ist.
 
 #Akribos #Feedback #Bibelstudium
 
@@ -178,7 +170,7 @@ Dir fällt beim Lesen ein Fehler auf? Öffne das Feedback an der betreffenden St
 
 ### PDF-Layouts in Akribos wählen – Studienausgabe, Buchsatz und Lesemanuskript
 
-Sieh dieselbe Beispielnotiz in allen drei PDF-Vorlagen. Wähle dein Layout, prüfe deinen Anzeigenamen und exportiere eine eigene Notiz oder Ausarbeitung.
+Welche Vorlage eignet sich zum Vorlesen? Vergleiche dieselbe Beispielnotiz als Studienausgabe, im Buchsatz und als Lesemanuskript. Speichere deine Wahl unter „Mein Konto“ und „PDF-Export“. Dein Anzeigename aus dem Profil erscheint in der Fußzeile.
 
 #Akribos #Bibelstudium #PDFExport
 
@@ -186,22 +178,74 @@ Sieh dieselbe Beispielnotiz in allen drei PDF-Vorlagen. Wähle dein Layout, prü
 
 [Folge 16 und Projektdateien](../folge-16-pdf-layouts/README.md)
 
-### Akribos-App kennenlernen – Bibelstellen, Tabs, Suche und Notizen
+### Akribos-App für iOS und Android – Tabs wechseln, suchen und Notizen filtern
 
-Schlage Psalm 118 in der App auf, wechsle zwischen Bibelübersetzungen und suche im geöffneten Werk. Öffne eine Wortstudie zu Johannes 3,16 und finde deine Notizen zum aktuellen Kapitel.
+Schlage Psalm 118 auf und wechsle mit einem Wisch im Text zwischen deinen offenen Werken. Suche im aktuellen Werk oder tippe für die Wortstudie auf ein Wort mit Strong-Nummer. Tippe unter „Notizen“ auf den Filter. Wähle in „Bibliothek filtern“ die Option „Aktuelles Kapitel“ und bestätige mit „Anwenden“.
 
 #Akribos #Bibelstudium #BibelApp
 
-**Tags** · Akribos App, Bibelstudium, Bibel-App, Bibelstellen, Wortstudie, Notizen, Android, iOS
+**Tags** · Akribos App, Bibel-App, Android, iOS, Psalm 118, Tabs wechseln, Wortstudie, Notizen filtern, Aktuelles Kapitel
 
 [Folge 17 und Projektdateien](../folge-17-app-rundgang/README.md)
 
-### Auf einem E-Book-Reader Bibel lesen – E-Ink-Modus in Akribos
+### Bibel lesen auf dem E-Book-Reader – E-Ink-Modus der Akribos-App aktivieren
 
-Schalte in der Android-App den E-Ink-Modus ein. So sehen Bibeltext und Markierungen in Schwarz-Weiß aus. Du kannst die Leseschrift vergrößern und zwischen Fließtext und Versansicht wählen.
+Öffne in der Android-App „Mehr“ und dann „Einstellungen“. Unter „Darstellung“ schaltest du den E-Ink-Modus ein. Du siehst, wie Markierungen in Schwarz-Weiß aussehen, wie du unter „Tabs“ die Schrift vergrößerst und zwischen Fließtext und „Versweise“ wechselst.
 
 #Akribos #Bibelstudium #EInk
 
-**Tags** · Akribos, E-Ink, Boox, Bibel-App für Android, E-Book-Reader, Bibel lesen
+**Tags** · Akribos App, E-Ink, Boox, Android, E-Book-Reader, Bibel lesen, Schriftgröße, Versansicht
 
 [Folge 18 und Projektdateien](../folge-18-eink-reader/README.md)
+
+### Einen Bibelleseplan in Akribos erstellen – Johannes in zwei Wochen
+
+Du hast montags, mittwochs und freitags Zeit zum Lesen? Wähle im Browser Johannes 1 bis 21 und verteile die Kapitel auf sechs Lesetage. In der Vorschau siehst du, wie sich der erste Mittwoch verändert, wenn du die Kapitel nach ihrer Verszahl gewichtest. Starte deinen Plan und öffne den ersten Abschnitt.
+
+Lesepläne öffnen → https://akribos.de/leseplaene
+Alle Folgen ansehen → https://www.youtube.com/playlist?list=PLK7YtiuUCvV8
+
+#Akribos #Bibelleseplan #Johannesevangelium
+
+**Tags** · Akribos, Bibelleseplan erstellen, Leseplan, Johannesevangelium, Johannes in zwei Wochen, Bibel lesen, Lesetage, Kapitel gewichten
+
+[Folge 19 und Projektdateien](../folge-19-leseplan-erstellen/README.md)
+
+### Mit dem Leseplan am Handy weiterlesen – Akribos im Browser und in der App
+
+Johannes 1 bis 4 hast du am Rechner gelesen. Wie findest du unterwegs den nächsten Abschnitt? Melde dich im Browser und in der App mit demselben Konto an. Markiere am Rechner den ersten Abschnitt als gelesen. Unter „Mehr“ findest du deine Lesepläne. Lies Johannes 5 und 6 und prüfe anschließend am Rechner, wie weit du gekommen bist.
+
+Lesepläne öffnen → https://akribos.de/leseplaene
+Alle Folgen ansehen → https://www.youtube.com/playlist?list=PLK7YtiuUCvV8
+
+#Akribos #Bibelleseplan #BibelApp
+
+**Tags** · Akribos App, Bibelleseplan synchronisieren, Lesefortschritt, am Handy weiterlesen, Johannes 5, Johannes 6, iOS, Android
+
+[Folge 20 und Projektdateien](../folge-20-leseplan-app/README.md)
+
+### Lesetag verpasst? So holst du einen Abschnitt im Akribos-Leseplan nach
+
+Freitag kam etwas dazwischen. Am Samstag holst du Johannes 7 bis 9 nach. Im Verlauf siehst du, an welchem Tag du den Abschnitt abgehakt hast. Du lernst auch, wie du einen falschen Haken zurücknimmst und den Plan pausierst, ohne die vorgesehenen Termine zu verschieben.
+
+Lesepläne öffnen → https://akribos.de/leseplaene
+Alle Folgen ansehen → https://www.youtube.com/playlist?list=PLK7YtiuUCvV8
+
+#Akribos #Bibelleseplan #Leseverlauf
+
+**Tags** · Akribos, Bibelleseplan, Lesetag nachholen, Leseverlauf, Kalender, Lesefortschritt korrigieren, Leseplan pausieren, Johannes 7 bis 9
+
+[Folge 21 und Projektdateien](../folge-21-lesetag-nachholen/README.md)
+
+### Bibelleseplan mit dem Hauskreis teilen – jeder liest im eigenen Tempo
+
+Ihr möchtet zusammen das Johannesevangelium lesen? Wähle im Browser unter „Plan verwalten“ die Option „Plan teilen“ und kopiere den Link zur Vorlage. Alle können den Beginn anpassen und einen eigenen Plan starten. Dein Lesefortschritt bleibt privat.
+
+Lesepläne öffnen → https://akribos.de/leseplaene
+Alle Folgen ansehen → https://www.youtube.com/playlist?list=PLK7YtiuUCvV8
+
+#Akribos #Bibelleseplan #Hauskreis
+
+**Tags** · Akribos, Bibelleseplan teilen, Hauskreis, gemeinsam Bibel lesen, Johannesevangelium, Leseplan Vorlage, Lesefortschritt
+
+[Folge 22 und Projektdateien](../folge-22-leseplan-teilen/README.md)
